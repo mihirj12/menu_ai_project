@@ -1,0 +1,693 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Menu Dietary Assistant</title>
+
+  <style>
+    :root{
+      --bg0:#070A12;
+      --bg1:#0B1020;
+      --panel: rgba(255,255,255,0.06);
+      --panel2: rgba(255,255,255,0.10);
+      --border: rgba(255,255,255,0.10);
+      --text:#E7EAF3;
+      --muted: rgba(231,234,243,0.72);
+      --muted2: rgba(231,234,243,0.55);
+      --brand:#7C3AED;
+      --brand2:#22C55E;
+      --danger:#EF4444;
+      --warn:#F59E0B;
+      --radius: 16px;
+      --shadow: 0 20px 60px rgba(0,0,0,0.45);
+      --shadow2: 0 12px 30px rgba(0,0,0,0.35);
+      --ring: 0 0 0 4px rgba(124,58,237,0.25);
+      --font: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+    }
+
+    *{ box-sizing:border-box; }
+    html, body { height:100%; }
+    body{
+      margin:0;
+      font-family: var(--font);
+      color:var(--text);
+      background:
+        radial-gradient(900px 420px at 10% 10%, rgba(124,58,237,0.35), transparent 55%),
+        radial-gradient(720px 360px at 90% 20%, rgba(34,197,94,0.18), transparent 60%),
+        linear-gradient(180deg, var(--bg0), var(--bg1));
+      min-height:100vh;
+    }
+
+    a{ color:inherit; }
+    .container{
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 28px 16px 44px;
+    }
+
+    .app{
+      background: rgba(255,255,255,0.04);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      box-shadow: var(--shadow);
+      overflow: hidden;
+      backdrop-filter: blur(10px);
+    }
+
+    .topbar{
+      display:flex;
+      align-items:flex-start;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 18px 18px 14px;
+      border-bottom: 1px solid var(--border);
+      background: linear-gradient(180deg, rgba(255,255,255,0.06), rgba(255,255,255,0.02));
+    }
+    .title{
+      display:flex;
+      flex-direction:column;
+      gap: 6px;
+      min-width: 0;
+    }
+    .title h1{
+      margin:0;
+      font-size: 16px;
+      letter-spacing: 0.2px;
+      font-weight: 700;
+    }
+    .subtitle{
+      margin:0;
+      color: var(--muted);
+      font-size: 13px;
+      line-height: 1.35;
+      max-width: 70ch;
+    }
+
+    .top-actions{
+      display:flex;
+      align-items:center;
+      gap: 10px;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+    }
+
+    .pill{
+      display:inline-flex;
+      align-items:center;
+      gap: 8px;
+      padding: 6px 10px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: rgba(255,255,255,0.06);
+      color: var(--muted);
+      font-size: 12px;
+      user-select:none;
+      white-space: nowrap;
+    }
+    .dot{ width:8px; height:8px; border-radius: 999px; background: rgba(231,234,243,0.4); }
+    .dot.ok{ background: rgba(34,197,94,0.95); }
+    .dot.bad{ background: rgba(239,68,68,0.95); }
+
+    .btn{
+      appearance:none;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 9px 12px;
+      background: rgba(255,255,255,0.06);
+      color: var(--text);
+      font-size: 13px;
+      font-weight: 600;
+      cursor:pointer;
+      transition: transform .12s ease, background .12s ease, border-color .12s ease, box-shadow .12s ease;
+    }
+    .btn:hover{ background: rgba(255,255,255,0.10); border-color: rgba(255,255,255,0.16); }
+    .btn:active{ transform: translateY(1px); }
+    .btn:focus-visible{ outline: none; box-shadow: var(--ring); }
+    .btn.primary{
+      border-color: rgba(124,58,237,0.55);
+      background: linear-gradient(180deg, rgba(124,58,237,0.92), rgba(124,58,237,0.72));
+    }
+    .btn.primary:hover{ border-color: rgba(124,58,237,0.75); }
+    .btn.ghost{ background: transparent; }
+    .btn:disabled{ opacity:0.55; cursor:not-allowed; }
+
+    .grid{
+      display:grid;
+      grid-template-columns: 380px 1fr;
+      gap: 14px;
+      padding: 14px;
+    }
+    @media (max-width: 980px){
+      .grid{ grid-template-columns: 1fr; }
+    }
+
+    .panel{
+      background: rgba(255,255,255,0.05);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow2);
+      overflow:hidden;
+    }
+    .panel h2{
+      margin:0;
+      padding: 12px 12px 10px;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.2px;
+      border-bottom: 1px solid var(--border);
+      color: rgba(231,234,243,0.92);
+      background: rgba(255,255,255,0.03);
+    }
+    .panel-body{
+      padding: 12px;
+    }
+
+    .field{ display:flex; flex-direction:column; gap:8px; margin-bottom: 12px; }
+    .label{ font-size: 12px; color: var(--muted); }
+    .help{ font-size: 12px; color: var(--muted2); line-height: 1.35; }
+    .row{ display:flex; gap:10px; align-items:center; flex-wrap: wrap; }
+
+    .input, .select{
+      width: 100%;
+      background: rgba(0,0,0,0.25);
+      border: 1px solid rgba(255,255,255,0.12);
+      border-radius: 12px;
+      padding: 10px 12px;
+      color: var(--text);
+      font-size: 13px;
+      outline:none;
+      transition: box-shadow .12s ease, border-color .12s ease, background .12s ease;
+    }
+    .input:focus, .select:focus{ box-shadow: var(--ring); border-color: rgba(124,58,237,0.55); }
+    .input[type="file"]{ padding: 8px 10px; }
+
+    .toggle{
+      display:flex;
+      gap:10px;
+      align-items:center;
+      padding: 10px 12px;
+      border-radius: 12px;
+      border: 1px solid rgba(255,255,255,0.10);
+      background: rgba(0,0,0,0.18);
+    }
+    .toggle input{ width: 16px; height: 16px; }
+
+    .drop{
+      border: 1px dashed rgba(255,255,255,0.22);
+      background: rgba(0,0,0,0.12);
+      border-radius: 14px;
+      padding: 12px;
+      transition: background .12s ease, border-color .12s ease, transform .12s ease;
+    }
+    .drop.drag{ background: rgba(124,58,237,0.10); border-color: rgba(124,58,237,0.55); transform: translateY(-1px); }
+    .preview{
+      margin-top: 10px;
+      display:flex;
+      gap:10px;
+      align-items:center;
+    }
+    .preview img{
+      width: 92px;
+      height: 92px;
+      object-fit: cover;
+      border-radius: 14px;
+      border: 1px solid rgba(255,255,255,0.12);
+    }
+
+    .statusline{
+      min-height: 18px;
+      margin-top: 10px;
+      color: var(--muted);
+      font-size: 12px;
+    }
+    .banner{
+      padding: 10px 12px;
+      border-radius: 14px;
+      border: 1px solid rgba(255,255,255,0.10);
+      background: rgba(0,0,0,0.18);
+      color: var(--muted);
+      font-size: 12px;
+      line-height: 1.4;
+    }
+    .banner.bad{ border-color: rgba(239,68,68,0.35); background: rgba(239,68,68,0.10); }
+    .banner.ok{ border-color: rgba(34,197,94,0.30); background: rgba(34,197,94,0.08); }
+
+    .results{
+      min-height: 520px;
+    }
+    .empty{
+      padding: 18px 14px;
+      color: var(--muted);
+      font-size: 13px;
+      line-height: 1.5;
+    }
+
+    .section{
+      margin-bottom: 14px;
+      animation: rise .18s ease both;
+    }
+    @keyframes rise { from { opacity:0; transform: translateY(6px);} to { opacity:1; transform: translateY(0);} }
+    .section-head{
+      display:flex;
+      gap:8px;
+      align-items:center;
+      justify-content: space-between;
+      padding: 0 12px;
+      margin: 12px 0 8px;
+      color: rgba(231,234,243,0.90);
+    }
+    .section-title{
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.2px;
+      color: rgba(231,234,243,0.84);
+      display:flex;
+      gap: 8px;
+      align-items:center;
+    }
+    .count{ color: var(--muted2); font-weight: 600; font-size: 12px; }
+
+    .card{
+      margin: 10px 12px;
+      padding: 14px;
+      border-radius: 16px;
+      border: 1px solid rgba(255,255,255,0.10);
+      background: rgba(255,255,255,0.05);
+      box-shadow: 0 12px 26px rgba(0,0,0,0.28);
+      transition: transform .12s ease, border-color .12s ease, background .12s ease;
+    }
+    .card:hover{ transform: translateY(-1px); border-color: rgba(255,255,255,0.16); background: rgba(255,255,255,0.06); }
+    .card-top{
+      display:flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 10px;
+      margin-bottom: 8px;
+    }
+    .name{
+      font-weight: 750;
+      letter-spacing: 0.1px;
+      font-size: 14px;
+      color: rgba(231,234,243,0.96);
+      min-width: 0;
+    }
+    .price{
+      font-weight: 800;
+      font-size: 13px;
+      color: rgba(34,197,94,0.92);
+      white-space: nowrap;
+    }
+    .chips{ display:flex; flex-wrap: wrap; gap: 7px; margin: 8px 0 10px; }
+    .chip{
+      display:inline-flex;
+      align-items:center;
+      gap: 8px;
+      padding: 6px 10px;
+      border-radius: 999px;
+      border: 1px solid rgba(255,255,255,0.12);
+      font-size: 12px;
+      font-weight: 650;
+      color: rgba(231,234,243,0.92);
+      background: rgba(0,0,0,0.20);
+    }
+    .chip.ok{ border-color: rgba(34,197,94,0.35); background: rgba(34,197,94,0.10); }
+    .chip.warn{ border-color: rgba(245,158,11,0.35); background: rgba(245,158,11,0.10); }
+    .chip.bad{ border-color: rgba(239,68,68,0.35); background: rgba(239,68,68,0.10); }
+    .chip.neutral{ border-color: rgba(231,234,243,0.18); background: rgba(255,255,255,0.06); }
+
+    .desc{
+      color: rgba(231,234,243,0.72);
+      font-size: 13px;
+      line-height: 1.55;
+    }
+
+    .spinner{
+      width: 14px;
+      height: 14px;
+      border-radius: 999px;
+      border: 2px solid rgba(231,234,243,0.22);
+      border-top-color: rgba(231,234,243,0.86);
+      animation: spin .8s linear infinite;
+    }
+    @keyframes spin { to { transform: rotate(360deg);} }
+
+    @media (prefers-reduced-motion: reduce){
+      *{ animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+    }
+  </style>
+</head>
+
+<body>
+  <main class="container">
+    <div class="app" role="application" aria-label="Menu Dietary Assistant">
+      <header class="topbar">
+        <div class="title">
+          <h1>Menu Dietary Assistant</h1>
+          <p class="subtitle">Upload a menu photo to extract dishes, then review dietary tags with clear confidence and explanations. Works best with a sharp, well-lit image.</p>
+        </div>
+
+        <div class="top-actions">
+          <div class="pill" id="healthPill" aria-live="polite">
+            <span class="dot" id="healthDot"></span>
+            <span id="healthText">Checking environment…</span>
+          </div>
+          <button id="clearBtn" class="btn ghost" type="button">Clear results</button>
+        </div>
+      </header>
+
+      <section class="grid">
+        <aside class="panel" aria-label="Inputs">
+          <h2>Input</h2>
+          <div class="panel-body">
+            <div id="envBanner" class="banner" style="display:none"></div>
+
+            <div class="field">
+              <div class="label">Menu image</div>
+              <div class="drop" id="dropZone">
+                <input class="input" type="file" id="imageInput" accept="image/*" />
+                <div class="help" style="margin-top:8px">Tip: keep the whole menu in frame, avoid glare, and ensure text is readable.</div>
+                <div id="imagePreviewWrap" class="preview" style="display:none">
+                  <img id="imagePreview" alt="Selected menu preview" />
+                  <div>
+                    <div style="font-weight:700; font-size:13px" id="imageName"></div>
+                    <div class="help" id="imageInfo"></div>
+                    <div class="row" style="margin-top:10px">
+                      <button id="removeImageBtn" class="btn" type="button">Remove</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="field">
+              <div class="label">Model (Ollama)</div>
+              <select id="qualityModel" class="select" aria-label="Ollama model name">
+                <option value="knoopx/mobile-vlm:3b-fp16" selected>Vision model (default)</option>
+                <option value="llava:7b">llava:7b</option>
+                <option value="moondream:1.8b">moondream:1.8b</option>
+              </select>
+              <div class="help">Must exist locally in Ollama (pulled via <code>ollama pull …</code>). If not, the API will fail.</div>
+            </div>
+
+            <div class="field">
+              <div class="label">Refinement</div>
+              <div class="toggle">
+                <input type="checkbox" id="refineCheck" checked />
+                <div>
+                  <div style="font-weight:700; font-size:13px">Refine tags and explanation</div>
+                  <div class="help">Uses the local classifier + (optionally) Ollama text generation for a cleaner one-liner.</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="field">
+              <div class="label">Classifier threshold</div>
+              <input type="number" id="thresholdInput" class="input" value="0.6" min="0" max="1" step="0.05" />
+              <div class="help">Higher = the classifier needs more confidence to set a tag to yes/no. Otherwise it stays uncertain.</div>
+            </div>
+
+            <div class="row">
+              <button id="analyzeBtn" class="btn primary" type="button" disabled>
+                <span id="analyzeSpinner" class="spinner" style="display:none"></span>
+                <span id="analyzeText">Analyze menu</span>
+              </button>
+            </div>
+            <div class="statusline" id="statusText" aria-live="polite"></div>
+            <div class="help" style="margin-top:8px">Always confirm allergies and dietary needs with the restaurant.</div>
+          </div>
+        </aside>
+
+        <section class="panel results" aria-label="Results">
+          <h2>Results</h2>
+          <div id="chatMessages" class="panel-body">
+            <div class="empty" id="emptyState">
+              <div style="font-weight:800; font-size:13px; margin-bottom:6px">Ready when you are.</div>
+              <div>Choose a menu image to see categorized dish cards with dietary signals and explanations. If Ollama isn’t installed, you can still preview the UI by enabling demo mode.</div>
+              <div class="help" style="margin-top:10px">Demo mode: set <code>MENU_AI_DEMO_MODE=1</code> and refresh.</div>
+            </div>
+          </div>
+        </section>
+      </section>
+    </div>
+  </main>
+
+  <script>
+    // ---------- Grabs ----------
+    const chatMessages     = document.getElementById('chatMessages');
+    const imageInput       = document.getElementById('imageInput');
+    const imagePreviewWrap = document.getElementById('imagePreviewWrap');
+    const imagePreview     = document.getElementById('imagePreview');
+    const imageName        = document.getElementById('imageName');
+    const imageInfo        = document.getElementById('imageInfo');
+    const removeImageBtn   = document.getElementById('removeImageBtn');
+    const analyzeBtn       = document.getElementById('analyzeBtn');
+    const clearBtn         = document.getElementById('clearBtn');
+    const statusText       = document.getElementById('statusText');
+    const refineCheck      = document.getElementById('refineCheck');
+    const thresholdInput   = document.getElementById('thresholdInput');
+    const modelSelect      = document.getElementById('qualityModel');
+    const dropZone         = document.getElementById('dropZone');
+    const emptyState       = document.getElementById('emptyState');
+    const analyzeSpinner   = document.getElementById('analyzeSpinner');
+    const analyzeText      = document.getElementById('analyzeText');
+    const healthPill       = document.getElementById('healthPill');
+    const healthDot        = document.getElementById('healthDot');
+    const healthText       = document.getElementById('healthText');
+    const envBanner        = document.getElementById('envBanner');
+
+    // ---------- Helpers ----------
+    function escapeHtml(s='') {
+      return String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+    }
+    function fileToBase64(file) {
+      return new Promise((resolve, reject) => {
+        const reader = new FileReader();
+        reader.onload = () => resolve(reader.result);
+        reader.onerror = reject;
+        reader.readAsDataURL(file);
+      });
+    }
+    function setStatus(msg) { statusText.textContent = msg || ''; }
+    function setLoading(isLoading) {
+      analyzeSpinner.style.display = isLoading ? 'inline-block' : 'none';
+      analyzeBtn.disabled = isLoading || !imageInput.files?.[0];
+      analyzeText.textContent = isLoading ? 'Analyzing…' : 'Analyze menu';
+    }
+    function clearResults() {
+      chatMessages.innerHTML = '';
+      chatMessages.appendChild(emptyState);
+      emptyState.style.display = 'block';
+    }
+    function appendNode(node) {
+      chatMessages.appendChild(node);
+      chatMessages.scrollTop = chatMessages.scrollHeight;
+    }
+
+    async function loadHealth() {
+      try {
+        const res = await fetch('/health');
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        const data = await res.json();
+        const reachable = !!data?.ollama?.reachable;
+        const demo = !!data?.demo_mode;
+        healthDot.className = 'dot ' + (reachable ? 'ok' : 'bad');
+        healthText.textContent = reachable ? 'Ollama detected' : (demo ? 'Demo mode (no Ollama)' : 'Ollama not available');
+        envBanner.style.display = 'block';
+        if (reachable) {
+          envBanner.className = 'banner ok';
+          envBanner.textContent = 'Environment ready. Your results will depend on the local model you select and the menu photo quality.';
+        } else if (demo) {
+          envBanner.className = 'banner';
+          envBanner.textContent = 'Demo mode is enabled. The app will return mock results if Ollama is not running — useful for UI review.';
+        } else {
+          envBanner.className = 'banner bad';
+          envBanner.textContent = 'Ollama is not available. Install/start Ollama or enable demo mode (MENU_AI_DEMO_MODE=1) to preview the UI.';
+        }
+      } catch (e) {
+        healthDot.className = 'dot bad';
+        healthText.textContent = 'Health check failed';
+      }
+    }
+
+    // ---------- Rendering ----------
+    function renderDish(dish) {
+      const name  = escapeHtml(dish?.name || 'Unknown Dish');
+      const price = dish?.price ? `<div class="price">${escapeHtml(dish.price)}</div>` : '';
+      const desc  = dish?.explanation ? `<div class="desc">${escapeHtml(dish.explanation)}</div>` : '';
+
+      const tags = dish?.tags || {};
+      const chips = [];
+      const add = (cls, label) => chips.push(`<span class="chip ${cls}">${label}</span>`);
+
+      // Positive
+      if (tags.vegan === true) add('ok', 'Vegan');
+      else if (tags.veg === true) add('ok', 'Vegetarian');
+      if (tags.gluten_free === true) add('ok', 'Gluten-free');
+
+      // Warnings/allergens
+      if (tags.dairy === true) add('warn', 'Dairy');
+      if (tags.nuts === true) add('warn', 'Nuts');
+      if (tags.eggs === true) add('warn', 'Eggs');
+
+      // Avoid
+      if (tags.nonveg === true) add('bad', 'Non-veg');
+      if (tags.seafood === true) add('bad', 'Seafood');
+
+      // Neutral
+      if (tags.spicy === true) add('neutral', 'Spicy');
+
+      const chipHtml = chips.length ? `<div class="chips">${chips.join('')}</div>` : '';
+
+      return `
+        <article class="card">
+          <div class="card-top">
+            <div class="name">${name}</div>
+            ${price}
+          </div>
+          ${chipHtml}
+          ${desc}
+        </article>
+      `;
+    }
+
+    function renderDishes(api) {
+      const dishes = Array.isArray(api?.dishes) ? api.dishes : [];
+
+      if (!dishes.length) {
+        const el = document.createElement('div');
+        el.className = 'empty';
+        el.textContent = 'No dishes found. Try a clearer photo (higher resolution, less glare, and closer framing).';
+        appendNode(el);
+        return;
+      }
+
+      // group by category if provided
+      const groups = {};
+      for (const d of dishes) {
+        const cat = (d?.category || 'Other').trim();
+        (groups[cat] ||= []).push(d);
+      }
+
+      let html = '';
+      for (const [cat, items] of Object.entries(groups)) {
+        html += `
+          <section class="section" aria-label="${escapeHtml(cat)}">
+            <div class="section-head">
+              <div class="section-title">${escapeHtml(cat)}</div>
+              <div class="count">${items.length}</div>
+            </div>
+        `;
+        for (const dish of items) html += renderDish(dish);
+        html += `</section>`;
+      }
+      if (typeof api?.runtime_ms === 'number' || api?.model) {
+        const secs = api?.runtime_ms ? (api.runtime_ms / 1000).toFixed(2) : null;
+        const model = api?.model ? ` using ${escapeHtml(api.model)}` : '';
+        html += `<div class="empty">Processed${model}${secs ? ` in ${secs}s` : ''}.</div>`;
+      }
+
+      const wrap = document.createElement('div');
+      wrap.innerHTML = html;
+      appendNode(wrap);
+    }
+
+    // ---------- Image chooser ----------
+    imageInput.addEventListener('change', async (e) => {
+      const file = e.target.files?.[0];
+      if (!file) {
+        analyzeBtn.disabled = true;
+        return;
+      }
+      const b64 = await fileToBase64(file);
+      imagePreview.src = b64;
+      imagePreviewWrap.style.display = 'flex';
+      imageName.textContent = file.name;
+      imageInfo.textContent = `${(file.size/1024/1024).toFixed(2)} MB`;
+      analyzeBtn.disabled = false;
+      setStatus('');
+    });
+
+    removeImageBtn.addEventListener('click', () => {
+      imageInput.value = '';
+      imagePreview.src = '';
+      imagePreviewWrap.style.display = 'none';
+      imageName.textContent = '';
+      imageInfo.textContent = '';
+      analyzeBtn.disabled = true;
+    });
+
+    clearBtn.addEventListener('click', () => {
+      clearResults();
+      setStatus('Cleared.');
+    });
+
+    // Drag/drop (optional)
+    ;['dragenter','dragover'].forEach(evt => dropZone.addEventListener(evt, (e) => {
+      e.preventDefault();
+      dropZone.classList.add('drag');
+    }));
+    ;['dragleave','drop'].forEach(evt => dropZone.addEventListener(evt, (e) => {
+      e.preventDefault();
+      dropZone.classList.remove('drag');
+    }));
+    dropZone.addEventListener('drop', (e) => {
+      const file = e.dataTransfer?.files?.[0];
+      if (!file) return;
+      imageInput.files = e.dataTransfer.files;
+      imageInput.dispatchEvent(new Event('change'));
+    });
+
+    // ---------- Analyze ----------
+    analyzeBtn.addEventListener('click', async () => {
+      setStatus('');
+      if (!(imageInput.files && imageInput.files[0])) {
+        setStatus('Please choose an image first.');
+        return;
+      }
+
+      try {
+        const fd = new FormData();
+        fd.append('image', imageInput.files[0]);
+        fd.append('refine', String(refineCheck.checked));
+        fd.append('threshold', String(Number(thresholdInput.value || '0.6')));
+        fd.append('model', modelSelect.value);
+
+        setLoading(true);
+        emptyState.style.display = 'none';
+        const res = await fetch('/analyze', { method: 'POST', body: fd });
+        if (!res.ok) {
+          const txt = await res.text();
+          throw new Error(txt || `HTTP ${res.status}`);
+        }
+
+        const data = await res.json();
+        setStatus('');
+        setLoading(false);
+        renderDishes(data);
+
+        // reset image after successful run
+        imageInput.value = '';
+        imagePreviewWrap.style.display = 'none';
+        imagePreview.src = '';
+        imageName.textContent = '';
+        imageInfo.textContent = '';
+        analyzeBtn.disabled = true;
+      } catch (err) {
+        console.error(err);
+        setLoading(false);
+        setStatus('Error.');
+        const box = document.createElement('div');
+        box.className = 'banner bad';
+        box.style.margin = '12px';
+        box.textContent = `Error: ${String(err?.message || err)}`;
+        appendNode(box);
+      }
+    });
+
+    // ---------- Init ----------
+    clearResults();
+    loadHealth();
+  </script>
+</body>
+</html>

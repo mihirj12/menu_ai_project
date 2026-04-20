@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Menu Dietary Assistant — VLM</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    body { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); min-height: 100vh; }
+    .main-card { background: rgba(255,255,255,0.98); border-radius: 20px; box-shadow: 0 20px 60px rgba(0,0,0,0.3); }
+    .dish-card { background: #fff; border-radius: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.08); padding: 18px; margin-bottom: 16px; border: 1px solid #eef2f7; transition: transform .15s ease, box-shadow .15s ease; }
+    .dish-card:hover { transform: translateY(-2px); box-shadow: 0 8px 26px rgba(0,0,0,0.10); }
+    .dish-header { display: flex; gap: 12px; justify-content: space-between; align-items: baseline; margin-bottom: 6px; }
+    .dish-name { font-weight: 700; font-size: 1.05rem; color: #1f2937; }
+    .dish-price { color: #198754; font-weight: 700; }
+    .dish-tags { display: flex; flex-wrap: wrap; gap: 6px; margin: 6px 0 8px; }
+    .badge { border-radius: 12px; padding: 5px 10px; font-size: .8rem; font-weight: 600; letter-spacing: .1px; border: 1px solid transparent; white-space: nowrap; }
+    .badge-safe    { background: #e7f8ec; color: #1f7a39; border-color: #b6e2c3; }
+    .badge-warn    { background: #fff5e6; color: #8b5a00; border-color: #ffd89a; }
+    .badge-avoid   { background: #ffe8ea; color: #9f1a28; border-color: #f7b2bc; }
+    .badge-neutral { background: #edf2f7; color: #475569; border-color: #cbd5e1; }
+    .dish-desc { color: #4b5563; font-size: .94rem; line-height: 1.55; }
+    .image-preview { max-width: 220px; border-radius: 10px; }
+  </style>
+</head>
+
+<body class="bg-transparent">
+  <main class="container py-4">
+    <div class="row justify-content-center">
+      <div class="col-12 col-xl-10">
+        <div class="p-4 main-card">
+          <div class="d-flex align-items-center mb-3">
+            <div class="me-auto">
+              <h1 class="h4 mb-0">Menu Dietary Assistant</h1>
+              <small class="text-secondary">Upload a menu image → get clean dish cards with dietary tags.</small>
+            </div>
+            <div class="d-flex gap-2">
+              <!-- keep model selector: server accepts it now -->
+              <select id="modelSelect" class="form-select form-select-sm">
+                <option value="gemma3:1b" selected>gemma3:1b (fast)</option>
+                <option value="llava:7b">llava:7b</option>
+                <option value="llava:13b">llava:13b</option>
+              </select>
+              <button id="clearBtn" class="btn btn-sm btn-outline-secondary">Clear</button>
+            </div>
+          </div>
+
+          <div class="row g-3">
+            <!-- Sidebar -->
+            <div class="col-12 col-lg-4">
+              <div class="card shadow-sm">
+                <div class="card-header"><strong>Input</strong></div>
+                <div class="card-body">
+                  <div class="mb-3">
+                    <label class="form-label">Attach menu image</label>
+                    <div class="d-flex align-items-center gap-2">
+                      <input type="file" id="imageInput" accept="image/*;capture=camera" class="form-control" capture="environment"/>
+                      <button id="removeImageBtn" class="btn btn-outline-secondary" type="button">Remove</button>
+                    </div>
+                    <div id="imagePreviewWrap" class="mt-2 d-none">
+                      <img id="imagePreview" class="img-fluid rounded image-preview" alt="Preview" />
+                      <div class="small text-secondary mt-1" id="imageInfo"></div>
+                    </div>
+                  </div>
+
+                  <div class="mb-3">
+                    <label class="form-label">Optional note to model</label>
+                    <textarea id="userNote" class="form-control" rows="3" placeholder="e.g., Focus on vegan options and gluten-free tags."></textarea>
+                  </div>
+
+                  <div class="mb-3">
+                    <label class="form-label">Refinement threshold</label>
+                    <input type="number" id="thresholdInput" class="form-control" value="0.6" min="0" max="1" step="0.05" />
+                    <div class="form-text">Higher = classifier more confident before overriding tags.</div>
+                  </div>
+
+                  <div class="form-check mb-3">
+                    <input class="form-check-input" type="checkbox" id="refineCheck" checked>
+                    <label class="form-check-label" for="refineCheck">Refine with Dietary Interpreter</label>
+                  </div>
+
+                  <button id="analyzeBtn" class="btn btn-primary w-100" type="button">Analyze</button>
+                  <div class="small text-secondary mt-2" id="statusText"></div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Results -->
+            <div class="col-12 col-lg-8">
+              <div class="card shadow-sm">
+                <div class="card-header d-flex align-items-center">
+                  <strong class="me-auto">Results</strong>
+                </div>
+                <div id="chatMessages" class="card-body bg-white" style="min-height:60vh;">
+                  <!-- Cards injected here -->
+                  <div class="text-muted">👋 Upload a menu image to begin.</div>
+                </div>
+              </div>
+            </div>
+          </div> <!-- row -->
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script>
+    // ---------- Grabs ----------
+    const chatMessages     = document.getElementById('chatMessages');
+    const imageInput       = document.getElementById('imageInput');
+    const imagePreviewWrap = document.getElementById('imagePreviewWrap');
+    const imagePreview     = document.getElementById('imagePreview');
+    const imageInfo        = document.getElementById('imageInfo');
+    const removeImageBtn   = document.getElementById('removeImageBtn');
+    const analyzeBtn       = document.getElementById('analyzeBtn');
+    const clearBtn         = document.getElementById('clearBtn');
+    const statusText       = document.getElementById('statusText');
+    const refineCheck      = document.getElementById('refineCheck');
+    const thresholdInput   = document.getElementById('thresholdInput');
+    const modelSelect      = document.getElementById('modelSelect');
+    const userNote         = document.getElementById('userNote');
+
+    // ---------- Helpers ----------
+    function escapeHtml(s='') {
+      return String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+    }
+    function b64ToBlob(b64, mime) {
+      const byteChars = atob(b64);
+      const byteNums = Array.from(byteChars, c => c.charCodeAt(0));
+      return new Blob([new Uint8Array(byteNums)], { type: mime || 'application/octet-stream' });
+    }
+    function fileToBase64(file) {
+      return new Promise((resolve, reject) => {
+        const reader = new FileReader();
+        reader.onload = () => resolve(reader.result);
+        reader.onerror = reject;
+        reader.readAsDataURL(file);
+      });
+    }
+    function addHtml(html) {
+      const wrap = document.createElement('div');
+      wrap.innerHTML = html;
+      chatMessages.appendChild(wrap);
+      chatMessages.scrollTop = chatMessages.scrollHeight;
+    }
+
+    // ---------- Rendering ----------
+    function renderDish(dish) {
+      const name  = escapeHtml(dish?.name || 'Unknown Dish');
+      const price = dish?.price ? `<div class="dish-price">${escapeHtml(dish.price)}</div>` : '';
+      const desc  = dish?.description ? `<div class="dish-desc">${escapeHtml(dish.description)}</div>` : '';
+
+      const tags = dish?.tags || {};
+      const pills = [];
+
+      // Safe / positive
+      if (tags.vegan)         pills.push('<span class="badge badge-safe">🌱 Vegan</span>');
+      else if (tags.veg || tags.vegetarian) pills.push('<span class="badge badge-safe">🥬 Vegetarian</span>');
+      if (tags.gluten_free)   pills.push('<span class="badge badge-safe">✅ Gluten-Free</span>');
+
+      // Contains / allergens
+      if (tags.dairy)   pills.push('<span class="badge badge-warn">🥛 Contains Dairy</span>');
+      if (tags.nuts)    pills.push('<span class="badge badge-warn">🥜 Contains Nuts</span>');
+      if (tags.eggs)    pills.push('<span class="badge badge-warn">🥚 Contains Eggs</span>');
+
+      // Avoid
+      if (tags.nonveg)  pills.push('<span class="badge badge-avoid">🍖 Non-Vegetarian</span>');
+      if (tags.seafood) pills.push('<span class="badge badge-avoid">🐟 Seafood</span>');
+
+      // Spice (neutral)
+      const spice = String(tags.spice_level || (tags.spicy ? 'hot' : 'none')).toLowerCase();
+      if (spice && spice !== 'none') {
+        const cap = spice.charAt(0).toUpperCase() + spice.slice(1).replace('_',' ');
+        pills.push(`<span class="badge badge-neutral">🌶️ ${cap}</span>`);
+      }
+
+      const badgeHtml = pills.length ? `<div class="dish-tags">${pills.join('')}</div>` : '';
+
+      return `
+        <div class="dish-card">
+          <div class="dish-header">
+            <div class="dish-name">${name}</div>
+            ${price}
+          </div>
+          ${badgeHtml}
+          ${desc}
+        </div>
+      `;
+    }
+
+    function renderDishes(api) {
+      const dishes = Array.isArray(api?.dishes) ? api.dishes : [];
+
+      if (!dishes.length) {
+        addHtml(`<div class="text-danger">No dishes found. Try a clearer photo.</div>`);
+        return;
+      }
+
+      // group by category if provided
+      const groups = {};
+      for (const d of dishes) {
+        const cat = (d?.category || 'Other').trim();
+        (groups[cat] ||= []).push(d);
+      }
+
+      let html = '';
+      html += `<div class="mb-2 text-muted small">Found <strong>${dishes.length}</strong> dishes across <strong>${Object.keys(groups).length}</strong> categories.</div>`;
+
+      for (const [cat, items] of Object.entries(groups)) {
+        html += `
+          <div class="mb-3">
+            <h6 class="mb-2">
+              <span class="badge badge-neutral" style="font-weight:600">${escapeHtml(cat)}</span>
+              <small class="text-secondary">(${items.length})</small>
+            </h6>
+        `;
+        for (const dish of items) html += renderDish(dish);
+        html += `</div>`;
+      }
+
+      addHtml(html);
+    }
+
+    // ---------- Image chooser ----------
+    let attachedB64 = null;
+    imageInput.addEventListener('change', async (e) => {
+      const file = e.target.files?.[0];
+      if (!file) return;
+      const b64 = await fileToBase64(file);
+      attachedB64 = b64.split(',')[1];
+      imagePreview.src = b64;
+      imagePreviewWrap.classList.remove('d-none');
+      imageInfo.textContent = `${file.name} • ${(file.size/1024/1024).toFixed(2)} MB`;
+    });
+
+    removeImageBtn.addEventListener('click', () => {
+      imageInput.value = '';
+      attachedB64 = null;
+      imagePreview.src = '';
+      imagePreviewWrap.classList.add('d-none');
+      imageInfo.textContent = '';
+    });
+
+    clearBtn.addEventListener('click', () => {
+      chatMessages.innerHTML = '<div class="text-muted">👋 Upload a menu image to begin.</div>';
+      statusText.textContent = 'Cleared.';
+    });
+
+    // ---------- Analyze ----------
+    analyzeBtn.addEventListener('click', async () => {
+      statusText.textContent = '';
+      if (!attachedB64 && !(imageInput.files && imageInput.files[0])) {
+        statusText.textContent = 'Please choose an image first.';
+        return;
+      }
+
+      try {
+        const fd = new FormData();
+        if (imageInput.files?.[0]) {
+          fd.append('image', imageInput.files[0]);
+        } else {
+          const blob = b64ToBlob(attachedB64, 'image/jpeg');
+          fd.append('image', blob, 'upload.jpg');
+        }
+        fd.append('refine', String(refineCheck.checked));
+        fd.append('threshold', String(Number(thresholdInput.value || '0.6')));
+        fd.append('model', modelSelect.value);
+        const note = userNote.value.trim();
+        if (note) fd.append('query', note);
+
+        statusText.textContent = 'Analyzing…';
+        const res = await fetch('/analyze', { method: 'POST', body: fd });
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+
+        const data = await res.json();
+        statusText.textContent = '';
+        renderDishes(data);
+
+        // reset image after successful run
+        imageInput.value = '';
+        attachedB64 = null;
+        imagePreviewWrap.classList.add('d-none');
+        imagePreview.src = '';
+        imageInfo.textContent = '';
+      } catch (err) {
+        console.error(err);
+        statusText.textContent = 'Error — see console';
+        addHtml(`<div class="text-danger">Error: ${escapeHtml(String(err.message || err))}</div>`);
+      }
+    });
+  </script>
+</body>
+</html>

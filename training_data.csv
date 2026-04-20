@@ -1,0 +1,1501 @@
+name,category,keywords,veg,vegan,nonveg,dairy,nuts,eggs,seafood,spicy,gluten_free
+Pork Broth Masala,Soup,"broth, ginger, masala, pork, spicy",False,False,True,False,False,False,False,True,False
+Ham Vindaloo,Main Course,"ham, homestyle, onion base, vindaloo",False,False,True,False,False,False,False,True,False
+Eggplant Masala,Main Course,"eggplant, masala, with peppers",True,True,False,False,False,True,False,True,False
+Cabbage Skewers Masala Spicy,Appetizer,"cabbage, classic, homestyle, masala, skewers, spicy",True,True,False,False,False,False,False,True,False
+Beetroot Wrap Ginger Butter Masala,Wrap / Sandwich,"beetroot, butter masala, creamy, ginger, wrap",True,True,False,True,False,False,False,True,False
+Carrot Dumplings Cheese,Appetizer,"carrot, cheese, chef style, dumplings, garlic",True,True,False,True,False,False,False,False,False
+Lamb Skewers Garlic Korma,Appetizer,"garlic, ginger, homestyle, house special, korma, lamb, skewers",False,False,True,True,False,False,False,False,False
+Shrimp Rice Bowl Mild Pepper,Rice Dish,"mild, pepper, rice bowl, shrimp, with peppers",False,False,True,False,False,False,True,False,True
+Beef Grill Chili,Main Course,"beef, chef style, chili, grill, homestyle, spicy",False,False,True,False,False,False,False,True,False
+Bacon Muffin,Baked,"bacon, garlic, house special, muffin",False,False,True,False,False,False,False,False,False
+Fish Butter Masala Ginger Vindaloo,Main Course,"butter masala, fish, ginger, homestyle, spicy, vindaloo",False,False,True,True,False,False,True,True,False
+Paneer Vindaloo,Main Course,"paneer, spiced, vindaloo",True,False,False,True,False,False,False,True,False
+Crab Skewers Vindaloo,Appetizer,"classic, crab, skewers, vindaloo",False,False,True,False,False,False,True,True,False
+Crab Tandoori Peanut,Main Course,"classic, crab, onion base, peanut, tandoori, tomato base",False,False,True,False,True,False,True,False,True
+Carrot Tandoori Spicy,Main Course,"carrot, ginger, house special, spicy, tandoori",True,True,False,False,False,False,False,False,True
+Tofu Muffin,Baked,"homestyle, muffin, tofu",True,True,False,False,False,False,False,False,False
+Salmon Sandwich,Wrap / Sandwich,"grilled, onion base, salmon, sandwich, spiced",False,False,True,False,False,False,True,False,False
+Eggplant Pizza Gf GF,Baked,"creamy, eggplant, gf, pizza",True,True,False,False,False,True,False,False,True
+Tofu Biryani Mild,Rice Dish,"biryani, chef style, homestyle, mild, tofu",True,True,False,False,False,False,False,False,False
+Tuna Biryani Peanut,Rice Dish,"biryani, peanut, roasted, tuna, with peppers",False,False,True,False,True,False,True,False,False
+Goat Wrap Masala,Wrap / Sandwich,"creamy, goat, masala, tomato base, wrap",False,False,True,False,False,False,False,True,False
+Beetroot Quiche Cheese Butter Masala,Baked,"beetroot, butter masala, cheese, onion base, quiche, with peppers",True,True,False,True,False,True,False,True,False
+Bacon Korma Spicy,Main Course,"bacon, chef style, classic, creamy, korma, spicy",False,False,True,True,False,False,False,False,False
+Chickpea Vindaloo,Main Course,"chickpea, grilled, vindaloo, with peppers",True,True,False,False,False,False,False,True,False
+Broccoli Burger Peanut,Wrap / Sandwich,"broccoli, burger, chef style, ginger, onion base, peanut",True,True,False,False,True,False,False,False,False
+Goat Grill Peanut,Main Course,"creamy, goat, grill, grilled, onion base, peanut",False,False,True,False,True,False,False,False,False
+Paneer Pizza,Baked,"house special, paneer, pizza, tomato base",True,False,False,True,False,False,False,False,False
+Eggplant Broth Pepper,Soup,"broth, chef style, classic, eggplant, pepper, tomato base",True,True,False,False,False,True,False,True,False
+Turkey Wrap,Wrap / Sandwich,"creamy, grilled, house special, turkey, wrap",False,False,True,False,False,False,False,False,False
+Carrot Burger Ginger Chili,Wrap / Sandwich,"burger, carrot, chili, classic, garlic, ginger",True,True,False,False,False,False,False,True,False
+Chicken Salad Pepper Vindaloo,Salad,"chef style, chicken, classic, garlic, pepper, salad, vindaloo",False,False,True,False,False,False,False,True,True
+Chickpea Grill,Main Course,"chickpea, ginger, grill, homestyle, street style",True,True,False,False,False,False,False,False,False
+Lentil Sushi,Appetizer,"homestyle, lentil, onion base, sushi, with peppers",True,True,False,False,False,False,False,False,False
+Turkey Pizza Cashew,Baked,"cashew, chef style, garlic, homestyle, pizza, turkey",False,False,True,False,True,False,False,False,False
+Turkey Paella Vindaloo Mild,Rice Dish,"homestyle, house special, mild, paella, turkey, vindaloo, with peppers",False,False,True,False,False,False,False,False,True
+Eggplant Dumplings,Appetizer,"classic, dumplings, eggplant",True,True,False,False,False,True,False,False,False
+Broccoli Wrap Pepper,Wrap / Sandwich,"broccoli, chef style, pepper, with herbs, wrap",True,True,False,False,False,False,False,True,False
+Pork Biryani,Rice Dish,"biryani, onion base, pork",False,False,True,False,False,False,False,False,False
+Cabbage Tacos Masala Chili,Appetizer,"cabbage, chili, coconut, creamy, masala, tacos, with peppers",True,True,False,False,False,False,False,True,False
+Lentil Wrap,Wrap / Sandwich,"lentil, roasted, street style, wrap",True,True,False,False,False,False,False,False,False
+Crab Masala Cashew Gf GF,Main Course,"cashew, crab, gf, homestyle, masala, spiced, with peppers",False,False,True,False,True,False,True,True,True
+Beef Roll Masala,Appetizer,"beef, coconut, masala, roll, with herbs",False,False,True,False,False,False,False,True,False
+Beetroot Pizza,Baked,"beetroot, classic, ginger, pizza",True,True,False,False,False,False,False,False,False
+Shrimp Skewers Peanut Gf GF,Appetizer,"coconut, gf, house special, peanut, shrimp, skewers",False,False,True,False,True,False,True,False,True
+Pork Roll Spicy,Appetizer,"classic, pork, roll, spiced, spicy, tomato base",False,False,True,False,False,False,False,False,False
+Beetroot Curry Mild,Main Course,"beetroot, curry, mild, tomato base, with herbs",True,True,False,False,False,False,False,False,False
+Lamb Dumplings Garlic,Appetizer,"dumplings, garlic, house special, lamb, onion base, with herbs",False,False,True,False,False,False,False,False,False
+Mixed Veg Burger Garlic,Wrap / Sandwich,"burger, coconut, garlic, mixed veg, spicy, street style",True,True,False,False,False,False,False,False,False
+Mixed Veg Casserole Cheese Chili,Baked,"casserole, cheese, chili, mixed veg, spiced",True,True,False,True,False,False,False,True,False
+Ham Rice Bowl Peanut,Rice Dish,"ham, mild, peanut, rice bowl, with herbs",False,False,True,False,True,False,False,False,True
+Chicken Roll,Appetizer,"chicken, roll, spiced",False,False,True,False,False,False,False,False,False
+Fish Rice Bowl Chili Pepper,Rice Dish,"chili, classic, fish, grilled, pepper, rice bowl",False,False,True,False,False,False,True,True,True
+Duck Stir Fry Cashew,Main Course,"cashew, chef style, duck, stir fry",False,False,True,False,True,False,False,False,False
+Chickpea Butter Masala Cashew Vindaloo,Main Course,"butter masala, cashew, chickpea, creamy, ginger, homestyle, vindaloo",True,True,False,True,True,False,False,True,False
+Pork Quiche,Baked,"coconut, pork, quiche",False,False,True,False,False,True,False,False,False
+Broccoli Casserole Chili,Baked,"broccoli, casserole, chili, street style",True,True,False,False,False,False,False,True,False
+Chicken Broth Ginger Cheese,Soup,"broth, cheese, chicken, coconut, garlic, ginger",False,False,True,True,False,False,False,False,False
+Potato Wrap Vindaloo Gf GF,Wrap / Sandwich,"gf, potato, roasted, spicy, tomato base, vindaloo, wrap",True,True,False,False,False,False,False,True,True
+Ham Fritters,Appetizer,"fritters, grilled, ham, homestyle, tomato base",False,False,True,False,False,False,False,False,False
+Lentil Rice Bowl,Rice Dish,"garlic, lentil, rice bowl, with herbs",True,True,False,False,False,False,False,False,True
+Potato Dumplings Tikka Vindaloo,Appetizer,"dumplings, ginger, onion base, potato, spicy, tikka, vindaloo",True,True,False,False,False,False,False,True,False
+Broccoli Noodles Gf GF,Pasta / Noodles,"broccoli, chef style, creamy, gf, noodles, spicy",True,True,False,False,False,False,False,False,True
+Crab Butter Masala Tikka,Main Course,"butter masala, crab, creamy, street style, tikka, with herbs",False,False,True,True,False,False,True,True,False
+Tuna Pizza,Baked,"coconut, pizza, tuna",False,False,True,False,False,False,True,False,False
+Salmon Fried Rice Vindaloo,Rice Dish,"fried rice, house special, roasted, salmon, vindaloo",False,False,True,False,False,False,True,True,False
+Shrimp Fritters Peanut Pepper,Appetizer,"fritters, grilled, house special, mild, peanut, pepper, shrimp",False,False,True,False,True,False,True,True,False
+Bacon Dumplings,Appetizer,"bacon, dumplings, mild, spiced",False,False,True,False,False,False,False,False,False
+Lentil Grill,Main Course,"ginger, grill, lentil",True,True,False,False,False,False,False,False,False
+Beef Soup Butter Masala Creamy,Soup,"beef, butter masala, creamy, homestyle, soup, spiced",False,False,True,True,False,False,False,True,False
+Tofu Grill Tikka Vindaloo,Main Course,"coconut, grill, spiced, spicy, tikka, tofu, vindaloo",True,True,False,False,False,False,False,True,False
+Tuna Butter Masala Masala,Main Course,"butter masala, masala, onion base, tuna",False,False,True,True,False,False,True,True,False
+Carrot Tandoori,Main Course,"carrot, garlic, ginger, house special, tandoori",True,True,False,False,False,False,False,False,True
+Cauliflower Rice Bowl GF,Rice Dish,"rice bowl, gf",True,True,False,False,False,False,False,False,True
+Lentil Casserole Gf Tikka GF,Baked,"casserole, garlic, gf, lentil, tikka",True,True,False,False,False,False,False,True,True
+Bacon Salad Butter Masala,Salad,"bacon, butter masala, salad, spicy",False,False,True,True,False,False,False,True,True
+Beef Grill,Main Course,"beef, garlic, ginger, grill, roasted",False,False,True,False,False,False,False,False,False
+Carrot Curry Masala Butter Masala,Main Course,"butter masala, carrot, curry, masala, with peppers",True,True,False,True,False,False,False,True,False
+Peas Curry Spicy Chili,Main Course,"chili, coconut, curry, peas, spicy",True,True,False,False,False,False,False,True,False
+Paneer Vindaloo Cheese Chili,Main Course,"cheese, chili, coconut, paneer, vindaloo",True,False,False,True,False,False,False,True,False
+Broccoli Pasta Creamy Gf GF,Pasta / Noodles,"broccoli, chef style, classic, creamy, gf, pasta, tomato base",True,True,False,True,False,False,False,False,True
+Salmon Soup Peanut Spicy,Soup,"garlic, peanut, salmon, soup, spicy",False,False,True,False,True,False,True,False,False
+Cabbage Soup Korma,Soup,"cabbage, garlic, korma, soup, spiced, with peppers",True,True,False,True,False,False,False,False,False
+Crab Biryani Gf Mild GF,Rice Dish,"biryani, classic, crab, gf, homestyle, mild",False,False,True,False,False,False,True,False,True
+Beef Butter Masala,Main Course,"beef, butter masala, chef style",False,False,True,True,False,False,False,True,False
+Spinach Vindaloo Pepper Vindaloo,Main Course,"mild, pepper, spinach, street style, tomato base, vindaloo",True,True,False,False,False,False,False,True,False
+Lentil Paella Chili,Rice Dish,"chili, homestyle, lentil, onion base, paella, tomato base",True,True,False,False,False,False,False,True,True
+Peas Paella Ginger Garlic,Rice Dish,"classic, garlic, ginger, paella, peas, with peppers",True,True,False,False,False,False,False,False,True
+Lamb Pasta Vindaloo,Pasta / Noodles,"lamb, pasta, spicy, tomato base, vindaloo, with herbs",False,False,True,False,False,False,False,True,False
+Spinach Pasta Cheese,Pasta / Noodles,"cheese, pasta, spiced, spinach, tomato base",True,True,False,True,False,False,False,False,False
+Salmon Biryani,Rice Dish,"biryani, salmon, with peppers",False,False,True,False,False,False,True,False,False
+Turkey Broth,Soup,"broth, coconut, ginger, spicy, turkey",False,False,True,False,False,False,False,False,False
+Turkey Sushi Cheese Gf GF,Appetizer,"cheese, creamy, garlic, gf, sushi, turkey, with peppers",False,False,True,True,False,False,False,False,True
+Potato Pizza Ginger Peanut,Baked,"chef style, ginger, onion base, peanut, pizza, potato, with peppers",True,True,False,False,True,False,False,False,False
+Paneer Paella,Rice Dish,"creamy, grilled, paella, paneer, tomato base",True,False,False,True,False,False,False,False,True
+Ham Muffin,Baked,"ham, homestyle, muffin, spicy",False,False,True,False,False,False,False,False,False
+Duck Noodles,Pasta / Noodles,"duck, homestyle, noodles, with herbs",False,False,True,False,False,False,False,False,False
+Cabbage Muffin Creamy Peanut,Baked,"cabbage, creamy, muffin, peanut",True,True,False,True,True,False,False,False,False
+Pork Pasta Gf GF,Pasta / Noodles,"coconut, gf, homestyle, pasta, pork, tomato base",False,False,True,False,False,False,False,False,True
+Tofu Fried Rice Korma Tikka,Rice Dish,"fried rice, homestyle, korma, spicy, tikka, tofu",True,True,False,True,False,False,False,True,False
+Cauliflower Broth Cashew Chili,Soup,"broth, cashew, cauliflower, chili, coconut, with herbs",True,True,False,False,True,False,False,True,False
+Paneer Burger Mild Butter Masala,Wrap / Sandwich,"burger, butter masala, grilled, mild, paneer",True,False,False,True,False,False,False,False,False
+Turkey Fritters,Appetizer,"coconut, fritters, spicy, turkey, with herbs",False,False,True,False,False,False,False,False,False
+Chicken Quiche Ginger,Baked,"chef style, chicken, ginger, quiche",False,False,True,False,False,True,False,False,False
+Fish Biryani,Rice Dish,"biryani, fish, spicy",False,False,True,False,False,False,True,False,False
+Lentil Skewers,Appetizer,"coconut, lentil, skewers",True,True,False,False,False,False,False,False,False
+Eggplant Quiche Spicy Mild,Baked,"eggplant, garlic, mild, quiche, spicy",True,True,False,False,False,True,False,False,False
+Lentil Salad Gf GF,Salad,"garlic, gf, lentil, salad, spicy, with herbs",True,True,False,False,False,False,False,False,True
+Cauliflower Quiche,Baked,"cauliflower, onion base, quiche, with herbs",True,True,False,False,False,True,False,False,False
+Paneer Butter Masala Creamy Garlic,Main Course,"butter masala, creamy, garlic, house special, paneer, with herbs",True,False,False,True,False,False,False,True,False
+Tuna Sandwich Butter Masala Korma,Wrap / Sandwich,"butter masala, korma, onion base, sandwich, tuna",False,False,True,True,False,False,True,True,False
+Cauliflower Vindaloo,Main Course,"cauliflower, grilled, vindaloo",True,True,False,False,False,False,False,True,False
+Potato Dumplings,Appetizer,"chef style, creamy, dumplings, ginger, potato",True,True,False,False,False,False,False,False,False
+Lamb Tandoori,Main Course,"chef style, lamb, tandoori",False,False,True,False,False,False,False,False,True
+Duck Wrap,Wrap / Sandwich,"chef style, duck, ginger, spicy, wrap",False,False,True,False,False,False,False,False,False
+Carrot Korma,Main Course,"carrot, korma, roasted, tomato base",True,True,False,True,False,False,False,False,False
+Mushroom Biryani Butter Masala Chili,Rice Dish,"biryani, butter masala, chili, coconut, mild, mushroom",True,True,False,True,False,False,False,True,False
+Chickpea Korma Mild,Main Course,"chickpea, classic, ginger, grilled, korma, mild",True,True,False,True,False,False,False,False,False
+Eggplant Noodles Korma Ginger,Pasta / Noodles,"creamy, eggplant, ginger, grilled, korma, noodles",True,True,False,True,False,True,False,False,False
+Chicken Fritters Butter Masala Gf GF,Appetizer,"butter masala, chicken, fritters, gf, tomato base, with herbs",False,False,True,True,False,False,False,True,True
+Radish Quiche Peanut,Baked,"garlic, peanut, quiche, radish",True,True,False,False,True,True,False,False,False
+Salmon Wrap Spicy Korma,Wrap / Sandwich,"grilled, homestyle, korma, salmon, spicy, tomato base, wrap",False,False,True,True,False,False,True,False,False
+Broccoli Tandoori Peanut Garlic,Main Course,"broccoli, garlic, peanut, tandoori, with peppers",True,True,False,False,True,False,False,False,True
+Lentil Dumplings,Appetizer,"dumplings, lentil, spicy, tomato base",True,True,False,False,False,False,False,False,False
+Eggplant Tandoori Garlic,Main Course,"classic, eggplant, garlic, ginger, tandoori",True,True,False,False,False,True,False,False,True
+Paneer Biryani,Rice Dish,"biryani, classic, grilled, paneer, street style",True,False,False,True,False,False,False,False,False
+Pork Rice Bowl Masala Butter Masala,Rice Dish,"butter masala, classic, masala, pork, rice bowl, spicy, with peppers",False,False,True,True,False,False,False,True,True
+Radish Masala,Main Course,"masala, onion base, radish, spiced, spicy",True,True,False,False,False,False,False,True,False
+Lamb Tacos,Appetizer,"ginger, lamb, tacos, with herbs",False,False,True,False,False,False,False,False,False
+Fish Pizza,Baked,"fish, homestyle, onion base, pizza, with herbs",False,False,True,False,False,False,True,False,False
+Bacon Casserole Gf Chili GF,Baked,"bacon, casserole, chili, gf, house special, roasted",False,False,True,False,False,False,False,True,True
+Spinach Biryani Chili,Rice Dish,"biryani, chili, ginger, mild, spinach",True,True,False,False,False,False,False,True,False
+Broccoli Salad Cashew Masala,Salad,"broccoli, cashew, masala, salad, spiced",True,True,False,False,True,False,False,True,True
+Turkey Curry Garlic,Main Course,"curry, garlic, homestyle, onion base, tomato base, turkey",False,False,True,False,False,False,False,False,False
+Lentil Burger Garlic Spicy,Wrap / Sandwich,"burger, garlic, house special, lentil, spiced, spicy, with peppers",True,True,False,False,False,False,False,False,False
+Turkey Rice Bowl Peanut Garlic,Rice Dish,"garlic, peanut, rice bowl, turkey, with herbs",False,False,True,False,True,False,False,False,True
+Carrot Fritters Cashew,Appetizer,"carrot, cashew, classic, fritters, onion base, with peppers",True,True,False,False,True,False,False,False,False
+Potato Sandwich,Wrap / Sandwich,"classic, homestyle, potato, sandwich",True,True,False,False,False,False,False,False,False
+Cauliflower Dumplings Mild Gf GF,Appetizer,"cauliflower, creamy, dumplings, gf, homestyle, mild, onion base",True,True,False,False,False,False,False,False,True
+Peas Tandoori Garlic Ginger,Main Course,"garlic, ginger, homestyle, peas, spicy, tandoori",True,True,False,False,False,False,False,False,True
+Bacon Soup Chili,Soup,"bacon, chili, soup, street style, tomato base",False,False,True,False,False,False,False,True,False
+Broccoli Sushi Masala,Appetizer,"broccoli, homestyle, house special, masala, sushi",True,True,False,False,False,False,False,True,False
+Cauliflower Broth Cheese,Soup,"broth, cauliflower, cheese, onion base, spicy",True,True,False,True,False,False,False,False,False
+Fish Fritters Spicy,Appetizer,"coconut, fish, fritters, house special, mild, spicy",False,False,True,False,False,False,True,False,False
+Lamb Grill Ginger Masala,Main Course,"garlic, ginger, grill, lamb, masala",False,False,True,False,False,False,False,True,False
+Salmon Quiche Gf GF,Baked,"coconut, gf, mild, quiche, salmon, with peppers",False,False,True,False,False,True,True,False,True
+Carrot Pasta Ginger Chili,Pasta / Noodles,"carrot, chili, ginger, grilled, pasta",True,True,False,False,False,False,False,True,False
+Lamb Quiche Peanut,Baked,"grilled, lamb, peanut, quiche",False,False,True,False,True,True,False,False,False
+Bacon Grill Vindaloo,Main Course,"bacon, grill, grilled, vindaloo",False,False,True,False,False,False,False,True,False
+Pork Casserole,Baked,"casserole, creamy, grilled, pork, street style",False,False,True,False,False,False,False,False,False
+Duck Korma,Main Course,"creamy, duck, korma, with herbs, with peppers",False,False,True,True,False,False,False,False,False
+Mixed Veg Rice Bowl Spicy Masala,Rice Dish,"chef style, masala, mixed veg, rice bowl, spicy, street style",True,True,False,False,False,False,False,True,True
+Lamb Sushi,Appetizer,"creamy, lamb, sushi",False,False,True,False,False,False,False,False,False
+Tofu Quiche Peanut Spicy,Baked,"homestyle, house special, peanut, quiche, spicy, tofu, with peppers",True,True,False,False,True,True,False,False,False
+Radish Butter Masala,Main Course,"butter masala, chef style, radish, spicy, with herbs",True,True,False,True,False,False,False,True,False
+Cabbage Fritters,Appetizer,"cabbage, fritters, grilled, with herbs",True,True,False,False,False,False,False,False,False
+Fish Skewers,Appetizer,"fish, garlic, ginger, skewers",False,False,True,False,False,False,True,False,False
+Eggplant Salad Cheese Spicy,Salad,"cheese, eggplant, grilled, salad, spicy, street style, tomato base",True,True,False,True,False,True,False,False,True
+Tofu Dumplings Garlic Cashew,Appetizer,"cashew, creamy, dumplings, garlic, street style, tofu",True,True,False,False,True,False,False,False,False
+Paneer Tikka Masala,Main Course,"tikka, masala, creamy",True,False,False,True,False,False,False,True,False
+Shrimp Rice Bowl Cheese Tikka,Rice Dish,"cheese, rice bowl, shrimp, spicy, tikka",False,False,True,True,False,False,True,True,True
+Duck Dumplings Chili Masala,Appetizer,"chili, duck, dumplings, garlic, masala",False,False,True,False,False,False,False,True,False
+Peas Pizza Chili,Baked,"chili, coconut, peas, pizza",True,True,False,False,False,False,False,True,False
+Duck Stir Fry Ginger,Main Course,"duck, garlic, ginger, grilled, stir fry, tomato base",False,False,True,False,False,False,False,False,False
+Lamb Muffin Cashew,Baked,"cashew, classic, coconut, lamb, muffin, spiced",False,False,True,False,True,False,False,False,False
+Potato Biryani Mild Creamy,Rice Dish,"biryani, creamy, ginger, mild, potato",True,True,False,True,False,False,False,False,False
+Paneer Salad,Salad,"creamy, mild, paneer, salad, spiced",True,False,False,True,False,False,False,False,True
+Duck Soup,Soup,"coconut, duck, house special, soup, spiced",False,False,True,False,False,False,False,False,False
+Tuna Broth Butter Masala Mild,Soup,"broth, butter masala, ginger, mild, spicy, street style, tuna",False,False,True,True,False,False,True,False,False
+Carrot Sushi Vindaloo Cheese,Appetizer,"carrot, cheese, homestyle, sushi, vindaloo",True,True,False,True,False,False,False,True,False
+Pork Stir Fry Spicy Gf GF,Main Course,"gf, pork, spicy, stir fry, with peppers",False,False,True,False,False,False,False,False,True
+Ham Casserole Chili,Baked,"casserole, chili, ham, onion base",False,False,True,False,False,False,False,True,False
+Lentil Pasta Tikka,Pasta / Noodles,"homestyle, lentil, pasta, tikka",True,True,False,False,False,False,False,True,False
+Tuna Sushi,Appetizer,"coconut, mild, sushi, tuna, with herbs",False,False,True,False,False,False,True,False,False
+Lamb Grill,Main Course,"grill, homestyle, lamb, with herbs",False,False,True,False,False,False,False,False,False
+Carrot Salad Butter Masala Spicy,Salad,"butter masala, carrot, chef style, grilled, salad, spicy, street style",True,True,False,True,False,False,False,True,True
+Mixed Veg Korma Masala Pepper,Main Course,"grilled, korma, masala, mixed veg, pepper, street style",True,True,False,True,False,False,False,True,False
+Ham Salad,Salad,"ham, onion base, salad, spicy, with herbs",False,False,True,False,False,False,False,False,True
+Duck Tacos Cashew Ginger,Appetizer,"cashew, duck, ginger, house special, onion base, tacos",False,False,True,False,True,False,False,False,False
+Salmon Vindaloo Peanut Tikka,Main Course,"peanut, salmon, spicy, tikka, vindaloo",False,False,True,False,True,False,True,True,False
+Fish Stir Fry,Main Course,"chef style, classic, fish, stir fry",False,False,True,False,False,False,True,False,False
+Tofu Masala Cashew,Main Course,"cashew, masala, spicy, tofu",True,True,False,False,True,False,False,True,False
+Peas Muffin Tikka Cashew,Baked,"cashew, creamy, muffin, peas, tikka",True,True,False,False,True,False,False,True,False
+Ham Butter Masala,Main Course,"butter masala, ham, mild",False,False,True,True,False,False,False,True,False
+Potato Curry Korma,Main Course,"curry, korma, potato, roasted, street style, tomato base",True,True,False,True,False,False,False,False,False
+Cauliflower Roll Gf Creamy GF,Appetizer,"cauliflower, creamy, gf, roll, street style",True,True,False,True,False,False,False,False,True
+Cauliflower Pizza Masala Ginger,Baked,"cauliflower, ginger, homestyle, masala, pizza",True,True,False,False,False,False,False,True,False
+Salmon Grill Cashew Butter Masala,Main Course,"butter masala, cashew, chef style, grill, house special, salmon, street style",False,False,True,True,True,False,True,True,False
+Potato Pasta Cashew,Pasta / Noodles,"cashew, creamy, house special, pasta, potato",True,True,False,False,True,False,False,False,False
+Tuna Sushi Cashew Gf GF,Appetizer,"cashew, classic, gf, sushi, tuna",False,False,True,False,True,False,True,False,True
+Paneer Korma,Main Course,"grilled, korma, mild, paneer, spiced",True,False,False,True,False,False,False,False,False
+Potato Salad Masala,Salad,"chef style, garlic, masala, potato, salad",True,True,False,False,False,False,False,True,True
+Ham Fried Rice Pepper Mild,Rice Dish,"fried rice, ham, mild, pepper, with peppers",False,False,True,False,False,False,False,False,False
+Spinach Soup,Soup,"coconut, onion base, soup, spicy, spinach",True,True,False,False,False,False,False,False,False
+Goat Broth Gf Tikka GF,Soup,"broth, gf, goat, house special, street style, tikka",False,False,True,False,False,False,False,True,True
+Tuna Dumplings Vindaloo Gf GF,Appetizer,"dumplings, gf, ginger, house special, mild, tuna, vindaloo",False,False,True,False,False,False,True,True,True
+Crab Fried Rice,Rice Dish,"classic, crab, fried rice, grilled",False,False,True,False,False,False,True,False,False
+Goat Tandoori,Main Course,"goat, tandoori, tomato base",False,False,True,False,False,False,False,False,True
+Beef Skewers Korma,Appetizer,"beef, house special, korma, onion base, skewers, tomato base",False,False,True,True,False,False,False,False,False
+Mushroom Pasta Gf Peanut GF,Pasta / Noodles,"garlic, gf, ginger, grilled, mushroom, pasta, peanut",True,True,False,False,True,False,False,False,True
+Cabbage Sushi,Appetizer,"cabbage, homestyle, street style, sushi, with peppers",True,True,False,False,False,False,False,False,False
+Bacon Korma Spicy Garlic,Main Course,"bacon, chef style, coconut, garlic, korma, roasted, spicy",False,False,True,True,False,False,False,False,False
+Turkey Salad Pepper,Salad,"creamy, ginger, house special, pepper, salad, turkey",False,False,True,False,False,False,False,True,True
+Peas Rice Bowl Gf Chili GF,Rice Dish,"chili, gf, peas, rice bowl, tomato base, with peppers",True,True,False,False,False,False,False,True,True
+Chickpea Noodles Tikka Mild,Pasta / Noodles,"chickpea, homestyle, mild, noodles, spiced, tikka",True,True,False,False,False,False,False,False,False
+Peas Paella Garlic Masala,Rice Dish,"garlic, masala, paella, peas, street style",True,True,False,False,False,False,False,True,True
+Chickpea Sushi Gf Tikka GF,Appetizer,"chickpea, gf, homestyle, house special, sushi, tikka",True,True,False,False,False,False,False,True,True
+Cauliflower Wrap,Wrap / Sandwich,"cauliflower, coconut, creamy, with peppers, wrap",True,True,False,False,False,False,False,False,False
+Crab Grill Cheese Garlic,Main Course,"cheese, chef style, crab, garlic, grill",False,False,True,True,False,False,True,False,False
+Duck Broth Tikka Peanut,Soup,"broth, creamy, duck, homestyle, peanut, tikka",False,False,True,False,True,False,False,True,False
+Salmon Vindaloo Chili,Main Course,"chili, homestyle, salmon, spicy, tomato base, vindaloo",False,False,True,False,False,False,True,True,False
+Broccoli Tacos Masala Tikka,Appetizer,"broccoli, creamy, masala, mild, street style, tacos, tikka",True,True,False,False,False,False,False,True,False
+Bacon Biryani,Rice Dish,"bacon, biryani, classic, ginger, mild",False,False,True,False,False,False,False,False,False
+Lentil Roll,Appetizer,"classic, homestyle, lentil, roll",True,True,False,False,False,False,False,False,False
+Fish Pasta Tikka,Pasta / Noodles,"fish, grilled, pasta, spiced, tikka",False,False,True,False,False,False,True,True,False
+Lentil Masala Cashew,Main Course,"cashew, creamy, lentil, masala",True,True,False,False,True,False,False,True,False
+Lamb Sushi Cashew,Appetizer,"cashew, coconut, lamb, onion base, sushi, tomato base",False,False,True,False,True,False,False,False,False
+Crab Paella Cheese,Rice Dish,"cheese, crab, ginger, onion base, paella, spiced",False,False,True,True,False,False,True,False,True
+Lamb Muffin Pepper,Baked,"grilled, lamb, muffin, onion base, pepper",False,False,True,False,False,False,False,True,False
+Crab Salad Masala Vindaloo,Salad,"crab, creamy, masala, salad, tomato base, vindaloo, with peppers",False,False,True,False,False,False,True,True,True
+Broccoli Dumplings Korma,Appetizer,"broccoli, dumplings, ginger, korma",True,True,False,True,False,False,False,False,False
+Mixed Veg Tacos,Appetizer,"coconut, mixed veg, spiced, street style, tacos",True,True,False,False,False,False,False,False,False
+Bacon Sandwich,Wrap / Sandwich,"bacon, garlic, mild, sandwich, street style",False,False,True,False,False,False,False,False,False
+Chickpea Curry,Main Course,"chickpea, curry, ginger, street style, tomato base",True,True,False,False,False,False,False,False,False
+Lamb Pasta,Pasta / Noodles,"homestyle, lamb, pasta, with peppers",False,False,True,False,False,False,False,False,False
+Chickpea Tandoori Cheese Vindaloo,Main Course,"cheese, chickpea, coconut, ginger, street style, tandoori, vindaloo",True,True,False,True,False,False,False,True,True
+Eggplant Roll Chili,Appetizer,"chili, eggplant, ginger, mild, roll",True,True,False,False,False,True,False,True,False
+Broccoli Pasta Garlic,Pasta / Noodles,"broccoli, garlic, homestyle, onion base, pasta, with herbs",True,True,False,False,False,False,False,False,False
+Lamb Butter Masala,Main Course,"butter masala, house special, lamb, onion base, with herbs",False,False,True,True,False,False,False,True,False
+Bacon Wrap Butter Masala Vindaloo,Wrap / Sandwich,"bacon, butter masala, ginger, house special, vindaloo, wrap",False,False,True,True,False,False,False,True,False
+Paneer Tandoori,Main Course,"ginger, paneer, tandoori",True,False,False,True,False,False,False,False,True
+Bacon Pizza Chili,Baked,"bacon, chili, creamy, pizza",False,False,True,False,False,False,False,True,False
+Goat Burger,Wrap / Sandwich,"burger, classic, goat, spicy, with peppers",False,False,True,False,False,False,False,False,False
+Cabbage Salad Pepper Chili,Salad,"cabbage, chili, creamy, pepper, salad, spiced",True,True,False,False,False,False,False,True,True
+Ham Sushi Spicy Garlic,Appetizer,"classic, garlic, ham, spicy, sushi",False,False,True,False,False,False,False,False,False
+Goat Tandoori Vindaloo Spicy,Main Course,"goat, homestyle, spicy, tandoori, vindaloo",False,False,True,False,False,False,False,True,True
+Mushroom Fried Rice,Rice Dish,"chef style, fried rice, mushroom, spiced, with peppers",True,True,False,False,False,False,False,False,False
+Radish Sushi Vindaloo,Appetizer,"ginger, radish, sushi, vindaloo",True,True,False,False,False,False,False,True,False
+Cabbage Noodles Chili Gf GF,Pasta / Noodles,"cabbage, chili, classic, gf, noodles, street style, with herbs",True,True,False,False,False,False,False,True,True
+Carrot Broth Ginger Korma,Soup,"broth, carrot, ginger, korma, street style",True,True,False,True,False,False,False,False,False
+Lamb Noodles Masala Cashew,Pasta / Noodles,"cashew, garlic, ginger, lamb, masala, mild, noodles",False,False,True,False,True,False,False,True,False
+Radish Korma Gf Garlic GF,Main Course,"garlic, gf, korma, radish, with peppers",True,True,False,True,False,False,False,False,True
+Bacon Fritters,Appetizer,"bacon, fritters, homestyle, tomato base",False,False,True,False,False,False,False,False,False
+Duck Skewers Gf Vindaloo GF,Appetizer,"duck, gf, skewers, vindaloo, with peppers",False,False,True,False,False,False,False,True,True
+Bacon Sushi Butter Masala,Appetizer,"bacon, butter masala, spicy, sushi",False,False,True,True,False,False,False,True,False
+Tuna Burger Butter Masala,Wrap / Sandwich,"burger, butter masala, spicy, tuna, with herbs, with peppers",False,False,True,True,False,False,True,True,False
+Spinach Tandoori Masala Garlic,Main Course,"classic, garlic, masala, onion base, spinach, tandoori",True,True,False,False,False,False,False,True,True
+Crab Fritters Spicy Peanut,Appetizer,"crab, fritters, grilled, mild, peanut, spicy, tomato base",False,False,True,False,True,False,True,False,False
+Turkey Biryani Chili Butter Masala,Rice Dish,"biryani, butter masala, chili, mild, spicy, turkey",False,False,True,True,False,False,False,True,False
+Turkey Masala Peanut Korma,Main Course,"ginger, grilled, korma, masala, peanut, turkey",False,False,True,True,True,False,False,True,False
+Beetroot Fried Rice,Rice Dish,"beetroot, creamy, fried rice",True,True,False,False,False,False,False,False,False
+Chicken Casserole Vindaloo,Baked,"casserole, chicken, creamy, ginger, homestyle, vindaloo",False,False,True,False,False,False,False,True,False
+Cabbage Wrap Mild Gf GF,Wrap / Sandwich,"cabbage, gf, mild, spiced, wrap",True,True,False,False,False,False,False,False,True
+Spinach Sandwich Cashew,Wrap / Sandwich,"cashew, roasted, sandwich, spinach, street style",True,True,False,False,True,False,False,False,False
+Lentil Tacos Korma Peanut,Appetizer,"korma, lentil, onion base, peanut, tacos",True,True,False,True,True,False,False,False,False
+Lentil Biryani Pepper,Rice Dish,"biryani, garlic, grilled, lentil, pepper",True,True,False,False,False,False,False,True,False
+Potato Tandoori Garlic,Main Course,"garlic, potato, spiced, street style, tandoori",True,True,False,False,False,False,False,False,True
+Salmon Salad Cheese Vindaloo,Salad,"cheese, creamy, house special, salad, salmon, vindaloo",False,False,True,True,False,False,True,True,True
+Cabbage Butter Masala Chili,Main Course,"butter masala, cabbage, chili, house special, roasted",True,True,False,True,False,False,False,True,False
+Radish Quiche,Baked,"classic, creamy, house special, quiche, radish",True,True,False,False,False,True,False,False,False
+Lamb Masala Peanut,Main Course,"coconut, lamb, masala, peanut",False,False,True,False,True,False,False,True,False
+Ham Burger,Wrap / Sandwich,"burger, ham, onion base, roasted, with herbs",False,False,True,False,False,False,False,False,False
+Goat Sushi Vindaloo Chili,Appetizer,"chili, coconut, goat, street style, sushi, vindaloo",False,False,True,False,False,False,False,True,False
+Radish Pizza Creamy Vindaloo,Baked,"creamy, pizza, radish, vindaloo, with peppers",True,True,False,True,False,False,False,True,False
+Carrot Grill Peanut,Main Course,"carrot, grill, onion base, peanut",True,True,False,False,True,False,False,False,False
+Lentil Pasta,Pasta / Noodles,"classic, lentil, pasta",True,True,False,False,False,False,False,False,False
+Peas Soup,Soup,"classic, peas, soup",True,True,False,False,False,False,False,False,False
+Chicken Korma Gf GF,Main Course,"chicken, gf, korma, tomato base",False,False,True,True,False,False,False,False,True
+Mixed Veg Quiche Masala,Baked,"classic, ginger, masala, mixed veg, quiche",True,True,False,False,False,True,False,True,False
+Lentil Fritters Ginger Creamy,Appetizer,"creamy, fritters, ginger, lentil, onion base, spiced",True,True,False,True,False,False,False,False,False
+Mushroom Curry Spicy Ginger,Main Course,"classic, curry, ginger, mushroom, spicy",True,True,False,False,False,False,False,False,False
+Cabbage Quiche,Baked,"cabbage, chef style, quiche, spicy",True,True,False,False,False,True,False,False,False
+Tofu Soup Korma,Soup,"ginger, house special, korma, roasted, soup, tofu",True,True,False,True,False,False,False,False,False
+Spinach Burger Spicy,Wrap / Sandwich,"burger, chef style, mild, spicy, spinach",True,True,False,False,False,False,False,False,False
+Crab Burger Cashew Ginger,Wrap / Sandwich,"burger, cashew, coconut, crab, ginger, street style",False,False,True,False,True,False,True,False,False
+Beef Burger Garlic Creamy,Wrap / Sandwich,"beef, burger, creamy, garlic, homestyle, mild, street style",False,False,True,True,False,False,False,False,False
+Mixed Veg Roll Masala,Appetizer,"grilled, masala, mixed veg, roll, spiced",True,True,False,False,False,False,False,True,False
+Tofu Sandwich Korma Ginger,Wrap / Sandwich,"ginger, korma, onion base, sandwich, tofu",True,True,False,True,False,False,False,False,False
+Beetroot Muffin Cheese,Baked,"beetroot, cheese, chef style, muffin",True,True,False,True,False,False,False,False,False
+Shrimp Pasta Mild,Pasta / Noodles,"coconut, mild, pasta, shrimp, with herbs",False,False,True,False,False,False,True,False,False
+Beef Fried Rice Creamy Ginger,Rice Dish,"beef, creamy, fried rice, ginger, grilled, spicy, with peppers",False,False,True,True,False,False,False,False,False
+Cabbage Salad,Salad,"cabbage, homestyle, salad",True,True,False,False,False,False,False,False,True
+Cauliflower Roll,Appetizer,"cauliflower, ginger, roll",True,True,False,False,False,False,False,False,False
+Cauliflower Quiche Vindaloo,Baked,"cauliflower, garlic, homestyle, quiche, spiced, vindaloo",True,True,False,False,False,True,False,True,False
+Crab Muffin,Baked,"coconut, crab, homestyle, muffin, onion base",False,False,True,False,False,False,True,False,False
+Spinach Casserole Spicy,Baked,"casserole, spicy, spinach, street style",True,True,False,False,False,False,False,False,False
+Paneer Rice Bowl,Rice Dish,"paneer, rice bowl, with peppers",True,False,False,True,False,False,False,False,True
+Radish Skewers Cheese Mild,Appetizer,"cheese, garlic, mild, radish, skewers, spiced",True,True,False,True,False,False,False,False,False
+Lentil Broth Garlic Cheese,Soup,"broth, cheese, garlic, lentil, mild",True,True,False,True,False,False,False,False,False
+Ham Stir Fry Mild Masala,Main Course,"creamy, ham, masala, mild, spicy, stir fry",False,False,True,False,False,False,False,False,False
+Broccoli Paella Gf GF,Rice Dish,"broccoli, coconut, gf, onion base, paella, spicy",True,True,False,False,False,False,False,False,True
+Tofu Wrap,Wrap / Sandwich,"house special, roasted, street style, tofu, wrap",True,True,False,False,False,False,False,False,False
+Chickpea Rice Bowl Vindaloo,Rice Dish,"chickpea, coconut, ginger, rice bowl, vindaloo",True,True,False,False,False,False,False,True,True
+Radish Muffin,Baked,"muffin, radish, street style, with peppers",True,True,False,False,False,False,False,False,False
+Cauliflower Fried Rice Cheese,Rice Dish,"cauliflower, cheese, fried rice, spiced, spicy, with peppers",True,True,False,True,False,False,False,False,False
+Bacon Burger Mild,Wrap / Sandwich,"bacon, burger, mild, with herbs",False,False,True,False,False,False,False,False,False
+Bacon Masala Chili Butter Masala,Main Course,"bacon, butter masala, chili, garlic, masala, with herbs",False,False,True,True,False,False,False,True,False
+Peas Vindaloo Cashew,Main Course,"cashew, grilled, peas, spicy, tomato base, vindaloo",True,True,False,False,True,False,False,True,False
+Shrimp Vindaloo Garlic Korma,Main Course,"garlic, korma, onion base, shrimp, spicy, vindaloo",False,False,True,True,False,False,True,True,False
+Spinach Dumplings,Appetizer,"creamy, dumplings, spinach, street style",True,True,False,False,False,False,False,False,False
+Crab Roll,Appetizer,"crab, house special, roll",False,False,True,False,False,False,True,False,False
+Chickpea Tandoori,Main Course,"chickpea, garlic, tandoori",True,True,False,False,False,False,False,False,True
+Mixed Veg Dumplings Masala Mild,Appetizer,"dumplings, grilled, masala, mild, mixed veg, tomato base",True,True,False,False,False,False,False,False,False
+Mushroom Grill Vindaloo Cheese,Main Course,"cheese, coconut, grill, mushroom, spicy, vindaloo",True,True,False,True,False,False,False,True,False
+Eggplant Rice Bowl Masala,Rice Dish,"eggplant, homestyle, house special, masala, mild, rice bowl",True,True,False,False,False,True,False,True,True
+Paneer Broth Vindaloo Mild,Soup,"broth, chef style, mild, paneer, street style, vindaloo",True,False,False,True,False,False,False,False,False
+Tuna Pizza Peanut,Baked,"mild, peanut, pizza, street style, tuna, with herbs",False,False,True,False,True,False,True,False,False
+Mushroom Salad,Salad,"mild, mushroom, roasted, salad",True,True,False,False,False,False,False,False,True
+Shrimp Soup Peanut,Soup,"coconut, peanut, shrimp, soup, spicy, with herbs",False,False,True,False,True,False,True,False,False
+Potato Roll Masala,Appetizer,"masala, mild, potato, roll",True,True,False,False,False,False,False,True,False
+Broccoli Roll Korma Peanut,Appetizer,"broccoli, classic, creamy, korma, peanut, roll, tomato base",True,True,False,True,True,False,False,False,False
+Potato Pasta Spicy Pepper,Pasta / Noodles,"coconut, pasta, pepper, potato, spicy, street style",True,True,False,False,False,False,False,True,False
+Tuna Vindaloo,Main Course,"tomato base, tuna, vindaloo",False,False,True,False,False,False,True,True,False
+Potato Wrap,Wrap / Sandwich,"chef style, potato, roasted, spiced, wrap",True,True,False,False,False,False,False,False,False
+Pork Vindaloo Garlic Spicy,Main Course,"garlic, house special, pork, roasted, spicy, vindaloo, with herbs",False,False,True,False,False,False,False,True,False
+Goat Rice Bowl,Rice Dish,"coconut, goat, rice bowl, spiced, spicy",False,False,True,False,False,False,False,False,True
+Turkey Wrap Gf Pepper GF,Wrap / Sandwich,"gf, grilled, pepper, turkey, with herbs, wrap",False,False,True,False,False,False,False,True,True
+Beef Casserole Cashew Ginger,Baked,"beef, cashew, casserole, ginger, tomato base, with peppers",False,False,True,False,True,False,False,False,False
+Radish Pizza Cheese,Baked,"cheese, coconut, pizza, radish, spiced, tomato base",True,True,False,True,False,False,False,False,False
+Bacon Quiche,Baked,"bacon, homestyle, quiche",False,False,True,False,False,True,False,False,False
+Paneer Casserole,Baked,"casserole, chef style, garlic, paneer, with peppers",True,False,False,True,False,False,False,False,False
+Cabbage Pasta Butter Masala,Pasta / Noodles,"butter masala, cabbage, chef style, pasta",True,True,False,True,False,False,False,True,False
+Peas Stir Fry Garlic,Main Course,"coconut, garlic, peas, stir fry, with herbs",True,True,False,False,False,False,False,False,False
+Broccoli Muffin Peanut Mild,Baked,"broccoli, garlic, mild, muffin, peanut, street style",True,True,False,False,True,False,False,False,False
+Chickpea Paella Cashew,Rice Dish,"cashew, chickpea, ginger, mild, paella",True,True,False,False,True,False,False,False,True
+Mushroom Pizza,Baked,"ginger, mushroom, pizza, with herbs",True,True,False,False,False,False,False,False,False
+Chicken Masala Butter Masala Gf GF,Main Course,"butter masala, chicken, gf, masala, onion base, with peppers",False,False,True,True,False,False,False,True,True
+Pork Skewers,Appetizer,"coconut, pork, skewers, tomato base",False,False,True,False,False,False,False,False,False
+Radish Paella Garlic Pepper,Rice Dish,"classic, garlic, house special, paella, pepper, radish, spicy",True,True,False,False,False,False,False,True,True
+Cabbage Roll Tikka,Appetizer,"cabbage, creamy, ginger, roll, tikka",True,True,False,False,False,False,False,True,False
+Duck Grill Garlic Peanut,Main Course,"duck, garlic, grill, peanut, street style",False,False,True,False,True,False,False,False,False
+Duck Burger Pepper,Wrap / Sandwich,"burger, coconut, duck, pepper",False,False,True,False,False,False,False,True,False
+Shrimp Sushi,Appetizer,"house special, shrimp, sushi",False,False,True,False,False,False,True,False,False
+Mushroom Muffin Garlic,Baked,"garlic, homestyle, muffin, mushroom, spicy",True,True,False,False,False,False,False,False,False
+Ham Wrap Tikka Vindaloo,Wrap / Sandwich,"coconut, ham, homestyle, tikka, vindaloo, wrap",False,False,True,False,False,False,False,True,False
+Salmon Stir Fry Vindaloo,Main Course,"garlic, salmon, stir fry, vindaloo",False,False,True,False,False,False,True,True,False
+Mushroom Stir Fry,Main Course,"mushroom, stir fry, street style",True,True,False,False,False,False,False,False,False
+Duck Broth Mild Chili,Soup,"broth, chili, duck, mild, roasted, spiced, spicy",False,False,True,False,False,False,False,False,False
+Tofu Muffin Butter Masala Korma,Baked,"butter masala, korma, muffin, onion base, spiced, tofu",True,True,False,True,False,False,False,True,False
+Mixed Veg Muffin Cheese Chili,Baked,"cheese, chili, ginger, mixed veg, muffin",True,True,False,True,False,False,False,True,False
+Lentil Quiche Ginger,Baked,"ginger, grilled, homestyle, lentil, quiche",True,True,False,False,False,True,False,False,False
+Beef Muffin Cashew,Baked,"beef, cashew, muffin, roasted",False,False,True,False,True,False,False,False,False
+Cabbage Casserole,Baked,"cabbage, casserole, coconut, creamy",True,True,False,False,False,False,False,False,False
+Beef Muffin Garlic Cashew,Baked,"beef, cashew, garlic, muffin, spicy, with herbs",False,False,True,False,True,False,False,False,False
+Fish Korma Tikka,Main Course,"fish, garlic, korma, mild, tikka",False,False,True,True,False,False,True,True,False
+Tofu Skewers,Appetizer,"grilled, roasted, skewers, tofu, tomato base",True,True,False,False,False,False,False,False,False
+Beetroot Paella Gf Mild GF,Rice Dish,"beetroot, gf, ginger, mild, paella",True,True,False,False,False,False,False,False,True
+Lamb Butter Masala Pepper,Main Course,"butter masala, creamy, lamb, pepper",False,False,True,True,False,False,False,True,False
+Tuna Skewers Vindaloo,Appetizer,"grilled, skewers, spicy, street style, tuna, vindaloo",False,False,True,False,False,False,True,True,False
+Shrimp Quiche,Baked,"coconut, quiche, shrimp, street style",False,False,True,False,False,True,True,False,False
+Carrot Wrap,Wrap / Sandwich,"carrot, chef style, wrap",True,True,False,False,False,False,False,False,False
+Salmon Tandoori Creamy Chili,Main Course,"chili, creamy, garlic, grilled, salmon, tandoori",False,False,True,True,False,False,True,True,True
+Duck Rice Bowl Garlic,Rice Dish,"duck, garlic, rice bowl, roasted, spiced",False,False,True,False,False,False,False,False,True
+Cabbage Vindaloo Cashew Butter Masala,Main Course,"butter masala, cabbage, cashew, house special, spiced, vindaloo",True,True,False,True,True,False,False,True,False
+Shrimp Dumplings,Appetizer,"chef style, dumplings, shrimp",False,False,True,False,False,False,True,False,False
+Mushroom Sushi Butter Masala Chili,Appetizer,"butter masala, chef style, chili, house special, mushroom, sushi",True,True,False,True,False,False,False,True,False
+Salmon Masala,Main Course,"creamy, ginger, masala, salmon, street style",False,False,True,False,False,False,True,True,False
+Broccoli Salad Masala Butter Masala,Salad,"broccoli, butter masala, chef style, coconut, masala, salad, spiced",True,True,False,True,False,False,False,True,True
+Lentil Tacos Spicy Pepper,Appetizer,"classic, ginger, house special, lentil, pepper, spicy, tacos",True,True,False,False,False,False,False,True,False
+Turkey Muffin Masala,Baked,"masala, muffin, spicy, turkey, with herbs",False,False,True,False,False,False,False,True,False
+Salmon Skewers Cashew,Appetizer,"cashew, house special, salmon, skewers, tomato base",False,False,True,False,True,False,True,False,False
+Chicken Fried Rice,Rice Dish,"chicken, fried rice, mild, with peppers",False,False,True,False,False,False,False,False,False
+Shrimp Pasta,Pasta / Noodles,"grilled, pasta, shrimp, spiced",False,False,True,False,False,False,True,False,False
+Beef Tacos Peanut Cashew,Appetizer,"beef, cashew, homestyle, peanut, roasted, street style, tacos",False,False,True,False,True,False,False,False,False
+Bacon Biryani Mild Chili,Rice Dish,"bacon, biryani, chili, house special, mild, roasted",False,False,True,False,False,False,False,False,False
+Goat Butter Masala,Main Course,"butter masala, goat, house special",False,False,True,True,False,False,False,True,False
+Beetroot Broth,Soup,"beetroot, broth, ginger, mild, spicy",True,True,False,False,False,False,False,False,False
+Eggplant Butter Masala,Main Course,"butter masala, eggplant, ginger, house special, with herbs",True,True,False,True,False,True,False,True,False
+Turkey Paella,Rice Dish,"onion base, paella, turkey",False,False,True,False,False,False,False,False,True
+Goat Skewers,Appetizer,"ginger, goat, onion base, skewers",False,False,True,False,False,False,False,False,False
+Spinach Noodles Peanut,Pasta / Noodles,"classic, noodles, peanut, spinach",True,True,False,False,True,False,False,False,False
+Carrot Sushi,Appetizer,"carrot, coconut, ginger, sushi",True,True,False,False,False,False,False,False,False
+Lamb Skewers,Appetizer,"homestyle, lamb, skewers",False,False,True,False,False,False,False,False,False
+Tofu Pasta,Pasta / Noodles,"chef style, pasta, spiced, tofu",True,True,False,False,False,False,False,False,False
+Mixed Veg Tandoori Chili,Main Course,"chili, coconut, mixed veg, tandoori",True,True,False,False,False,False,False,True,True
+Potato Soup Korma Garlic,Soup,"garlic, homestyle, korma, onion base, potato, soup",True,True,False,True,False,False,False,False,False
+Pork Masala Tikka,Main Course,"homestyle, masala, pork, tikka",False,False,True,False,False,False,False,True,False
+Pork Pizza Spicy,Baked,"garlic, pizza, pork, spicy",False,False,True,False,False,False,False,False,False
+Bacon Sushi Spicy,Appetizer,"bacon, roasted, spicy, sushi",False,False,True,False,False,False,False,False,False
+Chickpea Sushi Ginger,Appetizer,"chickpea, classic, garlic, ginger, sushi",True,True,False,False,False,False,False,False,False
+Tuna Pasta Cashew,Pasta / Noodles,"cashew, pasta, tomato base, tuna",False,False,True,False,True,False,True,False,False
+Ham Paella,Rice Dish,"ham, house special, mild, paella",False,False,True,False,False,False,False,False,True
+Lamb Paella,Rice Dish,"house special, lamb, paella, spicy, tomato base",False,False,True,False,False,False,False,False,True
+Cauliflower Fritters Creamy,Appetizer,"cauliflower, creamy, fritters, homestyle, spicy",True,True,False,True,False,False,False,False,False
+Turkey Sandwich Gf GF,Wrap / Sandwich,"classic, gf, sandwich, turkey",False,False,True,False,False,False,False,False,True
+Ham Masala,Main Course,"garlic, ham, masala, spiced, spicy",False,False,True,False,False,False,False,True,False
+Mushroom Butter Masala Korma,Main Course,"butter masala, korma, mushroom, street style, with herbs",True,True,False,True,False,False,False,True,False
+Duck Vindaloo,Main Course,"duck, garlic, spiced, vindaloo",False,False,True,False,False,False,False,True,False
+Duck Skewers Mild,Appetizer,"duck, mild, skewers, with peppers",False,False,True,False,False,False,False,False,False
+Carrot Broth Korma Butter Masala,Soup,"broth, butter masala, carrot, garlic, korma, mild, onion base",True,True,False,True,False,False,False,True,False
+Tuna Tacos Mild Vindaloo,Appetizer,"garlic, house special, mild, tacos, tuna, vindaloo",False,False,True,False,False,False,True,False,False
+Paneer Curry Creamy,Main Course,"creamy, curry, paneer, spicy",True,False,False,True,False,False,False,False,False
+Ham Tandoori,Main Course,"ham, house special, tandoori, tomato base",False,False,True,False,False,False,False,False,True
+Broccoli Skewers Cashew Peanut,Appetizer,"broccoli, cashew, peanut, skewers, spicy",True,True,False,False,True,False,False,False,False
+Bacon Grill Pepper,Main Course,"bacon, coconut, grill, pepper, street style, with herbs",False,False,True,False,False,False,False,True,False
+Duck Sushi Spicy,Appetizer,"duck, homestyle, spicy, sushi",False,False,True,False,False,False,False,False,False
+Mushroom Pizza Korma,Baked,"korma, mushroom, pizza, with peppers",True,True,False,True,False,False,False,False,False
+Beetroot Masala,Main Course,"beetroot, homestyle, masala, spicy",True,True,False,False,False,False,False,True,False
+Mixed Veg Korma Creamy,Main Course,"classic, creamy, korma, mixed veg",True,True,False,True,False,False,False,False,False
+Mushroom Vindaloo,Main Course,"classic, mushroom, vindaloo",True,True,False,False,False,False,False,True,False
+Chickpea Stir Fry Ginger,Main Course,"chickpea, coconut, ginger, house special, stir fry",True,True,False,False,False,False,False,False,False
+Spinach Curry Chili Tikka,Main Course,"chili, curry, house special, spinach, tikka, with peppers",True,True,False,False,False,False,False,True,False
+Paneer Sushi Creamy,Appetizer,"creamy, onion base, paneer, sushi, tomato base",True,False,False,True,False,False,False,False,False
+Chicken Stir Fry,Main Course,"chicken, grilled, homestyle, roasted, stir fry",False,False,True,False,False,False,False,False,False
+Beetroot Dumplings,Appetizer,"beetroot, dumplings, grilled, homestyle, with peppers",True,True,False,False,False,False,False,False,False
+Pork Tandoori,Main Course,"house special, pork, tandoori, tomato base",False,False,True,False,False,False,False,False,True
+Carrot Vindaloo Chili,Main Course,"carrot, chili, classic, coconut, grilled, vindaloo",True,True,False,False,False,False,False,True,False
+Mushroom Casserole Spicy Cashew,Baked,"cashew, casserole, coconut, mushroom, spicy, with herbs",True,True,False,False,True,False,False,False,False
+Carrot Stir Fry Tikka,Main Course,"carrot, homestyle, stir fry, tikka",True,True,False,False,False,False,False,True,False
+Cauliflower Masala Peanut,Main Course,"cauliflower, homestyle, masala, peanut, spicy",True,True,False,False,True,False,False,True,False
+Cauliflower Salad Ginger Masala,Salad,"cauliflower, classic, creamy, ginger, masala, salad, tomato base",True,True,False,False,False,False,False,True,True
+Radish Noodles Korma Cheese,Pasta / Noodles,"cheese, homestyle, korma, noodles, radish, tomato base, with peppers",True,True,False,True,False,False,False,False,False
+Ham Stir Fry Chili Butter Masala,Main Course,"butter masala, chili, garlic, ham, spicy, stir fry, tomato base",False,False,True,True,False,False,False,True,False
+Chicken Broth Vindaloo Spicy,Soup,"broth, chicken, garlic, grilled, spicy, vindaloo, with peppers",False,False,True,False,False,False,False,True,False
+Tuna Dumplings,Appetizer,"dumplings, ginger, tuna",False,False,True,False,False,False,True,False,False
+Eggplant Casserole Chili Cashew,Baked,"cashew, casserole, chili, eggplant, spiced, tomato base, with peppers",True,True,False,False,True,True,False,True,False
+Beetroot Grill,Main Course,"beetroot, coconut, grill",True,True,False,False,False,False,False,False,False
+Salmon Curry Chili,Main Course,"chili, curry, roasted, salmon",False,False,True,False,False,False,True,True,False
+Ham Roll Ginger Spicy,Appetizer,"garlic, ginger, ham, roll, spicy",False,False,True,False,False,False,False,False,False
+Mushroom Tacos,Appetizer,"house special, mushroom, tacos",True,True,False,False,False,False,False,False,False
+Broccoli Tandoori Creamy Chili,Main Course,"broccoli, chili, creamy, house special, tandoori",True,True,False,True,False,False,False,True,True
+Carrot Vindaloo,Main Course,"carrot, spiced, vindaloo",True,True,False,False,False,False,False,True,False
+Chicken Sushi Cheese Vindaloo,Appetizer,"cheese, chicken, coconut, spiced, spicy, sushi, vindaloo",False,False,True,True,False,False,False,True,False
+Mixed Veg Pizza Chili,Baked,"chili, mixed veg, pizza, spiced, spicy, tomato base",True,True,False,False,False,False,False,True,False
+Beef Salad Creamy Vindaloo,Salad,"beef, creamy, onion base, salad, vindaloo",False,False,True,True,False,False,False,True,True
+Tuna Fritters Korma,Appetizer,"chef style, classic, fritters, korma, roasted, tuna",False,False,True,True,False,False,True,False,False
+Cauliflower Soup,Soup,"cauliflower, onion base, soup",True,True,False,False,False,False,False,False,False
+Cauliflower Biryani Butter Masala,Rice Dish,"biryani, butter masala, cauliflower, chef style",True,True,False,True,False,False,False,True,False
+Duck Muffin,Baked,"classic, duck, mild, muffin, with peppers",False,False,True,False,False,False,False,False,False
+Carrot Fried Rice Tikka,Rice Dish,"carrot, fried rice, street style, tikka",True,True,False,False,False,False,False,True,False
+Eggplant Masala Vindaloo,Main Course,"eggplant, ginger, masala, mild, vindaloo",True,True,False,False,False,True,False,True,False
+Chickpea Sandwich Pepper,Wrap / Sandwich,"chickpea, ginger, pepper, sandwich, with peppers",True,True,False,False,False,False,False,True,False
+Lentil Skewers Pepper,Appetizer,"garlic, lentil, pepper, skewers",True,True,False,False,False,False,False,True,False
+Salmon Sandwich Garlic,Wrap / Sandwich,"garlic, homestyle, mild, roasted, salmon, sandwich",False,False,True,False,False,False,True,False,False
+Radish Broth Butter Masala Mild,Soup,"broth, butter masala, grilled, mild, onion base, radish",True,True,False,True,False,False,False,False,False
+Eggplant Skewers Mild Korma,Appetizer,"eggplant, garlic, korma, mild, skewers",True,True,False,True,False,True,False,False,False
+Broccoli Casserole Masala Butter Masala,Baked,"broccoli, butter masala, casserole, masala, spiced",True,True,False,True,False,False,False,True,False
+Broccoli Broth Creamy Vindaloo,Soup,"broccoli, broth, creamy, grilled, tomato base, vindaloo",True,True,False,True,False,False,False,True,False
+Lamb Fried Rice,Rice Dish,"classic, fried rice, garlic, lamb",False,False,True,False,False,False,False,False,False
+Chickpea Curry Tikka,Main Course,"chickpea, curry, tikka, with peppers",True,True,False,False,False,False,False,True,False
+Cabbage Muffin Butter Masala Garlic,Baked,"butter masala, cabbage, garlic, grilled, muffin, roasted, street style",True,True,False,True,False,False,False,True,False
+Carrot Tacos Spicy Mild,Appetizer,"carrot, mild, onion base, roasted, spicy, tacos",True,True,False,False,False,False,False,False,False
+Spinach Soup Tikka Garlic,Soup,"garlic, soup, spiced, spinach, tikka",True,True,False,False,False,False,False,True,False
+Peas Butter Masala,Main Course,"butter masala, classic, onion base, peas",True,True,False,True,False,False,False,True,False
+Carrot Tacos Garlic Korma,Appetizer,"carrot, creamy, garlic, korma, tacos",True,True,False,True,False,False,False,False,False
+Goat Korma Cashew Tikka,Main Course,"cashew, creamy, goat, korma, mild, tikka",False,False,True,True,True,False,False,True,False
+Cauliflower Rice Bowl,Rice Dish,"cauliflower, chef style, garlic, rice bowl, with herbs",True,True,False,False,False,False,False,False,True
+Chickpea Buddha Bowl GF,Rice Dish,"quinoa bowl, gf, roasted",True,True,False,False,False,False,False,False,True
+Peas Grill Ginger Butter Masala,Main Course,"butter masala, ginger, grill, peas, with peppers",True,True,False,True,False,False,False,True,False
+Chickpea Casserole,Baked,"casserole, chickpea, creamy, spiced, spicy",True,True,False,False,False,False,False,False,False
+Mixed Veg Fritters Peanut Butter Masala,Appetizer,"butter masala, fritters, grilled, mixed veg, peanut, spiced, street style",True,True,False,True,True,False,False,True,False
+Beef Burger,Wrap / Sandwich,"beef, burger, coconut, grilled, onion base",False,False,True,False,False,False,False,False,False
+Paneer Burger Korma Ginger,Wrap / Sandwich,"burger, ginger, grilled, korma, mild, paneer",True,False,False,True,False,False,False,False,False
+Radish Biryani Masala Peanut,Rice Dish,"biryani, homestyle, masala, onion base, peanut, radish, spiced",True,True,False,False,True,False,False,True,False
+Beef Tandoori Masala Chili,Main Course,"beef, chili, masala, tandoori, with herbs",False,False,True,False,False,False,False,True,True
+Tofu Roll,Appetizer,"roll, tofu, tomato base",True,True,False,False,False,False,False,False,False
+Ham Casserole Peanut Cheese,Baked,"casserole, cheese, grilled, ham, peanut, spicy",False,False,True,True,True,False,False,False,False
+Cabbage Grill Spicy Butter Masala,Main Course,"butter masala, cabbage, grill, grilled, spicy, with peppers",True,True,False,True,False,False,False,True,False
+Radish Burger,Wrap / Sandwich,"burger, grilled, onion base, radish, with peppers",True,True,False,False,False,False,False,False,False
+Potato Rice Bowl,Rice Dish,"coconut, potato, rice bowl",True,True,False,False,False,False,False,False,True
+Crab Wrap Gf GF,Wrap / Sandwich,"crab, garlic, gf, street style, wrap",False,False,True,False,False,False,True,False,True
+Chicken Rice Bowl Spicy,Rice Dish,"chicken, creamy, garlic, rice bowl, spicy",False,False,True,False,False,False,False,False,True
+Beef Sushi,Appetizer,"beef, chef style, sushi",False,False,True,False,False,False,False,False,False
+Goat Wrap,Wrap / Sandwich,"coconut, goat, spiced, wrap",False,False,True,False,False,False,False,False,False
+Salmon Biryani Pepper Cashew,Rice Dish,"biryani, cashew, creamy, onion base, pepper, roasted, salmon",False,False,True,False,True,False,True,True,False
+Shrimp Casserole Masala,Baked,"casserole, grilled, masala, shrimp",False,False,True,False,False,False,True,True,False
+Tuna Grill Vindaloo,Main Course,"chef style, coconut, grill, tuna, vindaloo",False,False,True,False,False,False,True,True,False
+Eggplant Pizza Spicy Pepper,Baked,"eggplant, ginger, grilled, onion base, pepper, pizza, spicy",True,True,False,False,False,True,False,True,False
+Tofu Curry Pepper Cheese,Main Course,"cheese, coconut, creamy, curry, grilled, pepper, tofu",True,True,False,True,False,False,False,True,False
+Chickpea Wrap,Wrap / Sandwich,"chickpea, coconut, ginger, spicy, wrap",True,True,False,False,False,False,False,False,False
+Ham Grill,Main Course,"grill, ham, tomato base",False,False,True,False,False,False,False,False,False
+Carrot Fritters,Appetizer,"carrot, fritters, house special, tomato base",True,True,False,False,False,False,False,False,False
+Cauliflower Casserole Garlic Ginger,Baked,"casserole, cauliflower, garlic, ginger, spiced",True,True,False,False,False,False,False,False,False
+Peas Butter Masala Korma,Main Course,"butter masala, house special, korma, peas, spicy",True,True,False,True,False,False,False,True,False
+Cabbage Sushi Mild,Appetizer,"cabbage, garlic, mild, roasted, spicy, sushi",True,True,False,False,False,False,False,False,False
+Radish Skewers Tikka Butter Masala,Appetizer,"butter masala, grilled, mild, radish, skewers, tikka",True,True,False,True,False,False,False,True,False
+Eggplant Vindaloo Gf GF,Main Course,"eggplant, gf, house special, mild, vindaloo",True,True,False,False,False,True,False,True,True
+Mushroom Korma,Main Course,"creamy, garlic, korma, mushroom, spicy",True,True,False,True,False,False,False,False,False
+Mixed Veg Skewers Spicy Korma,Appetizer,"classic, grilled, korma, mixed veg, skewers, spiced, spicy",True,True,False,True,False,False,False,False,False
+Crab Quiche,Baked,"crab, quiche, spicy",False,False,True,False,False,True,True,False,False
+Ham Sandwich Masala Vindaloo,Wrap / Sandwich,"creamy, ham, masala, sandwich, vindaloo",False,False,True,False,False,False,False,True,False
+Goat Soup Peanut,Soup,"goat, house special, peanut, soup",False,False,True,False,True,False,False,False,False
+Fish Korma Butter Masala Tikka,Main Course,"butter masala, fish, garlic, korma, mild, spicy, tikka",False,False,True,True,False,False,True,True,False
+Lentil Casserole Pepper,Baked,"casserole, classic, coconut, lentil, pepper",True,True,False,False,False,False,False,True,False
+Bacon Wrap Cheese Spicy,Wrap / Sandwich,"bacon, cheese, chef style, mild, spicy, wrap",False,False,True,True,False,False,False,False,False
+Beetroot Noodles,Pasta / Noodles,"beetroot, noodles, onion base, with herbs",True,True,False,False,False,False,False,False,False
+Salmon Fried Rice Cheese Mild,Rice Dish,"cheese, creamy, fried rice, mild, salmon, spiced, spicy",False,False,True,True,False,False,True,False,False
+Crab Wrap Peanut,Wrap / Sandwich,"crab, garlic, peanut, wrap",False,False,True,False,True,False,True,False,False
+Cabbage Vindaloo Chili,Main Course,"cabbage, chili, classic, vindaloo",True,True,False,False,False,False,False,True,False
+Mushroom Soup Tikka Gf GF,Soup,"gf, mushroom, soup, tikka, with peppers",True,True,False,False,False,False,False,True,True
+Carrot Rice Bowl Gf Spicy GF,Rice Dish,"carrot, gf, house special, rice bowl, spicy",True,True,False,False,False,False,False,False,True
+Beef Rice Bowl Masala Cheese,Rice Dish,"beef, cheese, classic, masala, onion base, rice bowl",False,False,True,True,False,False,False,True,True
+Duck Pizza,Baked,"duck, garlic, pizza, spicy",False,False,True,False,False,False,False,False,False
+Lamb Pizza Garlic Chili,Baked,"chili, garlic, lamb, pizza",False,False,True,False,False,False,False,True,False
+Duck Butter Masala,Main Course,"butter masala, duck, onion base, spicy",False,False,True,True,False,False,False,True,False
+Tuna Quiche Tikka Spicy,Baked,"quiche, spicy, street style, tikka, tuna",False,False,True,False,False,True,True,True,False
+Crab Pizza Pepper Vindaloo,Baked,"crab, pepper, pizza, roasted, vindaloo",False,False,True,False,False,False,True,True,False
+Bacon Casserole Cheese Peanut,Baked,"bacon, casserole, cheese, garlic, peanut, street style",False,False,True,True,True,False,False,False,False
+Mushroom Sushi Korma Tikka,Appetizer,"creamy, grilled, korma, mushroom, spicy, sushi, tikka",True,True,False,True,False,False,False,True,False
+Potato Roll,Appetizer,"classic, onion base, potato, roll, with herbs",True,True,False,False,False,False,False,False,False
+Shrimp Grill Garlic Vindaloo,Main Course,"creamy, garlic, ginger, grill, house special, shrimp, vindaloo",False,False,True,False,False,False,True,True,False
+Lentil Rice Bowl Cashew,Rice Dish,"cashew, chef style, creamy, lentil, rice bowl, tomato base",True,True,False,False,True,False,False,False,True
+Beef Skewers Vindaloo Masala,Appetizer,"beef, creamy, masala, skewers, spicy, vindaloo",False,False,True,False,False,False,False,True,False
+Duck Pasta Gf GF,Pasta / Noodles,"duck, gf, ginger, pasta",False,False,True,False,False,False,False,False,True
+Radish Noodles,Pasta / Noodles,"noodles, radish, roasted, spiced",True,True,False,False,False,False,False,False,False
+Goat Stir Fry,Main Course,"ginger, goat, grilled, stir fry",False,False,True,False,False,False,False,False,False
+Cauliflower Pasta,Pasta / Noodles,"cauliflower, chef style, pasta",True,True,False,False,False,False,False,False,False
+Peas Casserole,Baked,"casserole, classic, ginger, peas",True,True,False,False,False,False,False,False,False
+Potato Masala Ginger,Main Course,"ginger, masala, potato, tomato base",True,True,False,False,False,False,False,True,False
+Peas Casserole Pepper Korma,Baked,"casserole, chef style, korma, peas, pepper, roasted, spiced",True,True,False,True,False,False,False,True,False
+Duck Noodles Tikka Cashew,Pasta / Noodles,"cashew, classic, duck, noodles, roasted, tikka",False,False,True,False,True,False,False,True,False
+Tuna Fritters,Appetizer,"fritters, ginger, tuna",False,False,True,False,False,False,True,False,False
+Eggplant Dumplings Cashew Tikka,Appetizer,"cashew, dumplings, eggplant, street style, tikka",True,True,False,False,True,True,False,True,False
+Cabbage Stir Fry,Main Course,"cabbage, house special, stir fry, tomato base",True,True,False,False,False,False,False,False,False
+Potato Paella,Rice Dish,"paella, potato, tomato base, with peppers",True,True,False,False,False,False,False,False,True
+Salmon Paella Butter Masala,Rice Dish,"butter masala, garlic, paella, salmon",False,False,True,True,False,False,True,True,True
+Turkey Vindaloo,Main Course,"homestyle, onion base, turkey, vindaloo",False,False,True,False,False,False,False,True,False
+Ham Noodles Ginger,Pasta / Noodles,"ginger, ham, house special, noodles",False,False,True,False,False,False,False,False,False
+Tuna Wrap Mild,Wrap / Sandwich,"mild, spicy, street style, tomato base, tuna, wrap",False,False,True,False,False,False,True,False,False
+Tuna Burger Chili Pepper,Wrap / Sandwich,"burger, chili, pepper, tuna, with peppers",False,False,True,False,False,False,True,True,False
+Chickpea Soup,Soup,"chickpea, garlic, soup, spiced",True,True,False,False,False,False,False,False,False
+Goat Sandwich,Wrap / Sandwich,"goat, onion base, sandwich",False,False,True,False,False,False,False,False,False
+Paneer Fried Rice Vindaloo,Rice Dish,"fried rice, garlic, paneer, vindaloo",True,False,False,True,False,False,False,True,False
+Ham Korma Pepper,Main Course,"garlic, ham, korma, mild, pepper, tomato base",False,False,True,True,False,False,False,True,False
+Bacon Tandoori Chili Korma,Main Course,"bacon, chili, coconut, korma, onion base, tandoori",False,False,True,True,False,False,False,True,True
+Pork Curry Garlic,Main Course,"curry, garlic, mild, pork, spiced, with peppers",False,False,True,False,False,False,False,False,False
+Broccoli Soup,Soup,"broccoli, house special, onion base, soup, street style",True,True,False,False,False,False,False,False,False
+Salmon Pasta,Pasta / Noodles,"pasta, salmon, tomato base",False,False,True,False,False,False,True,False,False
+Tofu Masala Butter Masala,Main Course,"butter masala, masala, mild, tofu",True,True,False,True,False,False,False,True,False
+Broccoli Stir Fry,Main Course,"broccoli, house special, mild, stir fry",True,True,False,False,False,False,False,False,False
+Cabbage Grill Tikka Korma,Main Course,"cabbage, grill, grilled, korma, mild, tikka",True,True,False,True,False,False,False,True,False
+Cabbage Wrap Cashew Korma,Wrap / Sandwich,"cabbage, cashew, garlic, korma, wrap",True,True,False,True,True,False,False,False,False
+Bacon Rice Bowl Spicy Tikka,Rice Dish,"bacon, chef style, classic, homestyle, rice bowl, spicy, tikka",False,False,True,False,False,False,False,True,True
+Shrimp Fried Rice Masala Tikka,Rice Dish,"fried rice, house special, masala, shrimp, spiced, tikka",False,False,True,False,False,False,True,True,False
+Salmon Noodles Mild,Pasta / Noodles,"creamy, mild, noodles, salmon, with herbs",False,False,True,False,False,False,True,False,False
+Salmon Noodles,Pasta / Noodles,"mild, noodles, salmon, spiced, street style",False,False,True,False,False,False,True,False,False
+Eggplant Pasta,Pasta / Noodles,"chef style, coconut, eggplant, pasta, with peppers",True,True,False,False,False,True,False,False,False
+Chickpea Fritters Chili Mild,Appetizer,"chickpea, chili, creamy, fritters, mild",True,True,False,False,False,False,False,False,False
+Salmon Soup Peanut Chili,Soup,"chili, peanut, salmon, soup, spicy, with herbs",False,False,True,False,True,False,True,True,False
+Salmon Muffin Cheese,Baked,"cheese, chef style, classic, creamy, muffin, salmon",False,False,True,True,False,False,True,False,False
+Lentil Dumplings Mild Chili,Appetizer,"chef style, chili, dumplings, lentil, mild",True,True,False,False,False,False,False,False,False
+Tuna Soup Masala Vindaloo,Soup,"masala, onion base, roasted, soup, tuna, vindaloo",False,False,True,False,False,False,True,True,False
+Crab Vindaloo Cheese Spicy,Main Course,"cheese, crab, ginger, spicy, vindaloo, with herbs",False,False,True,True,False,False,True,True,False
+Spinach Quiche Korma Peanut,Baked,"house special, korma, onion base, peanut, quiche, spinach",True,True,False,True,True,True,False,False,False
+Cauliflower Rice Bowl Korma,Rice Dish,"cauliflower, korma, rice bowl, roasted",True,True,False,True,False,False,False,False,True
+Tofu Sushi,Appetizer,"creamy, sushi, tofu",True,True,False,False,False,False,False,False,False
+Turkey Quiche Spicy,Baked,"onion base, quiche, spicy, turkey",False,False,True,False,False,True,False,False,False
+Peas Fritters Cashew Chili,Appetizer,"cashew, chili, fritters, garlic, ginger, peas, spiced",True,True,False,False,True,False,False,True,False
+Spinach Roll,Appetizer,"chef style, ginger, roasted, roll, spinach",True,True,False,False,False,False,False,False,False
+Ham Wrap,Wrap / Sandwich,"chef style, classic, ham, with herbs, wrap",False,False,True,False,False,False,False,False,False
+Paneer Pasta,Pasta / Noodles,"chef style, paneer, pasta, with herbs",True,False,False,True,False,False,False,False,False
+Beetroot Casserole Masala,Baked,"beetroot, casserole, coconut, masala",True,True,False,False,False,False,False,True,False
+Eggplant Muffin,Baked,"coconut, eggplant, ginger, muffin",True,True,False,False,False,True,False,False,False
+Crab Dumplings Garlic Spicy,Appetizer,"classic, crab, dumplings, garlic, spicy",False,False,True,False,False,False,True,False,False
+Paneer Broth Chili,Soup,"broth, chili, garlic, grilled, paneer",True,False,False,True,False,False,False,True,False
+Duck Fritters Peanut,Appetizer,"duck, fritters, mild, peanut, roasted, spicy",False,False,True,False,True,False,False,False,False
+Turkey Dumplings Cheese Vindaloo,Appetizer,"cheese, dumplings, garlic, mild, roasted, turkey, vindaloo",False,False,True,True,False,False,False,True,False
+Turkey Quiche Creamy,Baked,"creamy, onion base, quiche, street style, turkey",False,False,True,True,False,True,False,False,False
+Beef Noodles Chili Butter Masala,Pasta / Noodles,"beef, butter masala, chili, garlic, mild, noodles",False,False,True,True,False,False,False,True,False
+Broccoli Noodles,Pasta / Noodles,"broccoli, creamy, garlic, noodles, roasted",True,True,False,False,False,False,False,False,False
+Goat Skewers Cheese,Appetizer,"cheese, goat, skewers, tomato base",False,False,True,True,False,False,False,False,False
+Eggplant Fried Rice,Rice Dish,"eggplant, fried rice, onion base, street style, with herbs",True,True,False,False,False,True,False,False,False
+Chickpea Soup Butter Masala,Soup,"butter masala, chickpea, onion base, soup, street style, with peppers",True,True,False,True,False,False,False,True,False
+Bacon Fried Rice Cheese Pepper,Rice Dish,"bacon, cheese, chef style, fried rice, garlic, pepper, with herbs",False,False,True,True,False,False,False,True,False
+Beetroot Sandwich Cheese Garlic,Wrap / Sandwich,"beetroot, cheese, garlic, homestyle, sandwich",True,True,False,True,False,False,False,False,False
+Salmon Rice Bowl Chili Cashew,Rice Dish,"cashew, chili, creamy, rice bowl, salmon, spicy, with herbs",False,False,True,False,True,False,True,True,True
+Eggplant Noodles Creamy,Pasta / Noodles,"creamy, eggplant, house special, mild, noodles",True,True,False,True,False,True,False,False,False
+Cauliflower Paella Mild Gf GF,Rice Dish,"cauliflower, gf, mild, paella, tomato base",True,True,False,False,False,False,False,False,True
+Turkey Grill Cashew Tikka,Main Course,"cashew, grill, spiced, tikka, turkey",False,False,True,False,True,False,False,True,False
+Carrot Salad Peanut Garlic,Salad,"carrot, garlic, mild, peanut, salad",True,True,False,False,True,False,False,False,True
+Radish Casserole Masala,Baked,"casserole, classic, masala, mild, radish",True,True,False,False,False,False,False,True,False
+Eggplant Fritters,Appetizer,"eggplant, fritters, homestyle, onion base, with peppers",True,True,False,False,False,True,False,False,False
+Goat Broth Ginger Masala,Soup,"broth, garlic, ginger, goat, homestyle, masala",False,False,True,False,False,False,False,True,False
+Eggplant Stir Fry Tikka,Main Course,"eggplant, ginger, stir fry, tikka, with peppers",True,True,False,False,False,True,False,True,False
+Cabbage Rice Bowl,Rice Dish,"cabbage, house special, rice bowl, tomato base, with herbs",True,True,False,False,False,False,False,False,True
+Chicken Soup Peanut Cashew,Soup,"cashew, chicken, grilled, peanut, soup",False,False,True,False,True,False,False,False,False
+Lamb Rice Bowl,Rice Dish,"homestyle, lamb, mild, rice bowl",False,False,True,False,False,False,False,False,True
+Salmon Skewers,Appetizer,"ginger, onion base, salmon, skewers",False,False,True,False,False,False,True,False,False
+Lentil Broth,Soup,"broth, creamy, lentil",True,True,False,False,False,False,False,False,False
+Pork Butter Masala Vindaloo Gf GF,Main Course,"butter masala, gf, grilled, pork, street style, vindaloo",False,False,True,True,False,False,False,True,True
+Paneer Noodles,Pasta / Noodles,"homestyle, noodles, paneer",True,False,False,True,False,False,False,False,False
+Spinach Skewers Peanut,Appetizer,"coconut, mild, peanut, skewers, spinach, street style",True,True,False,False,True,False,False,False,False
+Broccoli Masala Spicy,Main Course,"broccoli, coconut, homestyle, masala, spicy, with peppers",True,True,False,False,False,False,False,True,False
+Carrot Skewers Vindaloo Gf GF,Appetizer,"carrot, creamy, gf, grilled, skewers, vindaloo",True,True,False,False,False,False,False,True,True
+Salmon Paella,Rice Dish,"classic, onion base, paella, salmon",False,False,True,False,False,False,True,False,True
+Beetroot Rice Bowl Pepper Ginger,Rice Dish,"beetroot, ginger, house special, pepper, rice bowl",True,True,False,False,False,False,False,True,True
+Peas Masala,Main Course,"masala, peas, with herbs",True,True,False,False,False,False,False,True,False
+Duck Masala Chili Pepper,Main Course,"chili, classic, creamy, duck, grilled, masala, pepper",False,False,True,False,False,False,False,True,False
+Radish Soup Butter Masala,Soup,"butter masala, radish, soup, street style, with peppers",True,True,False,True,False,False,False,True,False
+Salmon Butter Masala Spicy Masala,Main Course,"butter masala, classic, grilled, masala, salmon, spicy, street style",False,False,True,True,False,False,True,True,False
+Peas Quiche Ginger,Baked,"coconut, ginger, onion base, peas, quiche, with herbs",True,True,False,False,False,True,False,False,False
+Chickpea Rice Bowl Butter Masala Chili,Rice Dish,"butter masala, chickpea, chili, coconut, creamy, garlic, rice bowl",True,True,False,True,False,False,False,True,True
+Eggplant Tacos Masala Creamy,Appetizer,"creamy, eggplant, garlic, grilled, masala, mild, tacos",True,True,False,True,False,True,False,True,False
+Peas Pasta Tikka Creamy,Pasta / Noodles,"creamy, pasta, peas, tikka, with peppers",True,True,False,True,False,False,False,True,False
+Beef Noodles,Pasta / Noodles,"beef, noodles, with herbs",False,False,True,False,False,False,False,False,False
+Turkey Tandoori Butter Masala,Main Course,"butter masala, spicy, street style, tandoori, turkey",False,False,True,True,False,False,False,True,True
+Beetroot Sandwich Vindaloo Cheese,Wrap / Sandwich,"beetroot, cheese, sandwich, vindaloo, with peppers",True,True,False,True,False,False,False,True,False
+Cauliflower Sushi,Appetizer,"cauliflower, chef style, garlic, sushi",True,True,False,False,False,False,False,False,False
+Cabbage Tandoori Ginger Tikka,Main Course,"cabbage, garlic, ginger, roasted, tandoori, tikka",True,True,False,False,False,False,False,True,True
+Pork Tacos Peanut Vindaloo,Appetizer,"classic, peanut, pork, tacos, vindaloo, with peppers",False,False,True,False,True,False,False,True,False
+Lamb Biryani Korma Cashew,Rice Dish,"biryani, cashew, chef style, korma, lamb, tomato base",False,False,True,True,True,False,False,False,False
+Tofu Butter Masala Tikka Butter Masala,Main Course,"butter masala, classic, tikka, tofu, with herbs, with peppers",True,True,False,True,False,False,False,True,False
+Broccoli Masala Korma,Main Course,"broccoli, korma, masala, with peppers",True,True,False,True,False,False,False,True,False
+Fish Paella,Rice Dish,"fish, mild, paella, spiced",False,False,True,False,False,False,True,False,True
+Bacon Stir Fry Korma,Main Course,"bacon, garlic, ginger, korma, roasted, stir fry",False,False,True,True,False,False,False,False,False
+Lamb Wrap Creamy Peanut,Wrap / Sandwich,"creamy, homestyle, lamb, peanut, wrap",False,False,True,True,True,False,False,False,False
+Broccoli Broth Ginger,Soup,"broccoli, broth, ginger, with herbs",True,True,False,False,False,False,False,False,False
+Tuna Quiche Spicy,Baked,"quiche, spiced, spicy, tuna, with herbs",False,False,True,False,False,True,True,False,False
+Potato Skewers,Appetizer,"grilled, potato, skewers, street style",True,True,False,False,False,False,False,False,False
+Mushroom Sandwich Korma Ginger,Wrap / Sandwich,"ginger, korma, mushroom, sandwich, street style",True,True,False,True,False,False,False,False,False
+Beef Soup Gf Cheese GF,Soup,"beef, cheese, gf, ginger, soup, spiced",False,False,True,True,False,False,False,False,True
+Lentil Masala,Main Course,"lentil, masala, roasted, spicy",True,True,False,False,False,False,False,True,False
+Mixed Veg Stir Fry Cashew Ginger,Main Course,"cashew, ginger, grilled, homestyle, mixed veg, stir fry",True,True,False,False,True,False,False,False,False
+Cabbage Sandwich,Wrap / Sandwich,"cabbage, onion base, sandwich",True,True,False,False,False,False,False,False,False
+Duck Sandwich Creamy,Wrap / Sandwich,"creamy, duck, ginger, sandwich",False,False,True,True,False,False,False,False,False
+Radish Vindaloo Peanut,Main Course,"peanut, radish, street style, vindaloo",True,True,False,False,True,False,False,True,False
+Broccoli Butter Masala Butter Masala Cheese,Main Course,"broccoli, butter masala, cheese, coconut",True,True,False,True,False,False,False,True,False
+Tofu Soup Pepper,Soup,"grilled, pepper, soup, tofu",True,True,False,False,False,False,False,True,False
+Pork Fried Rice,Rice Dish,"creamy, fried rice, ginger, pork, roasted",False,False,True,False,False,False,False,False,False
+Potato Salad,Salad,"chef style, house special, potato, salad, street style",True,True,False,False,False,False,False,False,True
+Lamb Fried Rice Butter Masala Tikka,Rice Dish,"butter masala, creamy, fried rice, lamb, spiced, tikka",False,False,True,True,False,False,False,True,False
+Beef Casserole Garlic,Baked,"beef, casserole, garlic, spiced",False,False,True,False,False,False,False,False,False
+Potato Stir Fry Spicy,Main Course,"ginger, potato, spicy, stir fry",True,True,False,False,False,False,False,False,False
+Broccoli Stir Fry Butter Masala,Main Course,"broccoli, butter masala, mild, stir fry, with herbs",True,True,False,True,False,False,False,True,False
+Turkey Salad,Salad,"salad, spiced, turkey",False,False,True,False,False,False,False,False,True
+Tofu Skewers Pepper Tikka,Appetizer,"garlic, pepper, skewers, tikka, tofu",True,True,False,False,False,False,False,True,False
+Spinach Tacos Cheese,Appetizer,"cheese, spinach, tacos, with herbs",True,True,False,True,False,False,False,False,False
+Paneer Stir Fry Pepper Korma,Main Course,"chef style, korma, paneer, pepper, spicy, stir fry",True,False,False,True,False,False,False,True,False
+Lamb Roll Garlic,Appetizer,"creamy, garlic, lamb, roll, with herbs",False,False,True,False,False,False,False,False,False
+Shrimp Tandoori,Main Course,"shrimp, tandoori, tomato base, with peppers",False,False,True,False,False,False,True,False,True
+Turkey Pasta,Pasta / Noodles,"coconut, pasta, turkey",False,False,True,False,False,False,False,False,False
+Tuna Butter Masala Vindaloo Cashew,Main Course,"butter masala, cashew, coconut, spiced, tuna, vindaloo",False,False,True,True,True,False,True,True,False
+Crab Sandwich,Wrap / Sandwich,"crab, creamy, house special, sandwich",False,False,True,False,False,False,True,False,False
+Paneer Pizza Cashew,Baked,"cashew, garlic, ginger, homestyle, paneer, pizza",True,False,False,True,True,False,False,False,False
+Salmon Dumplings Mild,Appetizer,"dumplings, mild, salmon, with peppers",False,False,True,False,False,False,True,False,False
+Mushroom Masala Ginger,Main Course,"creamy, ginger, masala, mushroom",True,True,False,False,False,False,False,True,False
+Broccoli Korma Peanut,Main Course,"broccoli, garlic, korma, peanut, street style, with herbs",True,True,False,True,True,False,False,False,False
+Potato Vindaloo,Main Course,"garlic, ginger, house special, potato, vindaloo",True,True,False,False,False,False,False,True,False
+Turkey Casserole Vindaloo,Baked,"casserole, garlic, turkey, vindaloo",False,False,True,False,False,False,False,True,False
+Ham Broth Cheese,Soup,"broth, cheese, ham, mild, street style, tomato base",False,False,True,True,False,False,False,False,False
+Tofu Korma Peanut Pepper,Main Course,"korma, peanut, pepper, tofu, with peppers",True,True,False,True,True,False,False,True,False
+Carrot Butter Masala Peanut Gf GF,Main Course,"butter masala, carrot, classic, gf, peanut, with peppers",True,True,False,True,True,False,False,True,True
+Shrimp Vindaloo Mild Ginger,Main Course,"coconut, ginger, homestyle, mild, shrimp, vindaloo",False,False,True,False,False,False,True,False,False
+Fish Salad,Salad,"fish, house special, mild, salad",False,False,True,False,False,False,True,False,True
+Broccoli Fritters Cashew Vindaloo,Appetizer,"broccoli, cashew, coconut, fritters, street style, vindaloo",True,True,False,False,True,False,False,True,False
+Potato Quiche,Baked,"mild, potato, quiche, with herbs",True,True,False,False,False,True,False,False,False
+Tofu Broth,Soup,"broth, mild, tofu",True,True,False,False,False,False,False,False,False
+Broccoli Wrap Mild,Wrap / Sandwich,"broccoli, coconut, creamy, homestyle, mild, wrap",True,True,False,False,False,False,False,False,False
+Beef Vindaloo,Main Course,"beef, classic, vindaloo",False,False,True,False,False,False,False,True,False
+Goat Noodles,Pasta / Noodles,"chef style, classic, goat, noodles",False,False,True,False,False,False,False,False,False
+Bacon Fried Rice,Rice Dish,"bacon, fried rice, ginger",False,False,True,False,False,False,False,False,False
+Pork Muffin Garlic Masala,Baked,"garlic, ginger, masala, muffin, pork, spicy, tomato base",False,False,True,False,False,False,False,True,False
+Mushroom Wrap Chili Cashew,Wrap / Sandwich,"cashew, chili, grilled, mushroom, with peppers, wrap",True,True,False,False,True,False,False,True,False
+Bacon Roll Pepper,Appetizer,"bacon, garlic, pepper, roll",False,False,True,False,False,False,False,True,False
+Beetroot Skewers Spicy Garlic,Appetizer,"beetroot, garlic, homestyle, skewers, spicy, tomato base",True,True,False,False,False,False,False,False,False
+Tofu Grill Korma Creamy,Main Course,"creamy, grill, korma, onion base, tofu, with herbs",True,True,False,True,False,False,False,False,False
+Turkey Butter Masala,Main Course,"butter masala, mild, turkey",False,False,True,True,False,False,False,True,False
+Duck Grill Spicy,Main Course,"duck, garlic, grill, spicy, street style, tomato base",False,False,True,False,False,False,False,False,False
+Lamb Noodles Chili Gf GF,Pasta / Noodles,"chili, gf, ginger, lamb, noodles",False,False,True,False,False,False,False,True,True
+Lamb Paella Butter Masala,Rice Dish,"butter masala, chef style, creamy, homestyle, lamb, paella",False,False,True,True,False,False,False,True,True
+Beetroot Quiche Masala,Baked,"beetroot, garlic, masala, quiche, street style, with peppers",True,True,False,False,False,True,False,True,False
+Tuna Casserole,Baked,"casserole, ginger, tuna, with herbs",False,False,True,False,False,False,True,False,False
+Carrot Pasta,Pasta / Noodles,"carrot, creamy, pasta, spiced, with herbs",True,True,False,False,False,False,False,False,False
+Shrimp Biryani Ginger Pepper,Rice Dish,"biryani, ginger, pepper, shrimp, with herbs",False,False,True,False,False,False,True,True,False
+Eggplant Korma,Main Course,"coconut, creamy, eggplant, homestyle, korma",True,True,False,True,False,True,False,False,False
+Tofu Pizza Spicy,Baked,"pizza, spicy, tofu, tomato base",True,True,False,False,False,False,False,False,False
+Potato Fritters Cashew,Appetizer,"cashew, fritters, potato, street style",True,True,False,False,True,False,False,False,False
+Fish Pasta Chili,Pasta / Noodles,"chili, fish, grilled, pasta, street style",False,False,True,False,False,False,True,True,False
+Lentil Stir Fry Pepper,Main Course,"chef style, lentil, onion base, pepper, stir fry",True,True,False,False,False,False,False,True,False
+Chickpea Broth,Soup,"broth, chickpea, classic, onion base, spiced",True,True,False,False,False,False,False,False,False
+Paneer Stir Fry,Main Course,"ginger, paneer, stir fry",True,False,False,True,False,False,False,False,False
+Peas Noodles,Pasta / Noodles,"coconut, noodles, onion base, peas, street style",True,True,False,False,False,False,False,False,False
+Chicken Pizza,Baked,"chicken, classic, pizza, spiced",False,False,True,False,False,False,False,False,False
+Goat Dumplings Tikka,Appetizer,"dumplings, goat, grilled, tikka, tomato base",False,False,True,False,False,False,False,True,False
+Shrimp Muffin Mild Tikka,Baked,"chef style, coconut, creamy, mild, muffin, shrimp, tikka",False,False,True,False,False,False,True,False,False
+Broccoli Paella,Rice Dish,"broccoli, house special, paella, tomato base, with herbs",True,True,False,False,False,False,False,False,True
+Shrimp Biryani,Rice Dish,"biryani, shrimp, spicy",False,False,True,False,False,False,True,False,False
+Shrimp Noodles Spicy Masala,Pasta / Noodles,"garlic, masala, noodles, shrimp, spiced, spicy",False,False,True,False,False,False,True,True,False
+Lamb Casserole Gf GF,Baked,"casserole, gf, grilled, lamb, roasted, with peppers",False,False,True,False,False,False,False,False,True
+Beetroot Burger,Wrap / Sandwich,"beetroot, burger, chef style, street style, with herbs",True,True,False,False,False,False,False,False,False
+Duck Burger Chili,Wrap / Sandwich,"burger, chili, duck, ginger",False,False,True,False,False,False,False,True,False
+Lamb Roll Creamy Vindaloo,Appetizer,"creamy, lamb, onion base, roll, spiced, vindaloo, with herbs",False,False,True,True,False,False,False,True,False
+Beetroot Butter Masala,Main Course,"beetroot, butter masala, chef style, garlic, spiced",True,True,False,True,False,False,False,True,False
+Lamb Fritters Garlic,Appetizer,"fritters, garlic, lamb, street style",False,False,True,False,False,False,False,False,False
+Tofu Noodles Pepper Creamy,Pasta / Noodles,"creamy, ginger, noodles, pepper, tofu, with herbs",True,True,False,True,False,False,False,True,False
+Tofu Noodles,Pasta / Noodles,"garlic, noodles, tofu",True,True,False,False,False,False,False,False,False
+Pork Wrap Vindaloo Gf GF,Wrap / Sandwich,"gf, house special, pork, spiced, vindaloo, wrap",False,False,True,False,False,False,False,True,True
+Fish Quiche Ginger,Baked,"coconut, fish, ginger, quiche, tomato base",False,False,True,False,False,True,True,False,False
+Peas Noodles Mild Tikka,Pasta / Noodles,"classic, garlic, mild, noodles, peas, tikka, tomato base",True,True,False,False,False,False,False,False,False
+Duck Fried Rice Peanut Pepper,Rice Dish,"duck, fried rice, peanut, pepper, spiced, with peppers",False,False,True,False,True,False,False,True,False
+Mixed Veg Pasta Tikka Ginger,Pasta / Noodles,"coconut, ginger, mixed veg, pasta, tikka",True,True,False,False,False,False,False,True,False
+Tuna Muffin,Baked,"coconut, grilled, muffin, tuna, with herbs",False,False,True,False,False,False,True,False,False
+Broccoli Quiche Chili Mild,Baked,"broccoli, chili, mild, quiche, tomato base",True,True,False,False,False,True,False,False,False
+Eggplant Grill,Main Course,"chef style, eggplant, grill",True,True,False,False,False,True,False,False,False
+Chickpea Muffin Korma,Baked,"chickpea, classic, korma, muffin, tomato base",True,True,False,True,False,False,False,False,False
+Pork Fritters,Appetizer,"chef style, fritters, pork, street style",False,False,True,False,False,False,False,False,False
+Eggplant Sushi Garlic,Appetizer,"coconut, eggplant, garlic, grilled, sushi",True,True,False,False,False,True,False,False,False
+Broccoli Grill,Main Course,"broccoli, grill, grilled, house special, onion base",True,True,False,False,False,False,False,False,False
+Mixed Veg Soup Tikka Cashew,Soup,"cashew, mixed veg, soup, tikka, tomato base",True,True,False,False,True,False,False,True,False
+Ham Soup Vindaloo Mild,Soup,"creamy, ham, mild, roasted, soup, street style, vindaloo",False,False,True,False,False,False,False,False,False
+Ham Sushi,Appetizer,"chef style, grilled, ham, street style, sushi",False,False,True,False,False,False,False,False,False
+Beef Biryani Tikka,Rice Dish,"beef, biryani, classic, homestyle, onion base, tikka",False,False,True,False,False,False,False,True,False
+Cabbage Noodles Peanut Creamy,Pasta / Noodles,"cabbage, creamy, homestyle, noodles, peanut",True,True,False,True,True,False,False,False,False
+Tofu Pasta Masala,Pasta / Noodles,"masala, pasta, roasted, spiced, tofu",True,True,False,False,False,False,False,True,False
+Cabbage Broth Masala Vindaloo,Soup,"broth, cabbage, creamy, house special, masala, vindaloo",True,True,False,False,False,False,False,True,False
+Lamb Biryani Cheese Butter Masala,Rice Dish,"biryani, butter masala, cheese, creamy, garlic, lamb, street style",False,False,True,True,False,False,False,True,False
+Shrimp Dumplings Gf GF,Appetizer,"classic, creamy, dumplings, gf, onion base, shrimp",False,False,True,False,False,False,True,False,True
+Shrimp Quiche Cashew,Baked,"cashew, homestyle, quiche, shrimp, tomato base",False,False,True,False,True,True,True,False,False
+Bacon Sandwich Butter Masala Korma,Wrap / Sandwich,"bacon, butter masala, classic, korma, sandwich",False,False,True,True,False,False,False,True,False
+Paneer Rice Bowl Tikka,Rice Dish,"coconut, paneer, rice bowl, spicy, tikka, with peppers",True,False,False,True,False,False,False,True,True
+Carrot Dumplings Gf Masala GF,Appetizer,"carrot, dumplings, gf, masala, street style",True,True,False,False,False,False,False,True,True
+Beef Broth Korma Ginger,Soup,"beef, broth, chef style, classic, ginger, korma, spicy",False,False,True,True,False,False,False,False,False
+Spinach Sushi,Appetizer,"spinach, sushi, tomato base",True,True,False,False,False,False,False,False,False
+Radish Sushi Cheese Korma,Appetizer,"cheese, homestyle, house special, korma, radish, sushi",True,True,False,True,False,False,False,False,False
+Cabbage Paella,Rice Dish,"cabbage, creamy, mild, paella, spicy",True,True,False,False,False,False,False,False,True
+Goat Korma,Main Course,"garlic, goat, grilled, korma",False,False,True,True,False,False,False,False,False
+Mushroom Quiche Vindaloo Ginger,Baked,"ginger, mushroom, quiche, vindaloo, with herbs",True,True,False,False,False,True,False,True,False
+Radish Dumplings Mild Creamy,Appetizer,"creamy, dumplings, mild, onion base, radish, street style",True,True,False,True,False,False,False,False,False
+Tofu Korma Mild,Main Course,"garlic, grilled, korma, mild, spiced, tofu",True,True,False,True,False,False,False,False,False
+Lamb Quiche,Baked,"lamb, quiche, with peppers",False,False,True,False,False,True,False,False,False
+Beetroot Vindaloo Ginger Garlic,Main Course,"beetroot, garlic, ginger, mild, spiced, vindaloo, with herbs",True,True,False,False,False,False,False,True,False
+Salmon Grill Garlic,Main Course,"garlic, grill, homestyle, salmon",False,False,True,False,False,False,True,False,False
+Salmon Korma Gf Pepper GF,Main Course,"gf, ginger, house special, korma, pepper, roasted, salmon",False,False,True,True,False,False,True,True,True
+Pork Curry Masala Cashew,Main Course,"cashew, curry, grilled, house special, masala, pork, roasted",False,False,True,False,True,False,False,True,False
+Mixed Veg Salad Pepper,Salad,"mixed veg, pepper, roasted, salad",True,True,False,False,False,False,False,True,True
+Mixed Veg Pizza,Baked,"ginger, mixed veg, onion base, pizza, spiced",True,True,False,False,False,False,False,False,False
+Beetroot Fritters Tikka Creamy,Appetizer,"beetroot, classic, creamy, fritters, house special, onion base, tikka",True,True,False,True,False,False,False,True,False
+Beetroot Soup,Soup,"beetroot, grilled, soup",True,True,False,False,False,False,False,False,False
+Pork Paella Cheese Pepper,Rice Dish,"cheese, homestyle, house special, paella, pepper, pork",False,False,True,True,False,False,False,True,True
+Chicken Grill Ginger Masala,Main Course,"chicken, ginger, grill, masala, tomato base",False,False,True,False,False,False,False,True,False
+Broccoli Soup Spicy Cheese,Soup,"broccoli, cheese, chef style, mild, soup, spicy, with herbs",True,True,False,True,False,False,False,False,False
+Peas Grill Cashew Spicy,Main Course,"cashew, grill, peas, spicy, tomato base",True,True,False,False,True,False,False,False,False
+Mixed Veg Muffin Pepper Mild,Baked,"grilled, house special, mild, mixed veg, muffin, pepper",True,True,False,False,False,False,False,False,False
+Cauliflower Sandwich Masala,Wrap / Sandwich,"cauliflower, masala, sandwich, spicy",True,True,False,False,False,False,False,True,False
+Potato Burger,Wrap / Sandwich,"burger, potato, tomato base",True,True,False,False,False,False,False,False,False
+Salmon Broth Gf GF,Soup,"broth, chef style, gf, salmon",False,False,True,False,False,False,True,False,True
+Paneer Biryani Chili,Rice Dish,"biryani, chili, house special, paneer",True,False,False,True,False,False,False,True,False
+Spinach Broth Tikka Cashew,Soup,"broth, cashew, house special, spicy, spinach, tikka, tomato base",True,True,False,False,True,False,False,True,False
+Peas Burger Mild Ginger,Wrap / Sandwich,"burger, ginger, house special, mild, peas, with herbs",True,True,False,False,False,False,False,False,False
+Paneer Dumplings Pepper Korma,Appetizer,"dumplings, ginger, korma, paneer, pepper, spicy, with peppers",True,False,False,True,False,False,False,True,False
+Ham Butter Masala Cheese,Main Course,"butter masala, cheese, chef style, garlic, ham, tomato base",False,False,True,True,False,False,False,True,False
+Peas Korma Butter Masala Cashew,Main Course,"butter masala, cashew, garlic, ginger, korma, peas, with herbs",True,True,False,True,True,False,False,True,False
+Beef Pizza Gf Pepper GF,Baked,"beef, creamy, gf, grilled, pepper, pizza",False,False,True,False,False,False,False,True,True
+Spinach Paella Mild,Rice Dish,"garlic, mild, paella, roasted, spinach, street style",True,True,False,False,False,False,False,False,True
+Salmon Salad Garlic Tikka,Salad,"garlic, salad, salmon, street style, tikka",False,False,True,False,False,False,True,True,True
+Cauliflower Butter Masala Garlic Pepper,Main Course,"butter masala, cauliflower, garlic, ginger, pepper, spicy",True,True,False,True,False,False,False,True,False
+Cabbage Sandwich Spicy,Wrap / Sandwich,"cabbage, coconut, sandwich, spicy",True,True,False,False,False,False,False,False,False
+Mixed Veg Broth Creamy,Soup,"broth, creamy, mixed veg",True,True,False,True,False,False,False,False,False
+Mixed Veg Tacos Pepper Butter Masala,Appetizer,"butter masala, coconut, mixed veg, pepper, tacos",True,True,False,True,False,False,False,True,False
+Eggplant Burger Garlic Vindaloo,Wrap / Sandwich,"burger, coconut, eggplant, garlic, ginger, vindaloo, with peppers",True,True,False,False,False,True,False,True,False
+Paneer Tacos Masala,Appetizer,"creamy, masala, paneer, tacos",True,False,False,True,False,False,False,True,False
+Paneer Muffin Ginger Pepper,Baked,"ginger, house special, muffin, paneer, pepper, spiced, tomato base",True,False,False,True,False,False,False,True,False
+Duck Pasta,Pasta / Noodles,"duck, ginger, homestyle, pasta",False,False,True,False,False,False,False,False,False
+Chicken Skewers,Appetizer,"chicken, creamy, house special, skewers",False,False,True,False,False,False,False,False,False
+Turkey Dumplings Peanut Pepper,Appetizer,"dumplings, peanut, pepper, turkey, with peppers",False,False,True,False,True,False,False,True,False
+Turkey Roll Chili Ginger,Appetizer,"chili, ginger, roll, spiced, turkey",False,False,True,False,False,False,False,True,False
+Paneer Soup,Soup,"coconut, grilled, paneer, soup, spiced",True,False,False,True,False,False,False,False,False
+Mixed Veg Fried Rice,Rice Dish,"fried rice, ginger, mixed veg, onion base",True,True,False,False,False,False,False,False,False
+Lamb Korma,Main Course,"classic, ginger, korma, lamb, mild",False,False,True,True,False,False,False,False,False
+Cabbage Curry Ginger,Main Course,"cabbage, chef style, curry, ginger, onion base",True,True,False,False,False,False,False,False,False
+Crab Stir Fry Butter Masala,Main Course,"butter masala, coconut, crab, spicy, stir fry, tomato base",False,False,True,True,False,False,True,True,False
+Cauliflower Paella,Rice Dish,"cauliflower, paella, spiced",True,True,False,False,False,False,False,False,True
+Peas Vindaloo Creamy,Main Course,"creamy, onion base, peas, vindaloo, with peppers",True,True,False,True,False,False,False,True,False
+Crab Butter Masala Mild,Main Course,"butter masala, crab, mild, spicy, tomato base",False,False,True,True,False,False,True,False,False
+Peas Stir Fry Cashew Gf GF,Main Course,"cashew, garlic, gf, peas, stir fry, street style, with herbs",True,True,False,False,True,False,False,False,True
+Lamb Curry,Main Course,"chef style, curry, lamb, mild",False,False,True,False,False,False,False,False,False
+Tuna Masala Butter Masala,Main Course,"butter masala, garlic, homestyle, masala, tuna",False,False,True,True,False,False,True,True,False
+Peas Sushi Gf GF,Appetizer,"gf, peas, sushi, with peppers",True,True,False,False,False,False,False,False,True
+Peas Biryani Chili,Rice Dish,"biryani, chili, classic, homestyle, onion base, peas",True,True,False,False,False,False,False,True,False
+Mushroom Curry Gf GF,Main Course,"coconut, curry, gf, mushroom",True,True,False,False,False,False,False,False,True
+Eggplant Wrap Spicy Ginger,Wrap / Sandwich,"eggplant, ginger, house special, spiced, spicy, tomato base, wrap",True,True,False,False,False,True,False,False,False
+Paneer Roll,Appetizer,"house special, paneer, roll",True,False,False,True,False,False,False,False,False
+Paneer Wrap Pepper,Wrap / Sandwich,"grilled, paneer, pepper, wrap",True,False,False,True,False,False,False,True,False
+Shrimp Skewers,Appetizer,"house special, shrimp, skewers",False,False,True,False,False,False,True,False,False
+Shrimp Fritters,Appetizer,"classic, fritters, shrimp, spiced",False,False,True,False,False,False,True,False,False
+Chicken Masala Gf GF,Main Course,"chicken, classic, gf, masala",False,False,True,False,False,False,False,True,True
+Fish Roll,Appetizer,"fish, roasted, roll",False,False,True,False,False,False,True,False,False
+Goat Pizza,Baked,"classic, goat, pizza, roasted",False,False,True,False,False,False,False,False,False
+Paneer Masala Garlic,Main Course,"garlic, masala, onion base, paneer",True,False,False,True,False,False,False,True,False
+Fish Muffin Spicy Gf GF,Baked,"fish, gf, muffin, spiced, spicy, with peppers",False,False,True,False,False,False,True,False,True
+Duck Quiche,Baked,"duck, quiche, tomato base",False,False,True,False,False,True,False,False,False
+Chicken Vindaloo,Main Course,"chicken, tomato base, vindaloo, with peppers",False,False,True,False,False,False,False,True,False
+Carrot Butter Masala Butter Masala Korma,Main Course,"butter masala, carrot, garlic, korma, spicy",True,True,False,True,False,False,False,True,False
+Chickpea Masala,Main Course,"chickpea, house special, masala",True,True,False,False,False,False,False,True,False
+Fish Grill Cashew Cheese,Main Course,"cashew, cheese, creamy, fish, garlic, grill, tomato base",False,False,True,True,True,False,True,False,False
+Crab Vindaloo Tikka,Main Course,"crab, grilled, roasted, tikka, vindaloo",False,False,True,False,False,False,True,True,False
+Chickpea Fritters,Appetizer,"chickpea, fritters, homestyle, spicy",True,True,False,False,False,False,False,False,False
+Ham Tacos Cashew,Appetizer,"cashew, grilled, ham, tacos",False,False,True,False,True,False,False,False,False
+Ham Fritters Ginger Cheese,Appetizer,"cheese, fritters, ginger, ham, with peppers",False,False,True,True,False,False,False,False,False
+Lentil Soup Chili Spicy,Soup,"chili, lentil, soup, spiced, spicy",True,True,False,False,False,False,False,True,False
+Pork Pasta Spicy Cashew,Pasta / Noodles,"cashew, classic, ginger, pasta, pork, spicy, with herbs",False,False,True,False,True,False,False,False,False
+Spinach Salad Peanut,Salad,"onion base, peanut, salad, spinach, with herbs",True,True,False,False,True,False,False,False,True
+Peas Salad,Salad,"house special, peas, roasted, salad, spiced",True,True,False,False,False,False,False,False,True
+Mushroom Fritters Spicy Chili,Appetizer,"chili, classic, fritters, mushroom, spicy, street style",True,True,False,False,False,False,False,True,False
+Duck Roll Garlic,Appetizer,"duck, garlic, grilled, roll",False,False,True,False,False,False,False,False,False
+Radish Roll Chili Korma,Appetizer,"chef style, chili, creamy, korma, radish, roll",True,True,False,True,False,False,False,True,False
+Carrot Casserole Cashew,Baked,"carrot, cashew, casserole, grilled, street style",True,True,False,False,True,False,False,False,False
+Chickpea Dumplings Tikka Gf GF,Appetizer,"chickpea, creamy, dumplings, gf, house special, street style, tikka",True,True,False,False,False,False,False,True,True
+Broccoli Fritters Tikka Spicy,Appetizer,"broccoli, creamy, fritters, mild, spicy, tikka",True,True,False,False,False,False,False,True,False
+Eggplant Tandoori,Main Course,"classic, eggplant, garlic, tandoori, with herbs",True,True,False,False,False,True,False,False,True
+Shrimp Paella,Rice Dish,"grilled, paella, shrimp, street style, tomato base",False,False,True,False,False,False,True,False,True
+Goat Tacos Ginger Spicy,Appetizer,"ginger, goat, spicy, tacos, with peppers",False,False,True,False,False,False,False,False,False
+Mixed Veg Stir Fry,Main Course,"garlic, mild, mixed veg, spiced, stir fry",True,True,False,False,False,False,False,False,False
+Peas Rice Bowl Cashew,Rice Dish,"cashew, classic, ginger, peas, rice bowl, tomato base",True,True,False,False,True,False,False,False,True
+Crab Biryani Cashew,Rice Dish,"biryani, cashew, crab, ginger, mild, spicy",False,False,True,False,True,False,True,False,False
+Turkey Skewers Gf GF,Appetizer,"gf, skewers, spiced, turkey",False,False,True,False,False,False,False,False,True
+Bacon Soup Vindaloo Garlic,Soup,"bacon, garlic, roasted, soup, spicy, vindaloo, with peppers",False,False,True,False,False,False,False,True,False
+Eggplant Wrap Peanut,Wrap / Sandwich,"eggplant, ginger, peanut, wrap",True,True,False,False,True,True,False,False,False
+Tuna Roll Peanut Tikka,Appetizer,"classic, peanut, roll, street style, tikka, tuna",False,False,True,False,True,False,True,True,False
+Cauliflower Butter Masala Vindaloo Mild,Main Course,"butter masala, cauliflower, chef style, mild, tomato base, vindaloo",True,True,False,True,False,False,False,False,False
+Bacon Pasta,Pasta / Noodles,"bacon, chef style, pasta",False,False,True,False,False,False,False,False,False
+Beetroot Roll Chili Korma,Appetizer,"beetroot, chili, garlic, homestyle, korma, roll, with herbs",True,True,False,True,False,False,False,True,False
+Salmon Fritters,Appetizer,"fritters, homestyle, salmon, with herbs",False,False,True,False,False,False,True,False,False
+Turkey Burger Mild Gf GF,Wrap / Sandwich,"burger, gf, house special, mild, onion base, turkey",False,False,True,False,False,False,False,False,True
+Paneer Roll Spicy Mild,Appetizer,"ginger, house special, mild, paneer, roll, spicy",True,False,False,True,False,False,False,False,False
+Lamb Salad,Salad,"coconut, garlic, lamb, salad, with peppers",False,False,True,False,False,False,False,False,True
+Duck Salad Cheese Butter Masala,Salad,"butter masala, cheese, duck, salad, spicy",False,False,True,True,False,False,False,True,True
+Crab Tandoori Spicy Chili,Main Course,"chili, crab, homestyle, spicy, tandoori",False,False,True,False,False,False,True,True,True
+Peas Korma Mild,Main Course,"chef style, korma, mild, peas, with peppers",True,True,False,True,False,False,False,False,False
+Salmon Sushi Pepper Gf GF,Appetizer,"creamy, gf, pepper, salmon, spicy, sushi",False,False,True,False,False,False,True,True,True
+Beetroot Pasta,Pasta / Noodles,"beetroot, garlic, pasta",True,True,False,False,False,False,False,False,False
+Cabbage Biryani Peanut Chili,Rice Dish,"biryani, cabbage, chili, coconut, peanut, spicy",True,True,False,False,True,False,False,True,False
+Cabbage Rice Bowl Pepper Peanut,Rice Dish,"cabbage, chef style, peanut, pepper, rice bowl",True,True,False,False,True,False,False,True,True
+Chickpea Dumplings,Appetizer,"chickpea, classic, dumplings, ginger",True,True,False,False,False,False,False,False,False
+Turkey Grill,Main Course,"ginger, grill, street style, turkey, with peppers",False,False,True,False,False,False,False,False,False
+Tofu Rice Bowl Masala Cashew,Rice Dish,"cashew, ginger, grilled, masala, onion base, rice bowl, tofu",True,True,False,False,True,False,False,True,True
+Chicken Muffin Garlic Masala,Baked,"chicken, garlic, masala, mild, muffin, spiced, with herbs",False,False,True,False,False,False,False,True,False
+Potato Soup Mild Vindaloo,Soup,"classic, grilled, mild, potato, roasted, soup, vindaloo",True,True,False,False,False,False,False,False,False
+Paneer Sandwich Chili,Wrap / Sandwich,"chili, onion base, paneer, sandwich, spiced, street style",True,False,False,True,False,False,False,True,False
+Broccoli Grill Cheese,Main Course,"broccoli, cheese, grill, tomato base",True,True,False,True,False,False,False,False,False
+Cabbage Fried Rice Masala,Rice Dish,"cabbage, fried rice, grilled, masala, tomato base",True,True,False,False,False,False,False,True,False
+Mixed Veg Masala Ginger Creamy,Main Course,"creamy, ginger, masala, mixed veg, street style",True,True,False,True,False,False,False,True,False
+Chicken Paella,Rice Dish,"chicken, house special, paella, roasted, spiced",False,False,True,False,False,False,False,False,True
+Paneer Korma Peanut Chili,Main Course,"chili, garlic, korma, paneer, peanut, with herbs",True,False,False,True,True,False,False,True,False
+Carrot Roll,Appetizer,"carrot, chef style, roll, street style",True,True,False,False,False,False,False,False,False
+Tuna Grill Cashew Garlic,Main Course,"cashew, garlic, grill, mild, tuna, with peppers",False,False,True,False,True,False,True,False,False
+Mixed Veg Burger Chili,Wrap / Sandwich,"burger, chili, mixed veg, onion base",True,True,False,False,False,False,False,True,False
+Tofu Stir Fry Korma,Main Course,"garlic, homestyle, korma, stir fry, tofu",True,True,False,True,False,False,False,False,False
+Tuna Skewers Cheese Spicy,Appetizer,"cheese, grilled, skewers, spicy, tomato base, tuna",False,False,True,True,False,False,True,False,False
+Mushroom Biryani Cashew Vindaloo,Rice Dish,"biryani, cashew, mushroom, spiced, vindaloo",True,True,False,False,True,False,False,True,False
+Mixed Veg Casserole Pepper,Baked,"casserole, mixed veg, pepper, with peppers",True,True,False,False,False,False,False,True,False
+Fish Casserole Cashew,Baked,"cashew, casserole, fish, house special",False,False,True,False,True,False,True,False,False
+Salmon Rice Bowl,Rice Dish,"rice bowl, roasted, salmon, with peppers",False,False,True,False,False,False,True,False,True
+Goat Muffin Mild Cheese,Baked,"cheese, chef style, coconut, goat, mild, muffin",False,False,True,True,False,False,False,False,False
+Cauliflower Pizza Korma Garlic,Baked,"cauliflower, creamy, garlic, homestyle, korma, pizza, spicy",True,True,False,True,False,False,False,False,False
+Paneer Paella Mild,Rice Dish,"ginger, mild, paella, paneer, spiced",True,False,False,True,False,False,False,False,True
+Radish Muffin Tikka Chili,Baked,"chili, ginger, muffin, onion base, radish, tikka",True,True,False,False,False,False,False,True,False
+Paneer Casserole Peanut,Baked,"casserole, chef style, creamy, paneer, peanut, tomato base",True,False,False,True,True,False,False,False,False
+Paneer Salad Chili Butter Masala,Salad,"butter masala, chili, garlic, paneer, salad, spicy",True,False,False,True,False,False,False,True,True
+Fish Tandoori,Main Course,"fish, ginger, roasted, tandoori",False,False,True,False,False,False,True,False,True
+Salmon Casserole,Baked,"casserole, creamy, house special, salmon",False,False,True,False,False,False,True,False,False
+Radish Stir Fry Vindaloo,Main Course,"radish, spicy, stir fry, vindaloo",True,True,False,False,False,False,False,True,False
+Pork Butter Masala Creamy,Main Course,"butter masala, creamy, house special, pork, spicy",False,False,True,True,False,False,False,True,False
+Cauliflower Curry Masala,Main Course,"cauliflower, coconut, curry, garlic, masala, spicy",True,True,False,False,False,False,False,True,False
+Mushroom Tandoori,Main Course,"house special, mushroom, spiced, tandoori, with herbs",True,True,False,False,False,False,False,False,True
+Fish Tacos,Appetizer,"tacos, lime",False,False,True,False,False,False,True,False,False
+Bacon Vindaloo Chili Garlic,Main Course,"bacon, chili, garlic, mild, vindaloo",False,False,True,False,False,False,False,True,False
+Lentil Curry Garlic,Main Course,"chef style, curry, garlic, lentil, spiced, street style",True,True,False,False,False,False,False,False,False
+Beetroot Burger Tikka,Wrap / Sandwich,"beetroot, burger, tikka, tomato base",True,True,False,False,False,False,False,True,False
+Broccoli Sandwich,Wrap / Sandwich,"broccoli, chef style, sandwich",True,True,False,False,False,False,False,False,False
+Pork Burger,Wrap / Sandwich,"burger, pork, street style",False,False,True,False,False,False,False,False,False
+Eggplant Skewers Vindaloo Tikka,Appetizer,"eggplant, garlic, onion base, skewers, tikka, vindaloo, with herbs",True,True,False,False,False,True,False,True,False
+Spinach Casserole Cashew Garlic,Baked,"cashew, casserole, creamy, garlic, spinach",True,True,False,False,True,False,False,False,False
+Eggplant Quiche Spicy,Baked,"eggplant, homestyle, quiche, spicy",True,True,False,False,False,True,False,False,False
+Paneer Sushi Vindaloo Peanut,Appetizer,"coconut, paneer, peanut, sushi, vindaloo",True,False,False,True,True,False,False,True,False
+Fish Butter Masala,Main Course,"butter masala, fish, spiced",False,False,True,True,False,False,True,True,False
+Spinach Broth Tikka,Soup,"broth, chef style, spinach, tikka, with herbs",True,True,False,False,False,False,False,True,False
+Lentil Stir Fry Ginger Creamy,Main Course,"creamy, ginger, house special, lentil, stir fry",True,True,False,True,False,False,False,False,False
+Pork Korma,Main Course,"classic, korma, onion base, pork, spicy",False,False,True,True,False,False,False,False,False
+Pork Vindaloo Chili Cashew,Main Course,"cashew, chili, classic, pork, vindaloo",False,False,True,False,True,False,False,True,False
+Chickpea Noodles,Pasta / Noodles,"chickpea, house special, noodles",True,True,False,False,False,False,False,False,False
+Chickpea Biryani,Rice Dish,"biryani, chef style, chickpea, street style",True,True,False,False,False,False,False,False,False
+Radish Fried Rice Butter Masala,Rice Dish,"butter masala, fried rice, radish, roasted",True,True,False,True,False,False,False,True,False
+Radish Wrap Spicy Pepper,Wrap / Sandwich,"coconut, pepper, radish, spicy, wrap",True,True,False,False,False,False,False,True,False
+Bacon Noodles,Pasta / Noodles,"bacon, coconut, noodles, onion base, tomato base",False,False,True,False,False,False,False,False,False
+Crab Burger Masala,Wrap / Sandwich,"burger, classic, crab, masala, spiced",False,False,True,False,False,False,True,True,False
+Bacon Butter Masala,Main Course,"bacon, butter masala, classic",False,False,True,True,False,False,False,True,False
+Mushroom Noodles,Pasta / Noodles,"classic, mushroom, noodles, street style, with peppers",True,True,False,False,False,False,False,False,False
+Broccoli Tacos Peanut Cheese,Appetizer,"broccoli, cheese, creamy, peanut, street style, tacos, with peppers",True,True,False,True,True,False,False,False,False
+Mushroom Broth,Soup,"broth, mild, mushroom, onion base",True,True,False,False,False,False,False,False,False
+Paneer Dumplings Chili,Appetizer,"chili, creamy, dumplings, ginger, paneer, spicy",True,False,False,True,False,False,False,True,False
+Spinach Fried Rice,Rice Dish,"fried rice, onion base, spinach",True,True,False,False,False,False,False,False,False
+Eggplant Roll Spicy Chili,Appetizer,"chili, eggplant, garlic, roll, spicy, street style",True,True,False,False,False,True,False,True,False
+Crab Soup Tikka,Soup,"crab, onion base, soup, tikka",False,False,True,False,False,False,True,True,False
+Beetroot Wrap Pepper,Wrap / Sandwich,"beetroot, pepper, with peppers, wrap",True,True,False,False,False,False,False,True,False
+Fish Burger,Wrap / Sandwich,"burger, fish, homestyle, house special, mild",False,False,True,False,False,False,True,False,False
+Eggplant Paella Cashew Tikka,Rice Dish,"cashew, eggplant, mild, paella, tikka, with herbs",True,True,False,False,True,True,False,True,True
+Duck Salad Spicy,Salad,"duck, mild, salad, spicy, with peppers",False,False,True,False,False,False,False,False,True
+Pork Sandwich Gf Masala GF,Wrap / Sandwich,"gf, masala, pork, roasted, sandwich, tomato base, with herbs",False,False,True,False,False,False,False,True,True
+Beetroot Butter Masala Mild Gf GF,Main Course,"beetroot, butter masala, gf, mild, tomato base, with peppers",True,True,False,True,False,False,False,False,True
+Potato Stir Fry,Main Course,"homestyle, potato, stir fry",True,True,False,False,False,False,False,False,False
+Lentil Salad,Salad,"garlic, lentil, salad, spicy",True,True,False,False,False,False,False,False,True
+Lamb Pizza Korma,Baked,"creamy, korma, lamb, onion base, pizza",False,False,True,True,False,False,False,False,False
+Tofu Casserole Garlic,Baked,"casserole, garlic, roasted, spicy, tofu",True,True,False,False,False,False,False,False,False
+Spinach Masala Butter Masala,Main Course,"butter masala, classic, house special, masala, roasted, spinach",True,True,False,True,False,False,False,True,False
+Chickpea Korma Korma Peanut,Main Course,"chickpea, creamy, korma, peanut, spiced",True,True,False,True,True,False,False,False,False
+Fish Sandwich Masala,Wrap / Sandwich,"classic, fish, masala, sandwich",False,False,True,False,False,False,True,True,False
+Salmon Pizza,Baked,"classic, garlic, pizza, salmon",False,False,True,False,False,False,True,False,False
+Cabbage Burger,Wrap / Sandwich,"burger, cabbage, garlic, spiced",True,True,False,False,False,False,False,False,False
+Peas Wrap Mild,Wrap / Sandwich,"chef style, homestyle, mild, peas, wrap",True,True,False,False,False,False,False,False,False
+Beef Masala Garlic,Main Course,"beef, chef style, creamy, garlic, house special, masala",False,False,True,False,False,False,False,True,False
+Tuna Stir Fry Cashew,Main Course,"cashew, chef style, mild, stir fry, tuna, with peppers",False,False,True,False,True,False,True,False,False
+Mushroom Dumplings,Appetizer,"creamy, dumplings, mushroom",True,True,False,False,False,False,False,False,False
+Bacon Roll Butter Masala Spicy,Appetizer,"bacon, butter masala, onion base, roll, spicy",False,False,True,True,False,False,False,True,False
+Carrot Grill Korma Gf GF,Main Course,"carrot, chef style, gf, grill, korma, onion base",True,True,False,True,False,False,False,False,True
+Mixed Veg Rice Bowl Gf GF,Rice Dish,"gf, homestyle, mild, mixed veg, rice bowl, roasted",True,True,False,False,False,False,False,False,True
+Pork Stir Fry Tikka,Main Course,"garlic, homestyle, mild, pork, stir fry, tikka",False,False,True,False,False,False,False,True,False
+Chicken Pasta,Pasta / Noodles,"chef style, chicken, pasta, with peppers",False,False,True,False,False,False,False,False,False
+Mixed Veg Grill Vindaloo Pepper,Main Course,"coconut, grill, mixed veg, onion base, pepper, vindaloo",True,True,False,False,False,False,False,True,False
+Crab Sandwich Butter Masala Mild,Wrap / Sandwich,"butter masala, crab, mild, sandwich, spicy, street style, with peppers",False,False,True,True,False,False,True,False,False
+Eggplant Casserole Pepper,Baked,"casserole, creamy, eggplant, pepper, roasted",True,True,False,False,False,True,False,True,False
+Paneer Tacos,Appetizer,"house special, paneer, tacos, with herbs",True,False,False,True,False,False,False,False,False
+Mixed Veg Noodles Cashew Masala,Pasta / Noodles,"cashew, creamy, masala, mixed veg, noodles, onion base, spiced",True,True,False,False,True,False,False,True,False
+Salmon Casserole Cashew,Baked,"cashew, casserole, salmon, spiced, tomato base",False,False,True,False,True,False,True,False,False
+Peas Tacos Korma Creamy,Appetizer,"creamy, grilled, korma, peas, tacos",True,True,False,True,False,False,False,False,False
+Mixed Veg Dumplings Chili Garlic,Appetizer,"chili, dumplings, garlic, mixed veg, spiced",True,True,False,False,False,False,False,True,False
+Crab Casserole Creamy,Baked,"casserole, crab, creamy, ginger, house special",False,False,True,True,False,False,True,False,False
+Beef Pizza Tikka Cashew,Baked,"beef, cashew, creamy, pizza, spicy, tikka",False,False,True,False,True,False,False,True,False
+Potato Tacos Garlic Gf GF,Appetizer,"garlic, gf, ginger, mild, potato, spiced, tacos",True,True,False,False,False,False,False,False,True
+Potato Vindaloo Masala Peanut,Main Course,"classic, masala, peanut, potato, vindaloo",True,True,False,False,True,False,False,True,False
+Potato Tacos Cheese,Appetizer,"cheese, coconut, potato, spicy, tacos, tomato base",True,True,False,True,False,False,False,False,False
+Mushroom Rice Bowl Peanut Mild,Rice Dish,"ginger, mild, mushroom, onion base, peanut, rice bowl, spiced",True,True,False,False,True,False,False,False,True
+Bacon Muffin Chili Gf GF,Baked,"bacon, chili, gf, homestyle, muffin, spicy",False,False,True,False,False,False,False,True,True
+Paneer Tandoori Chili,Main Course,"chili, grilled, paneer, tandoori",True,False,False,True,False,False,False,True,True
+Tofu Butter Masala Mild Gf GF,Main Course,"butter masala, classic, gf, mild, street style, tofu",True,True,False,True,False,False,False,False,True
+Spinach Korma Mild Creamy,Main Course,"creamy, homestyle, korma, mild, spinach",True,True,False,True,False,False,False,False,False
+Mushroom Roll Cheese Mild,Appetizer,"cheese, coconut, ginger, mild, mushroom, roll, tomato base",True,True,False,True,False,False,False,False,False
+Spinach Pizza,Baked,"mild, pizza, spinach, tomato base",True,True,False,False,False,False,False,False,False
+Ham Korma Pepper Chili,Main Course,"chef style, chili, coconut, grilled, ham, korma, pepper",False,False,True,True,False,False,False,True,False
+Chicken Quiche,Baked,"chicken, quiche, spicy, street style, with peppers",False,False,True,False,False,True,False,False,False
+Peas Skewers,Appetizer,"garlic, onion base, peas, skewers, tomato base",True,True,False,False,False,False,False,False,False
+Fish Vindaloo Spicy Masala,Main Course,"fish, garlic, masala, spicy, vindaloo",False,False,True,False,False,False,True,True,False
+Spinach Sushi Masala Tikka,Appetizer,"house special, masala, onion base, spinach, sushi, tikka",True,True,False,False,False,False,False,True,False
+Peas Dumplings Butter Masala Ginger,Appetizer,"butter masala, dumplings, ginger, house special, onion base, peas",True,True,False,True,False,False,False,True,False
+Turkey Korma Cashew,Main Course,"cashew, homestyle, korma, turkey",False,False,True,True,True,False,False,False,False
+Lamb Tacos Gf GF,Appetizer,"chef style, gf, lamb, tacos, tomato base",False,False,True,False,False,False,False,False,True
+Ham Dumplings,Appetizer,"dumplings, ham, street style, tomato base",False,False,True,False,False,False,False,False,False
+Chickpea Tacos,Appetizer,"chickpea, street style, tacos",True,True,False,False,False,False,False,False,False
+Beetroot Tandoori Gf Cashew GF,Main Course,"beetroot, cashew, chef style, coconut, gf, tandoori",True,True,False,False,True,False,False,False,True
+Tofu Tacos Korma Masala,Appetizer,"classic, homestyle, korma, masala, spiced, tacos, tofu",True,True,False,True,False,False,False,True,False
+Salmon Burger Vindaloo Creamy,Wrap / Sandwich,"burger, creamy, ginger, salmon, vindaloo",False,False,True,True,False,False,True,True,False
+Spinach Stir Fry Pepper,Main Course,"grilled, pepper, spinach, stir fry",True,True,False,False,False,False,False,True,False
+Chicken Muffin Creamy,Baked,"chicken, creamy, ginger, muffin",False,False,True,True,False,False,False,False,False
+Tuna Paella Gf GF,Rice Dish,"gf, paella, roasted, tuna",False,False,True,False,False,False,True,False,True
+Mixed Veg Fritters Garlic,Appetizer,"fritters, garlic, grilled, mixed veg",True,True,False,False,False,False,False,False,False
+Mushroom Pasta Butter Masala,Pasta / Noodles,"butter masala, ginger, mushroom, pasta, street style",True,True,False,True,False,False,False,True,False
+Turkey Tacos Cheese Peanut,Appetizer,"cheese, grilled, peanut, tacos, tomato base, turkey, with herbs",False,False,True,True,True,False,False,False,False
+Salmon Curry Peanut Korma,Main Course,"classic, curry, garlic, korma, peanut, salmon",False,False,True,True,True,False,True,False,False
+Ham Pizza,Baked,"ham, onion base, pizza, tomato base",False,False,True,False,False,False,False,False,False
+Fish Grill Peanut,Main Course,"fish, grill, grilled, peanut, roasted",False,False,True,False,True,False,True,False,False
+Paneer Masala Cashew,Main Course,"cashew, house special, masala, onion base, paneer, tomato base",True,False,False,True,True,False,False,True,False
+Spinach Masala Chili Mild,Main Course,"chili, masala, mild, spicy, spinach",True,True,False,False,False,False,False,False,False
+Pork Fried Rice Vindaloo Spicy,Rice Dish,"fried rice, ginger, pork, roasted, spicy, tomato base, vindaloo",False,False,True,False,False,False,False,True,False
+Beetroot Rice Bowl,Rice Dish,"beetroot, creamy, rice bowl",True,True,False,False,False,False,False,False,True
+Spinach Skewers Tikka Mild,Appetizer,"homestyle, mild, skewers, spinach, tikka",True,True,False,False,False,False,False,False,False
+Shrimp Wrap Vindaloo,Wrap / Sandwich,"coconut, shrimp, vindaloo, with peppers, wrap",False,False,True,False,False,False,True,True,False
+Paneer Soup Butter Masala Chili,Soup,"butter masala, chef style, chili, paneer, soup",True,False,False,True,False,False,False,True,False
+Mixed Veg Wrap Mild,Wrap / Sandwich,"ginger, grilled, mild, mixed veg, wrap",True,True,False,False,False,False,False,False,False
+Radish Sandwich Butter Masala,Wrap / Sandwich,"butter masala, radish, sandwich, tomato base",True,True,False,True,False,False,False,True,False
+Crab Korma,Main Course,"coconut, crab, korma, spicy",False,False,True,True,False,False,True,False,False
+Ham Muffin Spicy Masala,Baked,"creamy, ham, masala, muffin, spiced, spicy, with herbs",False,False,True,False,False,False,False,True,False
+Beetroot Dumplings Gf GF,Appetizer,"beetroot, creamy, dumplings, gf, house special",True,True,False,False,False,False,False,False,True
+Mushroom Paella Tikka,Rice Dish,"garlic, mushroom, paella, tikka",True,True,False,False,False,False,False,True,True
+Ham Tacos,Appetizer,"garlic, ham, tacos",False,False,True,False,False,False,False,False,False
+Turkey Sandwich Pepper,Wrap / Sandwich,"creamy, house special, pepper, sandwich, turkey",False,False,True,False,False,False,False,True,False
+Bacon Pizza Chili Mild,Baked,"bacon, chili, classic, creamy, mild, pizza, spiced",False,False,True,False,False,False,False,False,False
+Spinach Wrap Gf Mild GF,Wrap / Sandwich,"classic, gf, mild, spinach, street style, wrap",True,True,False,False,False,False,False,False,True
+Cauliflower Masala,Main Course,"cauliflower, creamy, masala",True,True,False,False,False,False,False,True,False
+Paneer Grill,Main Course,"grill, paneer, spicy, street style",True,False,False,True,False,False,False,False,False
+Mixed Veg Pasta Korma,Pasta / Noodles,"coconut, ginger, korma, mixed veg, pasta, with herbs",True,True,False,True,False,False,False,False,False
+Tofu Stir Fry Spicy,Main Course,"stir fry, spicy, ginger",True,True,False,False,False,False,False,False,False
+Salmon Sushi Peanut,Appetizer,"peanut, salmon, sushi, with herbs",False,False,True,False,True,False,True,False,False
+Bacon Tandoori Cheese Garlic,Main Course,"bacon, cheese, creamy, garlic, tandoori, tomato base",False,False,True,True,False,False,False,False,True
+Turkey Burger Masala,Wrap / Sandwich,"burger, masala, turkey, with herbs",False,False,True,False,False,False,False,True,False
+Tuna Soup,Soup,"chef style, onion base, soup, tomato base, tuna",False,False,True,False,False,False,True,False,False
+Tuna Casserole Vindaloo Gf GF,Baked,"casserole, gf, spiced, tuna, vindaloo",False,False,True,False,False,False,True,True,True
+Radish Fried Rice Pepper Tikka,Rice Dish,"fried rice, grilled, pepper, radish, tikka, tomato base",True,True,False,False,False,False,False,True,False
+Spinach Roll Peanut Mild,Appetizer,"grilled, mild, peanut, roll, spinach",True,True,False,False,True,False,False,False,False
+Lentil Butter Masala,Main Course,"butter masala, garlic, lentil, with peppers",True,True,False,True,False,False,False,True,False
+Mushroom Skewers,Appetizer,"classic, coconut, mushroom, onion base, skewers",True,True,False,False,False,False,False,False,False
+Spinach Rice Bowl Masala,Rice Dish,"chef style, masala, rice bowl, roasted, spinach",True,True,False,False,False,False,False,True,True
+Salmon Muffin Korma,Baked,"korma, mild, muffin, salmon",False,False,True,True,False,False,True,False,False
+Mushroom Burger,Wrap / Sandwich,"burger, classic, homestyle, mushroom",True,True,False,False,False,False,False,False,False
+Lamb Soup,Soup,"garlic, house special, lamb, soup",False,False,True,False,False,False,False,False,False
+Crab Sushi,Appetizer,"crab, mild, sushi, with peppers",False,False,True,False,False,False,True,False,False
+Mushroom Stir Fry Peanut,Main Course,"mushroom, peanut, stir fry, street style",True,True,False,False,True,False,False,False,False
+Lentil Pizza Mild,Baked,"house special, lentil, mild, pizza, with herbs",True,True,False,False,False,False,False,False,False
+Goat Vindaloo,Main Course,"garlic, goat, vindaloo",False,False,True,False,False,False,False,True,False
+Spinach Vindaloo Korma Cashew,Main Course,"cashew, classic, ginger, korma, spinach, vindaloo, with peppers",True,True,False,True,True,False,False,True,False
+Chicken Pizza Chili,Baked,"chicken, chili, garlic, pizza",False,False,True,False,False,False,False,True,False
+Duck Butter Masala Cheese,Main Course,"butter masala, cheese, classic, duck",False,False,True,True,False,False,False,True,False
+Goat Sushi,Appetizer,"chef style, goat, onion base, sushi, tomato base",False,False,True,False,False,False,False,False,False
+Spinach Sandwich,Wrap / Sandwich,"grilled, sandwich, spinach",True,True,False,False,False,False,False,False,False
+Carrot Noodles Butter Masala Pepper,Pasta / Noodles,"butter masala, carrot, house special, noodles, pepper",True,True,False,True,False,False,False,True,False
+Cauliflower Muffin,Baked,"cauliflower, house special, muffin, onion base",True,True,False,False,False,False,False,False,False
+Broccoli Rice Bowl Masala,Rice Dish,"broccoli, ginger, grilled, masala, rice bowl",True,True,False,False,False,False,False,True,True
+Eggplant Paella Peanut Spicy,Rice Dish,"chef style, eggplant, paella, peanut, spicy, with peppers",True,True,False,False,True,True,False,False,True
+Shrimp Korma,Main Course,"korma, shrimp, spiced, spicy",False,False,True,True,False,False,True,False,False
+Chicken Curry Chili,Main Course,"chicken, chili, curry, spiced",False,False,True,False,False,False,False,True,False
+Paneer Curry Cheese,Main Course,"cheese, curry, grilled, paneer",True,False,False,True,False,False,False,False,False
+Peas Burger Masala Mild,Wrap / Sandwich,"burger, masala, mild, peas, spiced, spicy",True,True,False,False,False,False,False,False,False
+Peas Masala Korma,Main Course,"homestyle, korma, masala, peas, with peppers",True,True,False,True,False,False,False,True,False
+Ham Grill Tikka,Main Course,"grill, ham, house special, onion base, tikka",False,False,True,False,False,False,False,True,False
+Duck Curry,Main Course,"creamy, curry, duck, with herbs",False,False,True,False,False,False,False,False,False
+Turkey Fried Rice Creamy,Rice Dish,"classic, creamy, fried rice, ginger, mild, turkey",False,False,True,True,False,False,False,False,False
+Crab Quiche Masala,Baked,"crab, masala, quiche, tomato base",False,False,True,False,False,True,True,True,False
+Goat Paella,Rice Dish,"goat, grilled, paella, street style",False,False,True,False,False,False,False,False,True
+Potato Fritters,Appetizer,"fritters, potato, roasted",True,True,False,False,False,False,False,False,False
+Eggplant Vindaloo Pepper,Main Course,"eggplant, ginger, pepper, vindaloo, with herbs",True,True,False,False,False,True,False,True,False
+Duck Korma Garlic Chili,Main Course,"chili, classic, duck, garlic, korma, street style",False,False,True,True,False,False,False,True,False
+Beef Tandoori Chili,Main Course,"beef, chili, creamy, tandoori",False,False,True,False,False,False,False,True,True
+Mixed Veg Biryani Cashew,Rice Dish,"biryani, cashew, mixed veg, tomato base",True,True,False,False,True,False,False,False,False
+Beef Korma,Main Course,"beef, garlic, korma, with herbs",False,False,True,True,False,False,False,False,False
+Tuna Pasta,Pasta / Noodles,"chef style, pasta, tuna",False,False,True,False,False,False,True,False,False
+Carrot Noodles Masala,Pasta / Noodles,"carrot, ginger, masala, noodles",True,True,False,False,False,False,False,True,False
+Tofu Sandwich Tikka Vindaloo,Wrap / Sandwich,"ginger, sandwich, tikka, tofu, vindaloo",True,True,False,False,False,False,False,True,False
+Pork Noodles Mild Masala,Pasta / Noodles,"chef style, coconut, masala, mild, noodles, pork, street style",False,False,True,False,False,False,False,False,False
+Cabbage Dumplings,Appetizer,"cabbage, dumplings, grilled, onion base",True,True,False,False,False,False,False,False,False
+Salmon Tacos Peanut,Appetizer,"peanut, salmon, spicy, street style, tacos",False,False,True,False,True,False,True,False,False
+Peas Muffin Gf Peanut GF,Baked,"garlic, gf, house special, muffin, peanut, peas, spicy",True,True,False,False,True,False,False,False,True
+Cauliflower Stir Fry,Main Course,"cauliflower, homestyle, spicy, stir fry, tomato base",True,True,False,False,False,False,False,False,False
+Peas Broth,Soup,"broth, coconut, peas",True,True,False,False,False,False,False,False,False
+Turkey Masala Spicy,Main Course,"ginger, masala, spicy, turkey",False,False,True,False,False,False,False,True,False
+Tuna Broth,Soup,"broth, roasted, street style, tuna",False,False,True,False,False,False,True,False,False
+Radish Stir Fry Korma Ginger,Main Course,"creamy, ginger, korma, radish, stir fry, street style",True,True,False,True,False,False,False,False,False
+Carrot Soup,Soup,"carrot, soup, with peppers",True,True,False,False,False,False,False,False,False
+Beetroot Korma,Main Course,"beetroot, korma, onion base, spicy",True,True,False,True,False,False,False,False,False
+Spinach Biryani,Rice Dish,"biryani, classic, spinach",True,True,False,False,False,False,False,False,False
+Radish Casserole Mild,Baked,"casserole, classic, ginger, mild, radish, spiced",True,True,False,False,False,False,False,False,False
+Cauliflower Korma,Main Course,"cauliflower, coconut, korma",True,True,False,True,False,False,False,False,False
+Mushroom Roll,Appetizer,"garlic, mushroom, roll, with herbs",True,True,False,False,False,False,False,False,False
+Eggplant Fritters Cheese Korma,Appetizer,"cheese, chef style, eggplant, fritters, korma",True,True,False,True,False,True,False,False,False
+Beef Pasta,Pasta / Noodles,"beef, pasta, tomato base",False,False,True,False,False,False,False,False,False
+Goat Stir Fry Garlic Masala,Main Course,"chef style, garlic, goat, masala, stir fry, with herbs",False,False,True,False,False,False,False,True,False
+Fish Broth,Soup,"broth, fish, ginger, street style",False,False,True,False,False,False,True,False,False
+Ham Skewers Spicy Mild,Appetizer,"grilled, ham, mild, skewers, spicy, street style, with herbs",False,False,True,False,False,False,False,False,False
+Pork Soup,Soup,"classic, coconut, pork, soup",False,False,True,False,False,False,False,False,False
+Potato Pizza,Baked,"pizza, potato, tomato base",True,True,False,False,False,False,False,False,False
+Goat Tacos,Appetizer,"chef style, goat, street style, tacos",False,False,True,False,False,False,False,False,False
+Peas Biryani Tikka Peanut,Rice Dish,"biryani, coconut, peanut, peas, tikka",True,True,False,False,True,False,False,True,False
+Shrimp Grill,Main Course,"chef style, coconut, creamy, grill, shrimp",False,False,True,False,False,False,True,False,False
+Lentil Biryani Pepper Creamy,Rice Dish,"biryani, chef style, coconut, creamy, lentil, pepper",True,True,False,True,False,False,False,True,False
+Shrimp Casserole,Baked,"casserole, chef style, mild, shrimp",False,False,True,False,False,False,True,False,False
+Crab Broth Spicy Butter Masala,Soup,"broth, butter masala, crab, house special, spicy, with peppers",False,False,True,True,False,False,True,True,False
+Mushroom Salad Creamy Korma,Salad,"creamy, garlic, korma, mushroom, salad",True,True,False,True,False,False,False,False,True
+Radish Tandoori,Main Course,"chef style, radish, tandoori",True,True,False,False,False,False,False,False,True
+Crab Dumplings,Appetizer,"crab, dumplings, onion base, spicy",False,False,True,False,False,False,True,False,False
+Cabbage Tacos,Appetizer,"cabbage, onion base, tacos, with peppers",True,True,False,False,False,False,False,False,False
+Bacon Noodles Masala Cheese,Pasta / Noodles,"bacon, cheese, masala, mild, noodles",False,False,True,True,False,False,False,True,False
+Broccoli Fried Rice,Rice Dish,"fried rice, ginger",True,True,False,False,False,False,False,False,False
+Potato Masala,Main Course,"house special, masala, potato",True,True,False,False,False,False,False,True,False
+Beef Fritters,Appetizer,"beef, fritters, grilled, street style, with peppers",False,False,True,False,False,False,False,False,False
+Fish Salad Tikka,Salad,"fish, ginger, homestyle, salad, tikka",False,False,True,False,False,False,True,True,True
+Salmon Tandoori Ginger Vindaloo,Main Course,"classic, creamy, ginger, salmon, street style, tandoori, vindaloo",False,False,True,False,False,False,True,True,True
+Chickpea Paella,Rice Dish,"chef style, chickpea, classic, paella",True,True,False,False,False,False,False,False,True
+Fish Stir Fry Creamy Vindaloo,Main Course,"creamy, fish, spiced, stir fry, street style, vindaloo",False,False,True,True,False,False,True,True,False
+Beef Roll Creamy,Appetizer,"beef, creamy, roll",False,False,True,True,False,False,False,False,False
+Lamb Wrap,Wrap / Sandwich,"coconut, lamb, mild, spiced, wrap",False,False,True,False,False,False,False,False,False
+Goat Muffin Cashew,Baked,"cashew, chef style, ginger, goat, muffin, street style",False,False,True,False,True,False,False,False,False
+Peas Roll,Appetizer,"coconut, homestyle, peas, roll",True,True,False,False,False,False,False,False,False
+Tuna Rice Bowl Vindaloo Butter Masala,Rice Dish,"butter masala, rice bowl, spiced, tuna, vindaloo",False,False,True,True,False,False,True,True,True
+Eggplant Stir Fry,Main Course,"classic, eggplant, ginger, stir fry, with peppers",True,True,False,False,False,True,False,False,False
+Chicken Tandoori Butter Masala,Main Course,"butter masala, chicken, coconut, roasted, tandoori",False,False,True,True,False,False,False,True,True
+Tofu Tandoori Vindaloo Cheese,Main Course,"cheese, roasted, spiced, spicy, tandoori, tofu, vindaloo",True,True,False,True,False,False,False,True,True
+Ham Skewers,Appetizer,"ham, skewers, with herbs",False,False,True,False,False,False,False,False,False
+Ham Tandoori Cashew,Main Course,"cashew, garlic, ham, spicy, tandoori, with herbs",False,False,True,False,True,False,False,False,True
+Turkey Tandoori,Main Course,"classic, tandoori, tomato base, turkey",False,False,True,False,False,False,False,False,True
+Chicken Burger Creamy,Wrap / Sandwich,"burger, chicken, creamy, with herbs",False,False,True,True,False,False,False,False,False
+Paneer Pasta Cashew,Pasta / Noodles,"cashew, homestyle, house special, paneer, pasta",True,False,False,True,True,False,False,False,False
+Turkey Sushi Masala Cheese,Appetizer,"cheese, masala, mild, sushi, turkey",False,False,True,True,False,False,False,True,False
+Crab Skewers Gf GF,Appetizer,"coconut, crab, gf, skewers, with herbs, with peppers",False,False,True,False,False,False,True,False,True
+Mixed Veg Salad,Salad,"coconut, grilled, mixed veg, onion base, salad",True,True,False,False,False,False,False,False,True
+Pork Muffin Gf GF,Baked,"chef style, gf, muffin, pork",False,False,True,False,False,False,False,False,True
+Cabbage Pizza Peanut,Baked,"cabbage, homestyle, onion base, peanut, pizza, with peppers",True,True,False,False,True,False,False,False,False
+Beetroot Stir Fry,Main Course,"beetroot, stir fry, tomato base",True,True,False,False,False,False,False,False,False
+Mixed Veg Grill Masala,Main Course,"chef style, creamy, grill, grilled, masala, mixed veg",True,True,False,False,False,False,False,True,False
+Turkey Roll Masala,Appetizer,"garlic, masala, roll, turkey",False,False,True,False,False,False,False,True,False
+Chickpea Pizza Creamy,Baked,"chickpea, creamy, homestyle, pizza, spiced, with peppers",True,True,False,True,False,False,False,False,False
+Cauliflower Tacos Ginger Butter Masala,Appetizer,"butter masala, cauliflower, ginger, spicy, tacos",True,True,False,True,False,False,False,True,False
+Chicken Tandoori Peanut Cheese,Main Course,"cheese, chicken, classic, garlic, homestyle, peanut, tandoori",False,False,True,True,True,False,False,False,True
+Tuna Paella Garlic Ginger,Rice Dish,"chef style, garlic, ginger, paella, spicy, tuna, with herbs",False,False,True,False,False,False,True,False,True
+Salmon Pasta Spicy Butter Masala,Pasta / Noodles,"butter masala, pasta, salmon, spicy, street style",False,False,True,True,False,False,True,True,False
+Mixed Veg Soup Spicy,Soup,"grilled, mild, mixed veg, soup, spicy, street style",True,True,False,False,False,False,False,False,False
+Beetroot Fritters,Appetizer,"beetroot, fritters, garlic, ginger",True,True,False,False,False,False,False,False,False
+Eggplant Sushi Ginger,Appetizer,"eggplant, ginger, house special, sushi",True,True,False,False,False,True,False,False,False
+Cauliflower Sandwich Butter Masala,Wrap / Sandwich,"butter masala, cauliflower, classic, onion base, sandwich",True,True,False,True,False,False,False,True,False
+Cauliflower Fritters Korma Masala,Appetizer,"cauliflower, fritters, garlic, korma, masala",True,True,False,True,False,False,False,True,False
+Ham Salad Cheese Creamy,Salad,"cheese, creamy, garlic, ham, salad, tomato base",False,False,True,True,False,False,False,False,True
+Paneer Quiche Garlic Ginger,Baked,"chef style, garlic, ginger, paneer, quiche, street style",True,False,False,True,False,True,False,False,False
+Fish Pizza Ginger,Baked,"fish, ginger, homestyle, pizza",False,False,True,False,False,False,True,False,False
+Duck Tandoori,Main Course,"duck, grilled, tandoori",False,False,True,False,False,False,False,False,True
+Ham Masala Gf GF,Main Course,"creamy, gf, ham, house special, masala, spicy",False,False,True,False,False,False,False,True,True
+Radish Korma,Main Course,"coconut, korma, onion base, radish",True,True,False,True,False,False,False,False,False
+Shrimp Tacos Cheese,Appetizer,"cheese, classic, shrimp, spicy, tacos",False,False,True,True,False,False,True,False,False
+Goat Pasta Cashew Spicy,Pasta / Noodles,"cashew, goat, pasta, roasted, spicy",False,False,True,False,True,False,False,False,False
+Ham Pizza Butter Masala Mild,Baked,"butter masala, ham, mild, onion base, pizza",False,False,True,True,False,False,False,False,False
+Fish Soup,Soup,"coconut, fish, soup, with peppers",False,False,True,False,False,False,True,False,False
+Radish Curry Cashew,Main Course,"cashew, coconut, curry, radish, spiced",True,True,False,False,True,False,False,False,False
+Fish Dumplings,Appetizer,"classic, coconut, dumplings, fish, mild",False,False,True,False,False,False,True,False,False
+Beef Sandwich,Wrap / Sandwich,"beef, roasted, sandwich, spiced, with herbs",False,False,True,False,False,False,False,False,False
+Lentil Fritters Ginger,Appetizer,"classic, fritters, ginger, lentil",True,True,False,False,False,False,False,False,False
+Tofu Vindaloo Cashew Korma,Main Course,"cashew, korma, tofu, vindaloo, with herbs",True,True,False,True,True,False,False,True,False
+Ham Curry Spicy,Main Course,"curry, ham, house special, onion base, spicy",False,False,True,False,False,False,False,False,False
+Bacon Salad Spicy,Salad,"bacon, salad, spicy, street style",False,False,True,False,False,False,False,False,True
+Chickpea Fried Rice Ginger,Rice Dish,"chickpea, classic, fried rice, ginger, spicy",True,True,False,False,False,False,False,False,False
+Cauliflower Soup Mild Masala,Soup,"cauliflower, classic, masala, mild, soup, spiced",True,True,False,False,False,False,False,False,False
+Pork Tandoori Creamy Mild,Main Course,"creamy, mild, pork, tandoori",False,False,True,True,False,False,False,False,True
+Carrot Korma Peanut Creamy,Main Course,"carrot, creamy, garlic, ginger, korma, onion base, peanut",True,True,False,True,True,False,False,False,False
+Potato Paella Butter Masala,Rice Dish,"butter masala, creamy, paella, potato, with peppers",True,True,False,True,False,False,False,True,True
+Tuna Tandoori Pepper Masala,Main Course,"masala, pepper, spiced, tandoori, tuna",False,False,True,False,False,False,True,True,True
+Bacon Burger Korma,Wrap / Sandwich,"bacon, burger, grilled, korma, onion base, street style",False,False,True,True,False,False,False,False,False
+Beetroot Biryani Peanut Pepper,Rice Dish,"beetroot, biryani, peanut, pepper, with peppers",True,True,False,False,True,False,False,True,False
+Shrimp Sandwich Masala,Wrap / Sandwich,"ginger, masala, sandwich, shrimp, spicy, street style",False,False,True,False,False,False,True,True,False
+Broccoli Pizza,Baked,"broccoli, mild, pizza, street style, tomato base",True,True,False,False,False,False,False,False,False
+Spinach Rice Bowl Chili,Rice Dish,"chili, garlic, house special, rice bowl, spinach, street style",True,True,False,False,False,False,False,True,True
+Cauliflower Korma Korma,Main Course,"cauliflower, grilled, korma, street style",True,True,False,True,False,False,False,False,False
+Broccoli Biryani Chili Cashew,Rice Dish,"biryani, broccoli, cashew, chili, grilled, onion base, with peppers",True,True,False,False,True,False,False,True,False
+Crab Stir Fry Mild Cheese,Main Course,"cheese, crab, ginger, grilled, mild, stir fry",False,False,True,True,False,False,True,False,False
+Tuna Vindaloo Gf GF,Main Course,"gf, onion base, tuna, vindaloo",False,False,True,False,False,False,True,True,True
+Cauliflower Noodles Garlic,Pasta / Noodles,"cauliflower, garlic, noodles, spicy",True,True,False,False,False,False,False,False,False
+Lamb Vindaloo,Main Course,"lamb, roasted, vindaloo",False,False,True,False,False,False,False,True,False
+Eggplant Biryani,Rice Dish,"biryani, chef style, creamy, eggplant",True,True,False,False,False,True,False,False,False
+Eggplant Grill Masala Cheese,Main Course,"cheese, eggplant, grill, masala, with peppers",True,True,False,True,False,True,False,True,False
+Crab Rice Bowl,Rice Dish,"coconut, crab, garlic, rice bowl, with peppers",False,False,True,False,False,False,True,False,True
+Bacon Skewers Cashew,Appetizer,"bacon, cashew, garlic, house special, skewers, street style",False,False,True,False,True,False,False,False,False
+Eggplant Soup Peanut Gf GF,Soup,"eggplant, gf, peanut, roasted, soup, street style",True,True,False,False,True,True,False,False,True
+Beef Paella Korma,Rice Dish,"beef, coconut, grilled, korma, mild, paella",False,False,True,True,False,False,False,False,True
+Goat Curry Butter Masala,Main Course,"butter masala, curry, goat, with herbs",False,False,True,True,False,False,False,True,False
+Mixed Veg Fried Rice Creamy Gf GF,Rice Dish,"classic, creamy, fried rice, gf, mixed veg",True,True,False,True,False,False,False,False,True
+Lentil Pizza Ginger,Baked,"ginger, lentil, mild, pizza",True,True,False,False,False,False,False,False,False
+Beetroot Skewers Spicy,Appetizer,"beetroot, skewers, spicy, tomato base",True,True,False,False,False,False,False,False,False
+Beef Curry Mild Tikka,Main Course,"beef, curry, mild, roasted, tikka, with herbs",False,False,True,False,False,False,False,False,False
+Spinach Wrap,Wrap / Sandwich,"classic, roasted, spinach, wrap",True,True,False,False,False,False,False,False,False
+Spinach Grill,Main Course,"creamy, grill, house special, spicy, spinach",True,True,False,False,False,False,False,False,False
+Crab Pasta,Pasta / Noodles,"crab, pasta, spicy",False,False,True,False,False,False,True,False,False
+Beef Fried Rice Korma Creamy,Rice Dish,"beef, creamy, fried rice, korma, with peppers",False,False,True,True,False,False,False,False,False
+Beetroot Pizza Ginger,Baked,"beetroot, ginger, pizza, with herbs",True,True,False,False,False,False,False,False,False
+Beef Wrap,Wrap / Sandwich,"beef, tomato base, wrap",False,False,True,False,False,False,False,False,False
+Cauliflower Biryani,Rice Dish,"biryani, cauliflower, house special",True,True,False,False,False,False,False,False,False
+Cabbage Tandoori Chili Peanut,Main Course,"cabbage, chili, ginger, peanut, street style, tandoori",True,True,False,False,True,False,False,True,True
+Radish Roll Garlic Gf GF,Appetizer,"chef style, garlic, gf, mild, radish, roll, street style",True,True,False,False,False,False,False,False,True
+Cauliflower Casserole Creamy Garlic,Baked,"casserole, cauliflower, coconut, creamy, garlic",True,True,False,True,False,False,False,False,False
+Mushroom Burger Masala Peanut,Wrap / Sandwich,"burger, masala, mild, mushroom, peanut",True,True,False,False,True,False,False,True,False
+Crab Pasta Korma Masala,Pasta / Noodles,"crab, korma, masala, pasta, spiced",False,False,True,True,False,False,True,True,False
+Mixed Veg Vindaloo,Main Course,"homestyle, mixed veg, onion base, vindaloo",True,True,False,False,False,False,False,True,False
+Broccoli Burger Masala,Wrap / Sandwich,"broccoli, burger, chef style, house special, masala",True,True,False,False,False,False,False,True,False
+Mushroom Broth Creamy,Soup,"broth, creamy, mushroom, spiced, with peppers",True,True,False,True,False,False,False,False,False
+Chickpea Salad Pepper,Salad,"chickpea, pepper, salad, spicy, tomato base",True,True,False,False,False,False,False,True,True
+Peas Quiche Cashew Creamy,Baked,"cashew, creamy, peas, quiche, spicy",True,True,False,True,True,True,False,False,False
+Broccoli Vindaloo,Main Course,"broccoli, creamy, vindaloo",True,True,False,False,False,False,False,True,False
+Ham Pasta Spicy,Pasta / Noodles,"grilled, ham, pasta, spicy",False,False,True,False,False,False,False,False,False
+Chickpea Muffin Creamy,Baked,"chickpea, creamy, muffin, spiced, tomato base",True,True,False,True,False,False,False,False,False
+Tuna Rice Bowl,Rice Dish,"rice bowl, spiced, street style, tuna",False,False,True,False,False,False,True,False,True
+Radish Pasta,Pasta / Noodles,"creamy, pasta, radish, spiced",True,True,False,False,False,False,False,False,False
+Broccoli Skewers Cheese,Appetizer,"broccoli, cheese, roasted, skewers, spiced, street style",True,True,False,True,False,False,False,False,False
+Pork Wrap,Wrap / Sandwich,"ginger, pork, wrap",False,False,True,False,False,False,False,False,False
+Fish Masala Chili,Main Course,"chili, fish, masala, roasted",False,False,True,False,False,False,True,True,False
+Carrot Masala,Main Course,"carrot, house special, masala, roasted, spicy",True,True,False,False,False,False,False,True,False
+Shrimp Butter Masala Pepper,Main Course,"butter masala, chef style, pepper, shrimp",False,False,True,True,False,False,True,True,False
+Mushroom Butter Masala,Main Course,"butter masala, mushroom, roasted",True,True,False,True,False,False,False,True,False
+Crab Casserole Gf Spicy GF,Baked,"casserole, crab, gf, mild, spicy",False,False,True,False,False,False,True,False,True
+Chicken Grill Spicy Korma,Main Course,"chicken, grill, house special, korma, mild, spicy",False,False,True,True,False,False,False,False,False
+Lamb Burger Ginger,Wrap / Sandwich,"burger, ginger, lamb, with peppers",False,False,True,False,False,False,False,False,False
+Mushroom Fritters,Appetizer,"chef style, fritters, grilled, mushroom, with peppers",True,True,False,False,False,False,False,False,False
+Mushroom Skewers Korma Butter Masala,Appetizer,"butter masala, korma, mild, mushroom, skewers",True,True,False,True,False,False,False,True,False
+Turkey Noodles,Pasta / Noodles,"noodles, spiced, turkey",False,False,True,False,False,False,False,False,False
+Salmon Burger Peanut,Wrap / Sandwich,"burger, grilled, peanut, salmon, street style",False,False,True,False,True,False,True,False,False
+Pork Roll,Appetizer,"creamy, pork, roll, spicy, with peppers",False,False,True,False,False,False,False,False,False
+Turkey Biryani Chili Ginger,Rice Dish,"biryani, chef style, chili, ginger, homestyle, house special, turkey",False,False,True,False,False,False,False,True,False
+Chickpea Stir Fry,Main Course,"chickpea, mild, stir fry",True,True,False,False,False,False,False,False,False
+Spinach Grill Masala Tikka,Main Course,"coconut, grill, masala, spinach, tikka",True,True,False,False,False,False,False,True,False
+Beef Wrap Spicy Cheese,Wrap / Sandwich,"beef, cheese, classic, spicy, with herbs, wrap",False,False,True,True,False,False,False,False,False
+Turkey Skewers,Appetizer,"creamy, skewers, turkey, with herbs",False,False,True,False,False,False,False,False,False
+Carrot Biryani Mild,Rice Dish,"biryani, carrot, grilled, mild, tomato base",True,True,False,False,False,False,False,False,False
+Lamb Dumplings,Appetizer,"dumplings, lamb, street style",False,False,True,False,False,False,False,False,False
+Tofu Salad Butter Masala Pepper,Salad,"butter masala, grilled, house special, pepper, salad, tofu, with herbs",True,True,False,True,False,False,False,True,True
+Eggplant Curry Pepper Tikka,Main Course,"curry, eggplant, pepper, spiced, tikka, with peppers",True,True,False,False,False,True,False,True,False
+Fish Muffin Spicy,Baked,"classic, coconut, fish, muffin, roasted, spicy",False,False,True,False,False,False,True,False,False
+Carrot Roll Mild Gf GF,Appetizer,"carrot, gf, ginger, homestyle, mild, roll",True,True,False,False,False,False,False,False,True
+Potato Sushi Cashew,Appetizer,"cashew, potato, sushi, with peppers",True,True,False,False,True,False,False,False,False
+Shrimp Butter Masala Garlic Peanut,Main Course,"butter masala, coconut, creamy, garlic, peanut, shrimp",False,False,True,True,True,False,True,True,False
+Beetroot Tacos,Appetizer,"beetroot, chef style, mild, onion base, tacos",True,True,False,False,False,False,False,False,False
+Mushroom Sandwich Pepper,Wrap / Sandwich,"chef style, house special, mushroom, pepper, roasted, sandwich",True,True,False,False,False,False,False,True,False
+Bacon Quiche Ginger Mild,Baked,"bacon, creamy, ginger, mild, quiche",False,False,True,False,False,True,False,False,False
+Spinach Salad,Salad,"chef style, garlic, salad, spinach",True,True,False,False,False,False,False,False,True
+Cabbage Dumplings Mild,Appetizer,"cabbage, dumplings, mild",True,True,False,False,False,False,False,False,False
+Shrimp Masala Cheese,Main Course,"cheese, coconut, garlic, masala, shrimp",False,False,True,True,False,False,True,True,False
+Turkey Muffin Peanut Garlic,Baked,"garlic, muffin, peanut, roasted, tomato base, turkey",False,False,True,False,True,False,False,False,False
+Cauliflower Grill Butter Masala,Main Course,"butter masala, cauliflower, creamy, grill, tomato base, with peppers",True,True,False,True,False,False,False,True,False
+Radish Salad Mild Spicy,Salad,"grilled, mild, radish, salad, spicy, with peppers",True,True,False,False,False,False,False,False,True
+Radish Broth Butter Masala,Soup,"broth, butter masala, garlic, homestyle, radish, tomato base",True,True,False,True,False,False,False,True,False
+Cabbage Curry Creamy,Main Course,"cabbage, creamy, curry, garlic, grilled, homestyle",True,True,False,True,False,False,False,False,False
+Pork Fritters Cashew,Appetizer,"cashew, coconut, fritters, mild, pork, roasted",False,False,True,False,True,False,False,False,False
+Salmon Masala Chili,Main Course,"chili, garlic, masala, salmon, street style, with peppers",False,False,True,False,False,False,True,True,False
+Eggplant Sandwich Butter Masala,Wrap / Sandwich,"butter masala, eggplant, garlic, sandwich, street style, tomato base",True,True,False,True,False,True,False,True,False
+Duck Pizza Pepper,Baked,"classic, duck, garlic, mild, pepper, pizza",False,False,True,False,False,False,False,True,False
+Eggplant Sandwich Pepper,Wrap / Sandwich,"coconut, eggplant, ginger, pepper, sandwich, with peppers",True,True,False,False,False,True,False,True,False
+Ham Fried Rice Pepper Peanut,Rice Dish,"classic, fried rice, ham, peanut, pepper, tomato base",False,False,True,False,True,False,False,True,False
+Mushroom Quiche,Baked,"chef style, mushroom, onion base, quiche, spicy",True,True,False,False,False,True,False,False,False
+Cauliflower Tandoori Tikka,Main Course,"cauliflower, ginger, tandoori, tikka, with herbs",True,True,False,False,False,False,False,True,True
+Lentil Vindaloo Korma,Main Course,"coconut, korma, lentil, vindaloo",True,True,False,True,False,False,False,True,False
+Fish Dumplings Ginger,Appetizer,"dumplings, fish, garlic, ginger, tomato base",False,False,True,False,False,False,True,False,False
+Mushroom Noodles Cashew Creamy,Pasta / Noodles,"cashew, creamy, house special, mushroom, noodles, spiced, street style",True,True,False,True,True,False,False,False,False
+Tuna Korma Peanut,Main Course,"coconut, korma, onion base, peanut, tuna",False,False,True,True,True,False,True,False,False
+Tofu Biryani Peanut Spicy,Rice Dish,"biryani, chef style, grilled, peanut, spicy, tofu, with peppers",True,True,False,False,True,False,False,False,False
+Radish Burger Gf Tikka GF,Wrap / Sandwich,"burger, gf, radish, street style, tikka",True,True,False,False,False,False,False,True,True
+Beef Broth,Soup,"beef, broth, onion base",False,False,True,False,False,False,False,False,False
+Pork Dumplings,Appetizer,"dumplings, house special, pork, with peppers",False,False,True,False,False,False,False,False,False
+Duck Curry Masala,Main Course,"curry, duck, grilled, masala",False,False,True,False,False,False,False,True,False
+Crab Roll Korma Butter Masala,Appetizer,"butter masala, crab, korma, onion base, roll, spiced",False,False,True,True,False,False,True,True,False
+Peas Skewers Mild,Appetizer,"garlic, ginger, mild, onion base, peas, skewers",True,True,False,False,False,False,False,False,False
+Turkey Korma Creamy Cheese,Main Course,"cheese, creamy, homestyle, korma, street style, turkey",False,False,True,True,False,False,False,False,False
+Pork Soup Korma,Soup,"creamy, korma, onion base, pork, soup, with peppers",False,False,True,True,False,False,False,False,False
+Goat Quiche,Baked,"creamy, goat, quiche, spiced",False,False,True,False,False,True,False,False,False
+Cauliflower Skewers Chili,Appetizer,"cauliflower, chili, skewers, with herbs",True,True,False,False,False,False,False,True,False
+Peas Soup Masala Ginger,Soup,"ginger, masala, peas, soup, with peppers",True,True,False,False,False,False,False,True,False
+Chickpea Burger Creamy,Wrap / Sandwich,"burger, chickpea, creamy, grilled, homestyle",True,True,False,True,False,False,False,False,False
+Chicken Stir Fry Masala Ginger,Main Course,"chicken, ginger, homestyle, masala, stir fry",False,False,True,False,False,False,False,True,False
+Tuna Muffin Spicy,Baked,"ginger, mild, muffin, spicy, tomato base, tuna",False,False,True,False,False,False,True,False,False
+Cabbage Masala Masala,Main Course,"cabbage, house special, masala",True,True,False,False,False,False,False,True,False
+Chicken Butter Masala Masala,Main Course,"butter masala, chef style, chicken, garlic, masala, mild",False,False,True,True,False,False,False,True,False
+Broccoli Butter Masala,Main Course,"broccoli, butter masala, mild, onion base",True,True,False,True,False,False,False,True,False
+Chicken Noodles,Pasta / Noodles,"chicken, house special, noodles",False,False,True,False,False,False,False,False,False
+Potato Butter Masala Masala,Main Course,"butter masala, house special, masala, potato, spicy",True,True,False,True,False,False,False,True,False
+Eggplant Fried Rice Creamy Gf GF,Rice Dish,"creamy, eggplant, fried rice, gf, street style",True,True,False,True,False,True,False,False,True
+Duck Muffin Pepper,Baked,"duck, grilled, muffin, onion base, pepper, with herbs",False,False,True,False,False,False,False,True,False
+Ham Biryani Tikka,Rice Dish,"biryani, ham, tikka, tomato base",False,False,True,False,False,False,False,True,False
+Spinach Pasta Masala Korma,Pasta / Noodles,"chef style, grilled, korma, masala, pasta, spinach",True,True,False,True,False,False,False,True,False
+Beetroot Casserole,Baked,"beetroot, casserole, homestyle, roasted, with peppers",True,True,False,False,False,False,False,False,False
+Mixed Veg Butter Masala Ginger,Main Course,"butter masala, chef style, coconut, ginger, mixed veg, tomato base",True,True,False,True,False,False,False,True,False
+Beef Paella,Rice Dish,"beef, homestyle, paella, spicy, with peppers",False,False,True,False,False,False,False,False,True
+Spinach Butter Masala Chili,Main Course,"butter masala, chili, spinach, street style, with herbs",True,True,False,True,False,False,False,True,False
+Crab Fritters Masala,Appetizer,"crab, creamy, fritters, masala, spicy",False,False,True,False,False,False,True,True,False
+Mushroom Masala Peanut,Main Course,"masala, mushroom, peanut, street style",True,True,False,False,True,False,False,True,False
+Paneer Fritters,Appetizer,"fritters, onion base, paneer",True,False,False,True,False,False,False,False,False
+Bacon Fritters Cashew Chili,Appetizer,"bacon, cashew, chili, fritters, grilled, homestyle",False,False,True,False,True,False,False,True,False
+Paneer Butter Masala,Main Course,"butter masala, paneer, street style",True,False,False,True,False,False,False,True,False
+Lentil Burger Pepper,Wrap / Sandwich,"burger, chef style, lentil, pepper, tomato base",True,True,False,False,False,False,False,True,False
+Paneer Sandwich Tikka Korma,Wrap / Sandwich,"garlic, korma, paneer, sandwich, tikka",True,False,False,True,False,False,False,True,False
+Turkey Pasta Butter Masala Cashew,Pasta / Noodles,"butter masala, cashew, pasta, street style, turkey",False,False,True,True,True,False,False,True,False
+Tuna Tandoori Mild Cashew,Main Course,"cashew, creamy, ginger, mild, spiced, tandoori, tuna",False,False,True,False,True,False,True,False,True
+Goat Rice Bowl Chili Korma,Rice Dish,"chili, goat, korma, rice bowl, with peppers",False,False,True,True,False,False,False,True,True
+Carrot Burger,Wrap / Sandwich,"burger, carrot, roasted",True,True,False,False,False,False,False,False,False
+Fish Tacos Vindaloo Tikka,Appetizer,"coconut, fish, tacos, tikka, vindaloo, with peppers",False,False,True,False,False,False,True,True,False
+Fish Fritters Vindaloo,Appetizer,"fish, fritters, ginger, roasted, vindaloo",False,False,True,False,False,False,True,True,False
+Ham Broth Peanut,Soup,"broth, ginger, ham, peanut, with peppers",False,False,True,False,True,False,False,False,False
+Chickpea Sandwich,Wrap / Sandwich,"chickpea, homestyle, roasted, sandwich",True,True,False,False,False,False,False,False,False
+Radish Soup,Soup,"radish, roasted, soup",True,True,False,False,False,False,False,False,False
+Beef Quiche Spicy Peanut,Baked,"beef, onion base, peanut, quiche, spicy",False,False,True,False,True,True,False,False,False
+Beetroot Roll,Appetizer,"beetroot, house special, mild, roll",True,True,False,False,False,False,False,False,False
+Crab Rice Bowl Garlic Masala,Rice Dish,"coconut, crab, creamy, garlic, masala, onion base, rice bowl",False,False,True,False,False,False,True,True,True
+Beef Stir Fry Creamy,Main Course,"beef, coconut, creamy, stir fry, tomato base",False,False,True,True,False,False,False,False,False
+Radish Tacos Chili Masala,Appetizer,"chili, masala, radish, roasted, spiced, spicy, tacos",True,True,False,False,False,False,False,True,False
+Potato Burger Vindaloo Cashew,Wrap / Sandwich,"burger, cashew, mild, potato, vindaloo",True,True,False,False,True,False,False,True,False
+Paneer Noodles Butter Masala,Pasta / Noodles,"butter masala, noodles, paneer, with herbs",True,False,False,True,False,False,False,True,False
+Carrot Biryani Creamy Garlic,Rice Dish,"biryani, carrot, creamy, garlic",True,True,False,True,False,False,False,False,False
+Spinach Fritters Creamy Spicy,Appetizer,"creamy, fritters, grilled, homestyle, spicy, spinach",True,True,False,True,False,False,False,False,False
+Chicken Curry,Main Course,"chicken, curry, homestyle, with peppers",False,False,True,False,False,False,False,False,False
+Cauliflower Grill,Main Course,"cauliflower, grill, with peppers",True,True,False,False,False,False,False,False,False
+Tuna Noodles,Pasta / Noodles,"classic, house special, noodles, tuna, with herbs",False,False,True,False,False,False,True,False,False
+Potato Biryani Cheese Gf GF,Rice Dish,"biryani, cheese, gf, potato, tomato base",True,True,False,True,False,False,False,False,True
+Duck Biryani,Rice Dish,"biryani, duck, ginger, house special",False,False,True,False,False,False,False,False,False
+Tofu Fried Rice Cheese,Rice Dish,"cheese, fried rice, grilled, homestyle, tofu, tomato base",True,True,False,True,False,False,False,False,False
+Lamb Soup Pepper Creamy,Soup,"creamy, garlic, lamb, pepper, soup",False,False,True,True,False,False,False,True,False
+Peas Sushi Masala,Appetizer,"chef style, masala, peas, sushi",True,True,False,False,False,False,False,True,False
+Shrimp Salad Vindaloo Garlic,Salad,"garlic, salad, shrimp, vindaloo, with herbs",False,False,True,False,False,False,True,True,True
+Duck Tacos Spicy Tikka,Appetizer,"duck, grilled, mild, spicy, tacos, tikka",False,False,True,False,False,False,False,True,False
+Lamb Broth Spicy,Soup,"broth, garlic, house special, lamb, spicy",False,False,True,False,False,False,False,False,False
+Fish Casserole Creamy,Baked,"casserole, creamy, fish, onion base, street style",False,False,True,True,False,False,True,False,False
+Fish Quiche Korma Masala,Baked,"fish, korma, masala, quiche, roasted",False,False,True,True,False,True,True,True,False
+Potato Grill Korma Gf GF,Main Course,"gf, grill, korma, potato, with herbs",True,True,False,True,False,False,False,False,True
+Shrimp Wrap Tikka,Wrap / Sandwich,"classic, shrimp, tikka, with peppers, wrap",False,False,True,False,False,False,True,True,False
+Duck Quiche Peanut Pepper,Baked,"creamy, duck, garlic, house special, peanut, pepper, quiche",False,False,True,False,True,True,False,True,False
+Potato Curry,Main Course,"curry, grilled, homestyle, onion base, potato",True,True,False,False,False,False,False,False,False
+Fish Rice Bowl Spicy Cashew,Rice Dish,"cashew, fish, rice bowl, spicy, street style",False,False,True,False,True,False,True,False,True
+Broccoli Curry,Main Course,"broccoli, creamy, curry, garlic, with peppers",True,True,False,False,False,False,False,False,False
+Spinach Burger Mild Pepper,Wrap / Sandwich,"burger, grilled, mild, pepper, spinach",True,True,False,False,False,False,False,False,False
+Tuna Stir Fry Butter Masala,Main Course,"butter masala, homestyle, stir fry, tuna",False,False,True,True,False,False,True,True,False
+Salmon Butter Masala Mild,Main Course,"butter masala, mild, salmon, tomato base, with peppers",False,False,True,True,False,False,True,False,False
+Chickpea Tacos Peanut Garlic,Appetizer,"chef style, chickpea, garlic, homestyle, peanut, spicy, tacos",True,True,False,False,True,False,False,False,False
+Tofu Fritters,Appetizer,"creamy, fritters, homestyle, tofu",True,True,False,False,False,False,False,False,False
+Goat Casserole Chili Ginger,Baked,"casserole, chili, ginger, goat, with peppers",False,False,True,False,False,False,False,True,False
+Eggplant Tacos Creamy,Appetizer,"creamy, eggplant, ginger, tacos",True,True,False,True,False,True,False,False,False
+Pork Broth,Soup,"broth, house special, pork, with herbs",False,False,True,False,False,False,False,False,False
+Beef Rice Bowl Garlic Spicy,Rice Dish,"beef, garlic, rice bowl, spiced, spicy, street style",False,False,True,False,False,False,False,False,True
+Beetroot Tandoori Korma Tikka,Main Course,"beetroot, creamy, korma, tandoori, tikka",True,True,False,True,False,False,False,True,True
+Lamb Sandwich,Wrap / Sandwich,"chef style, lamb, sandwich, spicy, with peppers",False,False,True,False,False,False,False,False,False
+Duck Dumplings Peanut,Appetizer,"duck, dumplings, ginger, onion base, peanut",False,False,True,False,True,False,False,False,False
+Bacon Broth,Soup,"bacon, broth, roasted, spiced",False,False,True,False,False,False,False,False,False
+Carrot Quiche Ginger,Baked,"carrot, ginger, quiche, spiced, spicy",True,True,False,False,False,True,False,False,False
+Mushroom Dumplings Cheese,Appetizer,"cheese, dumplings, homestyle, mushroom, spiced, with herbs",True,True,False,True,False,False,False,False,False
+Tuna Fried Rice Gf GF,Rice Dish,"coconut, fried rice, garlic, gf, tuna",False,False,True,False,False,False,True,False,True
+Beetroot Curry Masala Cheese,Main Course,"beetroot, cheese, curry, masala, onion base",True,True,False,True,False,False,False,True,False
+Spinach Korma,Main Course,"classic, korma, roasted, spinach, with herbs",True,True,False,True,False,False,False,False,False
+Lamb Rice Bowl Ginger,Rice Dish,"ginger, lamb, onion base, rice bowl, roasted",False,False,True,False,False,False,False,False,True
+Bacon Stir Fry Mild Butter Masala,Main Course,"bacon, butter masala, mild, stir fry",False,False,True,True,False,False,False,False,False
+Goat Dumplings Tikka Creamy,Appetizer,"coconut, creamy, dumplings, goat, homestyle, tikka, tomato base",False,False,True,True,False,False,False,True,False
+Lentil Fried Rice,Rice Dish,"fried rice, grilled, lentil",True,True,False,False,False,False,False,False,False
+Salmon Wrap Creamy,Wrap / Sandwich,"creamy, ginger, salmon, wrap",False,False,True,True,False,False,True,False,False
+Tofu Paella Creamy,Rice Dish,"creamy, mild, paella, tofu",True,True,False,True,False,False,False,False,True
+Cabbage Pizza Masala,Baked,"cabbage, chef style, masala, pizza",True,True,False,False,False,False,False,True,False
+Mushroom Fried Rice Pepper Tikka,Rice Dish,"creamy, fried rice, mushroom, pepper, tikka, with peppers",True,True,False,False,False,False,False,True,False
+Lentil Curry,Main Course,"curry, house special, lentil",True,True,False,False,False,False,False,False,False
+Turkey Fritters Pepper,Appetizer,"fritters, ginger, house special, pepper, turkey",False,False,True,False,False,False,False,True,False
+Lentil Tandoori Cheese,Main Course,"cheese, house special, lentil, tandoori, tomato base, with peppers",True,True,False,True,False,False,False,False,True
+Mixed Veg Biryani Cheese Chili,Rice Dish,"biryani, cheese, chili, mixed veg, roasted, spiced, tomato base",True,True,False,True,False,False,False,True,False
+Ham Quiche,Baked,"ham, quiche, roasted, tomato base",False,False,True,False,False,True,False,False,False
+Ham Soup Peanut Cashew,Soup,"cashew, coconut, ham, peanut, roasted, soup",False,False,True,False,True,False,False,False,False
+Mixed Veg Sushi,Appetizer,"ginger, grilled, mixed veg, street style, sushi",True,True,False,False,False,False,False,False,False
+Chickpea Pizza,Baked,"chickpea, mild, pizza, spicy, street style",True,True,False,False,False,False,False,False,False
+Chickpea Masala Ginger,Main Course,"chickpea, coconut, ginger, masala, street style",True,True,False,False,False,False,False,True,False
+Tofu Rice Bowl Peanut,Rice Dish,"creamy, peanut, rice bowl, tofu",True,True,False,False,True,False,False,False,True
+Potato Noodles Masala Chili,Pasta / Noodles,"chili, garlic, house special, masala, noodles, potato",True,True,False,False,False,False,False,True,False
+Potato Casserole Vindaloo,Baked,"casserole, homestyle, potato, vindaloo",True,True,False,False,False,False,False,True,False
+Peas Fried Rice,Rice Dish,"chef style, coconut, fried rice, grilled, peas",True,True,False,False,False,False,False,False,False
+Tofu Salad,Salad,"house special, onion base, salad, street style, tofu",True,True,False,False,False,False,False,False,True
+Chicken Sushi Creamy Butter Masala,Appetizer,"butter masala, chicken, creamy, house special, sushi, with herbs, with peppers",False,False,True,True,False,False,False,True,False
+Goat Fried Rice,Rice Dish,"fried rice, garlic, goat, grilled",False,False,True,False,False,False,False,False,False
+Cabbage Pasta Creamy Vindaloo,Pasta / Noodles,"cabbage, creamy, garlic, pasta, street style, tomato base, vindaloo",True,True,False,True,False,False,False,True,False
+Beef Sandwich Peanut,Wrap / Sandwich,"beef, house special, peanut, sandwich",False,False,True,False,True,False,False,False,False
+Carrot Casserole,Baked,"carrot, casserole, classic, grilled, homestyle",True,True,False,False,False,False,False,False,False
+Chicken Sandwich Cheese Ginger,Wrap / Sandwich,"cheese, chef style, chicken, ginger, mild, sandwich",False,False,True,True,False,False,False,False,False
+Duck Fritters Mild,Appetizer,"duck, fritters, mild, roasted, street style, with herbs",False,False,True,False,False,False,False,False,False
+Fish Noodles,Pasta / Noodles,"fish, grilled, mild, noodles",False,False,True,False,False,False,True,False,False
+Paneer Fried Rice,Rice Dish,"classic, fried rice, paneer, spiced",True,False,False,True,False,False,False,False,False
+Pork Grill Creamy Cheese,Main Course,"cheese, classic, creamy, grill, pork, spiced, street style",False,False,True,True,False,False,False,False,False
+Mushroom Wrap Garlic Gf GF,Wrap / Sandwich,"coconut, garlic, gf, grilled, mushroom, with herbs, wrap",True,True,False,False,False,False,False,False,True
+Chicken Dumplings Chili,Appetizer,"chicken, chili, coconut, dumplings, grilled, house special",False,False,True,False,False,False,False,True,False
+Bacon Rice Bowl Garlic,Rice Dish,"bacon, garlic, house special, rice bowl",False,False,True,False,False,False,False,False,True
+Ham Biryani Gf GF,Rice Dish,"biryani, gf, ham, with herbs",False,False,True,False,False,False,False,False,True
+Crab Noodles Vindaloo Gf GF,Pasta / Noodles,"classic, crab, garlic, gf, noodles, vindaloo",False,False,True,False,False,False,True,True,True
+Potato Sandwich Pepper Tikka,Wrap / Sandwich,"classic, house special, pepper, potato, sandwich, tikka",True,True,False,False,False,False,False,True,False
+Mixed Veg Sandwich,Wrap / Sandwich,"classic, coconut, mild, mixed veg, sandwich",True,True,False,False,False,False,False,False,False
+Mixed Veg Butter Masala,Main Course,"butter masala, mixed veg, spicy, with herbs",True,True,False,True,False,False,False,True,False
+Lamb Tandoori Butter Masala Cashew,Main Course,"butter masala, cashew, creamy, lamb, roasted, tandoori, tomato base",False,False,True,True,True,False,False,True,True
+Radish Wrap,Wrap / Sandwich,"radish, street style, with herbs, with peppers, wrap",True,True,False,False,False,False,False,False,False
+Shrimp Roll,Appetizer,"garlic, house special, roll, shrimp",False,False,True,False,False,False,True,False,False
+Lentil Sushi Pepper,Appetizer,"chef style, lentil, pepper, sushi",True,True,False,False,False,False,False,True,False
+Duck Tandoori Tikka,Main Course,"duck, spiced, spicy, tandoori, tikka",False,False,True,False,False,False,False,True,True
+Tofu Paella Korma Tikka,Rice Dish,"chef style, korma, paella, street style, tikka, tofu, tomato base",True,True,False,True,False,False,False,True,True
+Peas Roll Butter Masala Vindaloo,Appetizer,"butter masala, homestyle, peas, roll, vindaloo",True,True,False,True,False,False,False,True,False
+Duck Casserole Chili,Baked,"casserole, chili, duck, onion base",False,False,True,False,False,False,False,True,False
+Chickpea Broth Pepper Cheese,Soup,"broth, cheese, chef style, chickpea, pepper",True,True,False,True,False,False,False,True,False
+Lamb Broth Cashew Pepper,Soup,"broth, cashew, chef style, lamb, pepper",False,False,True,False,True,False,False,True,False
+Carrot Muffin Spicy,Baked,"carrot, muffin, roasted, spicy",True,True,False,False,False,False,False,False,False
+Spinach Tacos Vindaloo Pepper,Appetizer,"coconut, pepper, spinach, tacos, vindaloo, with peppers",True,True,False,False,False,False,False,True,False
+Tofu Casserole Peanut,Baked,"casserole, chef style, homestyle, peanut, tofu, with peppers",True,True,False,False,True,False,False,False,False
+Cauliflower Curry Creamy Spicy,Main Course,"cauliflower, creamy, curry, ginger, mild, spicy",True,True,False,True,False,False,False,False,False
+Cabbage Korma Chili Gf GF,Main Course,"cabbage, chef style, chili, gf, korma",True,True,False,True,False,False,False,True,True
+Goat Roll Peanut,Appetizer,"garlic, goat, house special, peanut, roll, tomato base",False,False,True,False,True,False,False,False,False
+Shrimp Masala Masala Ginger,Main Course,"ginger, house special, masala, mild, shrimp, spicy",False,False,True,False,False,False,True,True,False
+Bacon Pasta Garlic,Pasta / Noodles,"bacon, garlic, homestyle, mild, pasta, street style",False,False,True,False,False,False,False,False,False
+Ham Pasta Gf Cheese GF,Pasta / Noodles,"cheese, coconut, gf, ham, pasta, with peppers",False,False,True,True,False,False,False,False,True
+Potato Skewers Creamy,Appetizer,"creamy, garlic, potato, skewers",True,True,False,True,False,False,False,False,False
+Fish Sushi,Appetizer,"fish, ginger, onion base, spicy, sushi",False,False,True,False,False,False,True,False,False
+Carrot Rice Bowl Vindaloo,Rice Dish,"carrot, rice bowl, tomato base, vindaloo",True,True,False,False,False,False,False,True,True
+Beetroot Sushi Vindaloo Ginger,Appetizer,"beetroot, ginger, homestyle, sushi, vindaloo",True,True,False,False,False,False,False,True,False
+Potato Fried Rice,Rice Dish,"fried rice, garlic, onion base, potato, street style",True,True,False,False,False,False,False,False,False
+Cauliflower Dumplings,Appetizer,"cauliflower, chef style, coconut, dumplings, street style",True,True,False,False,False,False,False,False,False
+Tuna Korma Peanut Korma,Main Course,"korma, peanut, tomato base, tuna",False,False,True,True,True,False,True,False,False
+Bacon Vindaloo Korma,Main Course,"bacon, korma, onion base, vindaloo",False,False,True,True,False,False,False,True,False
+Goat Biryani,Rice Dish,"biryani, goat, street style",False,False,True,False,False,False,False,False,False
+Shrimp Burger,Wrap / Sandwich,"burger, grilled, mild, shrimp",False,False,True,False,False,False,True,False,False
+Broccoli Roll,Appetizer,"broccoli, coconut, roll, street style",True,True,False,False,False,False,False,False,False
+Mixed Veg Paella Cheese Cashew,Rice Dish,"cashew, cheese, grilled, mixed veg, paella, with herbs",True,True,False,True,True,False,False,False,True
+Lamb Stir Fry,Main Course,"homestyle, lamb, stir fry",False,False,True,False,False,False,False,False,False
+Paneer Fritters Cashew,Appetizer,"cashew, coconut, fritters, paneer",True,False,False,True,True,False,False,False,False
+Tuna Roll Cashew,Appetizer,"cashew, classic, roll, spicy, tomato base, tuna",False,False,True,False,True,False,True,False,False
+Crab Curry Cashew Cheese,Main Course,"cashew, cheese, coconut, crab, curry, garlic, spiced",False,False,True,True,True,False,True,False,False
+Beetroot Paella,Rice Dish,"beetroot, homestyle, house special, paella, tomato base",True,True,False,False,False,False,False,False,True
+Tofu Broth Cashew,Soup,"broth, cashew, homestyle, tofu",True,True,False,False,True,False,False,False,False
+Chicken Tacos Ginger Peanut,Appetizer,"chicken, ginger, peanut, tacos, with peppers",False,False,True,False,True,False,False,False,False
+Fish Curry,Main Course,"curry, fish, garlic, grilled, homestyle",False,False,True,False,False,False,True,False,False
+Duck Roll Ginger Vindaloo,Appetizer,"creamy, duck, ginger, grilled, roll, vindaloo",False,False,True,False,False,False,False,True,False
+Chicken Roll Masala,Appetizer,"chicken, garlic, masala, roll",False,False,True,False,False,False,False,True,False
+Broccoli Muffin Chili,Baked,"broccoli, chili, classic, homestyle, muffin, spicy",True,True,False,False,False,False,False,True,False
+Turkey Curry Cashew,Main Course,"cashew, chef style, classic, curry, turkey, with herbs",False,False,True,False,True,False,False,False,False
+Mushroom Casserole,Baked,"casserole, homestyle, mushroom, onion base, spiced",True,True,False,False,False,False,False,False,False
+Peas Tandoori,Main Course,"peas, roasted, spiced, tandoori, with herbs",True,True,False,False,False,False,False,False,True
+Chickpea Pasta Tikka Vindaloo,Pasta / Noodles,"chickpea, garlic, pasta, tikka, vindaloo",True,True,False,False,False,False,False,True,False
+Chickpea Grill Ginger Mild,Main Course,"chickpea, ginger, grill, mild, roasted, with peppers",True,True,False,False,False,False,False,False,False
+Crab Sushi Creamy,Appetizer,"crab, creamy, sushi, tomato base",False,False,True,True,False,False,True,False,False
+Tuna Masala,Main Course,"masala, spiced, tuna",False,False,True,False,False,False,True,True,False
+Spinach Butter Masala,Main Course,"butter masala, garlic, spinach, with herbs, with peppers",True,True,False,True,False,False,False,True,False
+Cauliflower Fried Rice Gf Masala GF,Rice Dish,"cauliflower, fried rice, garlic, gf, masala, with peppers",True,True,False,False,False,False,False,True,True
+Eggplant Broth Ginger Cashew,Soup,"broth, cashew, classic, eggplant, ginger",True,True,False,False,True,True,False,False,False
+Ham Rice Bowl,Rice Dish,"garlic, ham, rice bowl, spiced",False,False,True,False,False,False,False,False,True
+Tuna Salad,Salad,"mild, salad, tuna",False,False,True,False,False,False,True,False,True
+Mixed Veg Roll Peanut,Appetizer,"house special, mixed veg, peanut, roll, spicy",True,True,False,False,True,False,False,False,False
+Turkey Stir Fry Ginger,Main Course,"garlic, ginger, stir fry, tomato base, turkey",False,False,True,False,False,False,False,False,False
+Lamb Casserole Chili,Baked,"casserole, chili, ginger, lamb, spicy",False,False,True,False,False,False,False,True,False
+Beetroot Biryani,Rice Dish,"beetroot, biryani, mild",True,True,False,False,False,False,False,False,False
+Chicken Biryani,Rice Dish,"biryani, chef style, chicken, roasted",False,False,True,False,False,False,False,False,False
+Spinach Stir Fry Gf Pepper GF,Main Course,"garlic, gf, house special, pepper, spinach, stir fry",True,True,False,False,False,False,False,True,True
+Crab Korma Tikka,Main Course,"crab, korma, tikka, with peppers",False,False,True,True,False,False,True,True,False
+Bacon Tacos Gf GF,Appetizer,"bacon, gf, grilled, tacos",False,False,True,False,False,False,False,False,True
+Pork Rice Bowl Gf GF,Rice Dish,"chef style, gf, pork, rice bowl, spiced",False,False,True,False,False,False,False,False,True
+Crab Grill,Main Course,"crab, grill, grilled, with peppers",False,False,True,False,False,False,True,False,False
+Radish Fritters,Appetizer,"fritters, ginger, radish",True,True,False,False,False,False,False,False,False
+Carrot Sandwich Peanut Spicy,Wrap / Sandwich,"carrot, garlic, peanut, sandwich, spicy, street style",True,True,False,False,True,False,False,False,False
+Eggplant Salad Vindaloo,Salad,"eggplant, salad, spicy, vindaloo",True,True,False,False,False,True,False,True,True
+Beef Dumplings,Appetizer,"beef, dumplings, roasted",False,False,True,False,False,False,False,False,False
+Pork Skewers Spicy,Appetizer,"house special, pork, skewers, spicy, tomato base",False,False,True,False,False,False,False,False,False
+Lentil Korma,Main Course,"coconut, korma, lentil, onion base",True,True,False,True,False,False,False,False,False
+Goat Vindaloo Cashew,Main Course,"cashew, chef style, creamy, goat, homestyle, vindaloo",False,False,True,False,True,False,False,True,False
+Peas Fritters Peanut Creamy,Appetizer,"creamy, fritters, onion base, peanut, peas, with peppers",True,True,False,True,True,False,False,False,False
+Chicken Salad,Salad,"chef style, chicken, salad",False,False,True,False,False,False,False,False,True
+Salmon Roll Peanut,Appetizer,"classic, peanut, roll, salmon, spicy, with peppers",False,False,True,False,True,False,True,False,False
+Turkey Tacos,Appetizer,"homestyle, tacos, turkey",False,False,True,False,False,False,False,False,False
+Mixed Veg Curry,Main Course,"curry, mixed veg, onion base",True,True,False,False,False,False,False,False,False
+Bacon Butter Masala Peanut Cashew,Main Course,"bacon, butter masala, cashew, classic, grilled, peanut",False,False,True,True,True,False,False,True,False
+Mushroom Soup Gf GF,Soup,"gf, mushroom, soup, street style",True,True,False,False,False,False,False,False,True
+Duck Sushi Cashew Mild,Appetizer,"cashew, coconut, duck, mild, sushi",False,False,True,False,True,False,False,False,False
+Radish Paella Garlic,Rice Dish,"creamy, garlic, paella, radish, with herbs",True,True,False,False,False,False,False,False,True
+Fish Biryani Butter Masala,Rice Dish,"biryani, butter masala, fish, grilled, street style",False,False,True,True,False,False,True,True,False
+Turkey Broth Creamy Vindaloo,Soup,"broth, chef style, creamy, mild, street style, turkey, vindaloo",False,False,True,True,False,False,False,True,False
+Beetroot Stir Fry Spicy Cashew,Main Course,"beetroot, cashew, spicy, stir fry, street style, with peppers",True,True,False,False,True,False,False,False,False
+Duck Paella,Rice Dish,"chef style, duck, garlic, paella, with peppers",False,False,True,False,False,False,False,False,True
+Bacon Dumplings Gf GF,Appetizer,"bacon, dumplings, garlic, gf",False,False,True,False,False,False,False,False,True
+Chickpea Vindaloo Garlic Korma,Main Course,"chickpea, classic, garlic, korma, vindaloo",True,True,False,True,False,False,False,True,False
+Salmon Quiche Spicy,Baked,"homestyle, quiche, salmon, spicy",False,False,True,False,False,True,True,False,False
+Radish Dumplings Peanut,Appetizer,"creamy, dumplings, peanut, radish, with herbs",True,True,False,False,True,False,False,False,False
+Shrimp Stir Fry,Main Course,"shrimp, spiced, stir fry, with herbs",False,False,True,False,False,False,True,False,False
+Tuna Fried Rice,Rice Dish,"classic, fried rice, tuna",False,False,True,False,False,False,True,False,False
+Chickpea Quiche,Baked,"chickpea, creamy, quiche",True,True,False,False,False,True,False,False,False
+Lentil Sandwich Peanut Masala,Wrap / Sandwich,"coconut, ginger, lentil, masala, peanut, sandwich",True,True,False,False,True,False,False,True,False
+Turkey Stir Fry,Main Course,"ginger, stir fry, turkey",False,False,True,False,False,False,False,False,False
+Tuna Biryani Spicy,Rice Dish,"biryani, chef style, grilled, spicy, tomato base, tuna",False,False,True,False,False,False,True,False,False
+Chicken Fritters Tikka,Appetizer,"chef style, chicken, fritters, tikka",False,False,True,False,False,False,False,True,False
+Lentil Muffin,Baked,"creamy, lentil, muffin, onion base",True,True,False,False,False,False,False,False,False
+Bacon Skewers,Appetizer,"bacon, coconut, homestyle, skewers",False,False,True,False,False,False,False,False,False
+Shrimp Curry,Main Course,"curry, shrimp, tomato base",False,False,True,False,False,False,True,False,False
+Lentil Quiche Tikka Garlic,Baked,"garlic, lentil, quiche, street style, tikka, tomato base",True,True,False,False,False,True,False,True,False
+Goat Masala Ginger Masala,Main Course,"chef style, classic, ginger, goat, masala, tomato base",False,False,True,False,False,False,False,True,False
+Broccoli Pizza Gf Pepper GF,Baked,"broccoli, chef style, gf, pepper, pizza",True,True,False,False,False,False,False,True,True
+Chicken Butter Masala,Main Course,"butter masala, chicken, classic, ginger, homestyle",False,False,True,True,False,False,False,True,False
+Radish Rice Bowl,Rice Dish,"radish, rice bowl, spicy",True,True,False,False,False,False,False,False,True
+Carrot Pizza,Baked,"carrot, grilled, pizza, tomato base",True,True,False,False,False,False,False,False,False
+Eggplant Rice Bowl Peanut,Rice Dish,"classic, eggplant, onion base, peanut, rice bowl, tomato base",True,True,False,False,True,True,False,False,True
+Fish Masala Mild Masala,Main Course,"fish, ginger, homestyle, house special, masala, mild",False,False,True,False,False,False,True,False,False
+Salmon Stir Fry Creamy Cashew,Main Course,"cashew, coconut, creamy, salmon, stir fry",False,False,True,True,True,False,True,False,False
+Beetroot Noodles Peanut Chili,Pasta / Noodles,"beetroot, chili, mild, noodles, onion base, peanut, street style",True,True,False,False,True,False,False,True,False
+Eggplant Soup Chili,Soup,"chili, classic, eggplant, soup, with herbs",True,True,False,False,False,True,False,True,False
+Turkey Casserole Creamy Spicy,Baked,"casserole, creamy, roasted, spicy, turkey",False,False,True,True,False,False,False,False,False
+Carrot Fried Rice Cheese,Rice Dish,"carrot, cheese, fried rice, with peppers",True,True,False,True,False,False,False,False,False
+Mixed Veg Quiche,Baked,"grilled, mild, mixed veg, quiche, spicy",True,True,False,False,False,True,False,False,False
+Carrot Quiche Mild,Baked,"carrot, chef style, mild, quiche, with herbs, with peppers",True,True,False,False,False,True,False,False,False
+Lentil Wrap Gf GF,Wrap / Sandwich,"gf, lentil, mild, wrap",True,True,False,False,False,False,False,False,True
+Pork Dumplings Gf GF,Appetizer,"dumplings, gf, pork, spiced, tomato base, with herbs",False,False,True,False,False,False,False,False,True
+Shrimp Pizza Creamy,Baked,"chef style, creamy, ginger, pizza, shrimp",False,False,True,True,False,False,True,False,False
+Lentil Paella Vindaloo,Rice Dish,"chef style, ginger, lentil, paella, tomato base, vindaloo",True,True,False,False,False,False,False,True,True
+Cauliflower Vindaloo Peanut,Main Course,"cauliflower, creamy, peanut, spicy, vindaloo",True,True,False,False,True,False,False,True,False
+Spinach Dumplings Korma Spicy,Appetizer,"creamy, dumplings, homestyle, korma, spicy, spinach",True,True,False,True,False,False,False,False,False
+Lentil Soup Pepper,Soup,"classic, garlic, grilled, lentil, pepper, soup",True,True,False,False,False,False,False,True,False
+Spinach Curry,Main Course,"chef style, curry, grilled, mild, spinach",True,True,False,False,False,False,False,False,False
+Fish Curry Chili Tikka,Main Course,"chili, coconut, curry, fish, homestyle, street style, tikka",False,False,True,False,False,False,True,True,False
+Ham Curry Butter Masala,Main Course,"butter masala, curry, ham, spiced",False,False,True,True,False,False,False,True,False
+Crab Soup Korma,Soup,"crab, korma, soup, street style, with herbs, with peppers",False,False,True,True,False,False,True,False,False
+Cauliflower Noodles,Pasta / Noodles,"cauliflower, creamy, ginger, noodles, with peppers",True,True,False,False,False,False,False,False,False
+Chicken Dumplings Creamy Pepper,Appetizer,"chicken, creamy, dumplings, pepper, with peppers",False,False,True,True,False,False,False,True,False
+Lentil Sandwich Butter Masala Spicy,Wrap / Sandwich,"butter masala, ginger, lentil, sandwich, spicy, with peppers",True,True,False,True,False,False,False,True,False
+Pork Grill Peanut,Main Course,"ginger, grill, mild, peanut, pork, spicy",False,False,True,False,True,False,False,False,False
+Spinach Quiche,Baked,"homestyle, quiche, spinach, tomato base, with herbs",True,True,False,False,False,True,False,False,False
+Spinach Noodles,Pasta / Noodles,"creamy, grilled, noodles, spinach",True,True,False,False,False,False,False,False,False
+Cabbage Korma Peanut Spicy,Main Course,"cabbage, chef style, house special, korma, mild, peanut, spicy",True,True,False,True,True,False,False,False,False
+Mixed Veg Paella,Rice Dish,"mixed veg, onion base, paella, street style, with peppers",True,True,False,False,False,False,False,False,True
+Chickpea Butter Masala,Main Course,"butter masala, chickpea, garlic, with peppers",True,True,False,True,False,False,False,True,False
+Crab Pizza Cashew Peanut,Baked,"cashew, crab, ginger, onion base, peanut, pizza",False,False,True,False,True,False,True,False,False
+Carrot Muffin,Baked,"carrot, classic, homestyle, muffin",True,True,False,False,False,False,False,False,False
+Radish Biryani Creamy Pepper,Rice Dish,"biryani, creamy, grilled, pepper, radish, tomato base",True,True,False,True,False,False,False,True,False
+Pork Sandwich,Wrap / Sandwich,"classic, pork, sandwich, spiced",False,False,True,False,False,False,False,False,False
+Tofu Vindaloo,Main Course,"street style, tofu, vindaloo",True,True,False,False,False,False,False,True,False
+Tofu Curry Tikka,Main Course,"curry, tikka, tofu, with herbs",True,True,False,False,False,False,False,True,False
+Fish Vindaloo Ginger,Main Course,"classic, fish, ginger, tomato base, vindaloo",False,False,True,False,False,False,True,True,False
+Broccoli Dumplings Garlic,Appetizer,"broccoli, coconut, dumplings, garlic, street style",True,True,False,False,False,False,False,False,False
+Fish Wrap Vindaloo,Wrap / Sandwich,"fish, tomato base, vindaloo, wrap",False,False,True,False,False,False,True,True,False
+Duck Rice Bowl,Rice Dish,"chef style, duck, rice bowl, tomato base",False,False,True,False,False,False,False,False,True
+Pork Paella,Rice Dish,"paella, pork, with peppers",False,False,True,False,False,False,False,False,True
+Mixed Veg Tandoori Masala Tikka,Main Course,"grilled, homestyle, masala, mixed veg, tandoori, tikka",True,True,False,False,False,False,False,True,True
+Cabbage Burger Ginger,Wrap / Sandwich,"burger, cabbage, coconut, ginger, with herbs",True,True,False,False,False,False,False,False,False
+Mushroom Paella,Rice Dish,"ginger, mushroom, paella, with herbs",True,True,False,False,False,False,False,False,True
+Mushroom Rice Bowl Korma,Rice Dish,"korma, mushroom, onion base, rice bowl, street style, tomato base",True,True,False,True,False,False,False,False,True
+Goat Soup Korma,Soup,"goat, grilled, korma, onion base, soup, spiced",False,False,True,True,False,False,False,False,False
+Fish Tacos Vindaloo Creamy,Appetizer,"classic, creamy, fish, grilled, onion base, tacos, vindaloo",False,False,True,True,False,False,True,True,False
+Lentil Fried Rice Peanut Cheese,Rice Dish,"cheese, fried rice, lentil, peanut, tomato base",True,True,False,True,True,False,False,False,False
+Duck Sandwich Pepper Butter Masala,Wrap / Sandwich,"butter masala, classic, duck, homestyle, onion base, pepper, sandwich",False,False,True,True,False,False,False,True,False
+Tofu Burger Masala Creamy,Wrap / Sandwich,"burger, chef style, creamy, masala, tofu",True,True,False,True,False,False,False,True,False
+Broccoli Sushi Cheese Pepper,Appetizer,"broccoli, cheese, chef style, classic, grilled, pepper, sushi",True,True,False,True,False,False,False,True,False
+Mixed Veg Masala,Main Course,"masala, mixed veg, street style, with peppers",True,True,False,False,False,False,False,True,False
+Peas Pizza Peanut,Baked,"peanut, peas, pizza, tomato base",True,True,False,False,True,False,False,False,False
+Pork Noodles Masala,Pasta / Noodles,"ginger, masala, noodles, pork",False,False,True,False,False,False,False,True,False
+Beetroot Soup Garlic,Soup,"beetroot, garlic, homestyle, soup",True,True,False,False,False,False,False,False,False
+Beetroot Salad Peanut,Salad,"beetroot, classic, homestyle, peanut, salad",True,True,False,False,True,False,False,False,True
+Broccoli Quiche,Baked,"broccoli, creamy, onion base, quiche, tomato base",True,True,False,False,False,True,False,False,False
+Potato Fried Rice Butter Masala Cashew,Rice Dish,"butter masala, cashew, creamy, fried rice, house special, potato",True,True,False,True,True,False,False,True,False
+Mixed Veg Skewers Vindaloo Chili,Appetizer,"chili, creamy, mixed veg, skewers, tomato base, vindaloo",True,True,False,False,False,False,False,True,False
+Eggplant Curry Creamy,Main Course,"creamy, curry, eggplant, mild",True,True,False,True,False,True,False,False,False
+Chickpea Biryani Garlic Korma,Rice Dish,"biryani, chickpea, garlic, grilled, house special, korma, street style",True,True,False,True,False,False,False,False,False
+Beef Sushi Mild Cashew,Appetizer,"beef, cashew, garlic, mild, roasted, sushi",False,False,True,False,True,False,False,False,False
+Goat Noodles Cashew Garlic,Pasta / Noodles,"cashew, garlic, goat, homestyle, mild, noodles, tomato base",False,False,True,False,True,False,False,False,False
+Salmon Broth Cheese,Soup,"broth, cheese, garlic, salmon",False,False,True,True,False,False,True,False,False

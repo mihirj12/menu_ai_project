@@ -1,0 +1,9 @@
+requests>=2.31
+jsonschema>=4.18
+scikit-learn>=1.2
+numpy>=1.23
+fastapi>=0.110
+uvicorn>=0.25
+pydantic>=2.3
+python-multipart>=0.0.5
+scipy>=1.10

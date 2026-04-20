@@ -1,0 +1,23 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+pip-wheel-metadata/
+
+# Local data / outputs
+prediction_log.csv
+bench_out/
+out/
+junk/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Env files (never commit secrets)
+.env
+.env.*
+!.env.example
